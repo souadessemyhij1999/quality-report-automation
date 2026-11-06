@@ -1,0 +1,42 @@
+table Audit
+	lineageTag: 4ca1a4c9-9adf-5f26-84b6-90895967aad5
+
+	column seq
+		dataType: int64
+		lineageTag: 1836a9d2-7c73-54e7-8ec8-ea5f7a537f21
+		summarizeBy: none
+		sourceColumn: seq
+
+	column at
+		dataType: string
+		lineageTag: 265a9d4a-538b-5658-913b-11b87de54ed4
+		summarizeBy: none
+		sourceColumn: at
+
+	column actor
+		dataType: string
+		lineageTag: 4ba20242-8ed9-5abf-ae01-f6bdb37525a4
+		summarizeBy: none
+		sourceColumn: actor
+
+	column action
+		dataType: string
+		lineageTag: c98bc7f3-8572-58c4-9ca7-63cf1d204640
+		summarizeBy: none
+		sourceColumn: action
+
+	column doc_id
+		dataType: string
+		lineageTag: db5e2b64-0ee8-579c-9804-75fa8377f936
+		summarizeBy: none
+		sourceColumn: doc_id
+
+	partition Audit = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "audit.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"seq", Int64.Type}, {"at", type text}, {"actor", type text}, {"action", type text}, {"doc_id", type text}}, "en-US")
+				in
+				    Typed

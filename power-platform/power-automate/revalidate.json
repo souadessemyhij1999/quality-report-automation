@@ -1,0 +1,183 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "$connections": {
+      "defaultValue": {},
+      "type": "Object"
+    },
+    "$authentication": {
+      "defaultValue": {},
+      "type": "SecureObject"
+    },
+    "qra_SiteUrl (qra_SiteUrl)": {
+      "type": "String",
+      "defaultValue": "https://contoso.sharepoint.com/sites/quality"
+    },
+    "qra_ApiBaseUrl (qra_ApiBaseUrl)": {
+      "type": "String",
+      "defaultValue": "https://qra-api.azurewebsites.net"
+    },
+    "qra_ApiKey (qra_ApiKey)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_PromptId (qra_PromptId)": {
+      "type": "String",
+      "defaultValue": "<AI Builder prompt id: Inspection summary>"
+    },
+    "qra_StewardsTeamId (qra_StewardsTeamId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_StewardsChannelId (qra_StewardsChannelId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_QualityEngineers (qra_QualityEngineers)": {
+      "type": "String",
+      "defaultValue": "quality-engineers@contoso.com"
+    },
+    "qra_QmHead (qra_QmHead)": {
+      "type": "String",
+      "defaultValue": "qm-head@contoso.com"
+    },
+    "qra_Management (qra_Management)": {
+      "type": "String",
+      "defaultValue": "quality-management@contoso.com"
+    }
+  },
+  "triggers": {
+    "manual": {
+      "type": "Request",
+      "kind": "PowerAppV2",
+      "inputs": {
+        "schema": {
+          "type": "object",
+          "properties": {
+            "number": {
+              "title": "ItemId",
+              "type": "number",
+              "x-ms-content-hint": "NUMBER"
+            },
+            "text": {
+              "title": "Corrections",
+              "type": "string",
+              "x-ms-content-hint": "TEXT"
+            },
+            "text_1": {
+              "title": "Reason",
+              "type": "string",
+              "x-ms-content-hint": "TEXT"
+            }
+          },
+          "required": [
+            "number",
+            "text",
+            "text_1"
+          ]
+        }
+      }
+    }
+  },
+  "actions": {
+    "Get_document": {
+      "type": "OpenApiConnection",
+      "runAfter": {},
+      "inputs": {
+        "host": {
+          "connectionName": "shared_sharepointonline",
+          "operationId": "GetItem",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+        },
+        "parameters": {
+          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+          "table": "Inspection Documents",
+          "id": "@triggerBody()['number']"
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    },
+    "Apply_and_validate": {
+      "type": "Http",
+      "runAfter": {
+        "Get_document": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "method": "POST",
+        "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/review/apply",
+        "headers": {
+          "Content-Type": "application/json",
+          "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+        },
+        "body": {
+          "record": "@json(body('Get_document')?['RecordJson'])",
+          "corrections": "@json(triggerBody()['text'])",
+          "received": "@{formatDateTime(body('Get_document')?['Received'], 'yyyy-MM-dd')}",
+          "actor": "@{triggerOutputs()?['headers']?['x-ms-user-email']}",
+          "reason": "@triggerBody()['text_1']",
+          "doc_id": "@{body('Get_document')?['DocId']}"
+        }
+      },
+      "runtimeConfiguration": {
+        "secureData": {
+          "properties": [
+            "inputs"
+          ]
+        }
+      },
+      "description": "applies the changed fields, writes one audit event per change (old -> new, who, why), re-validates"
+    },
+    "Update_document": {
+      "type": "OpenApiConnection",
+      "runAfter": {
+        "Apply_and_validate": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "host": {
+          "connectionName": "shared_sharepointonline",
+          "operationId": "PatchItem",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+        },
+        "parameters": {
+          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+          "table": "Inspection Documents",
+          "id": "@triggerBody()['number']",
+          "item/Status/Value": "@{body('Apply_and_validate')?['status']}",
+          "item/RecordJson": "@{string(body('Apply_and_validate')?['record'])}",
+          "item/ValidationJson": "@{string(body('Apply_and_validate')?['validation'])}",
+          "item/OpenExceptions": "@{body('Apply_and_validate')?['open_text']}"
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    },
+    "Back_to_the_app": {
+      "type": "Response",
+      "kind": "PowerApp",
+      "runAfter": {
+        "Update_document": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "statusCode": 200,
+        "body": {
+          "status": "@{body('Apply_and_validate')?['status']}"
+        },
+        "schema": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "outputs": {}
+}

@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages (Tesseract OCR, Poppler)
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr poppler-utils
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: python scripts/download_tessdata.py
+      - run: ruff check src tests scripts app
+      - run: pytest -q
+      - name: Generated Power Platform files are up to date
+        run: |
+          python -m qra.sharepoint
+          python scripts/build_flows.py
+          git diff --stat --exit-code power-platform/sharepoint power-platform/power-automate

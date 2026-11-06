@@ -1,0 +1,451 @@
+{
+ "documents": 400,
+ "queues": {
+  "booked": 172,
+  "data_review": 162,
+  "supplier_request": 35,
+  "quality_decision": 31
+ },
+ "exception_counts": {
+  "LOW_CONFIDENCE": 62,
+  "UNKNOWN_FORMAT": 60,
+  "UNPARSEABLE": 43,
+  "MISSING_FIELD": 35,
+  "UNREADABLE": 35,
+  "NOK_LOT": 33,
+  "DECISION_INCONSISTENT": 16,
+  "RESULT_CONTRADICTS_VALUES": 11,
+  "OUTDATED_REVISION": 10,
+  "DUPLICATE_REPORT": 9,
+  "SAMPLE_TOO_SMALL": 6,
+  "UNKNOWN_PART": 4,
+  "CHARACTERISTICS_MISSING": 3,
+  "PART_NOT_FROM_SUPPLIER": 3,
+  "UNKNOWN_SUPPLIER": 1
+ },
+ "extraction": {
+  "layout": [
+   {
+    "layout": "A",
+    "docs": 171,
+    "field_acc": 0.943,
+    "field_acc_after_master": 0.955,
+    "row_acc": 0.921,
+    "docs_fully_correct": 0.743
+   },
+   {
+    "layout": "B",
+    "docs": 108,
+    "field_acc": 0.878,
+    "field_acc_after_master": 0.88,
+    "row_acc": 0.641,
+    "docs_fully_correct": 0.398
+   },
+   {
+    "layout": "C",
+    "docs": 55,
+    "field_acc": 0.962,
+    "field_acc_after_master": 0.991,
+    "row_acc": 0.933,
+    "docs_fully_correct": 0.909
+   },
+   {
+    "layout": "D",
+    "docs": 66,
+    "field_acc": 0.133,
+    "field_acc_after_master": 0.133,
+    "row_acc": 0.0,
+    "docs_fully_correct": 0.0
+   }
+  ],
+  "quality": [
+   {
+    "quality": "digital",
+    "docs": 96,
+    "field_acc": 1.0,
+    "field_acc_after_master": 1.0,
+    "row_acc": 1.0,
+    "docs_fully_correct": 1.0
+   },
+   {
+    "quality": "scan_bad",
+    "docs": 36,
+    "field_acc": 0.567,
+    "field_acc_after_master": 0.577,
+    "row_acc": 0.043,
+    "docs_fully_correct": 0.0
+   },
+   {
+    "quality": "scan_clean",
+    "docs": 94,
+    "field_acc": 0.983,
+    "field_acc_after_master": 0.995,
+    "row_acc": 0.814,
+    "docs_fully_correct": 0.766
+   },
+   {
+    "quality": "scan_degraded",
+    "docs": 108,
+    "field_acc": 0.928,
+    "field_acc_after_master": 0.948,
+    "row_acc": 0.95,
+    "docs_fully_correct": 0.481
+   }
+  ],
+  "quality_all_layouts": [
+   {
+    "quality": "digital",
+    "docs": 116,
+    "field_acc": 0.853,
+    "field_acc_after_master": 0.853,
+    "row_acc": 0.823,
+    "docs_fully_correct": 0.828
+   },
+   {
+    "quality": "scan_bad",
+    "docs": 45,
+    "field_acc": 0.473,
+    "field_acc_after_master": 0.481,
+    "row_acc": 0.034,
+    "docs_fully_correct": 0.0
+   },
+   {
+    "quality": "scan_clean",
+    "docs": 110,
+    "field_acc": 0.861,
+    "field_acc_after_master": 0.871,
+    "row_acc": 0.695,
+    "docs_fully_correct": 0.655
+   },
+   {
+    "quality": "scan_degraded",
+    "docs": 129,
+    "field_acc": 0.798,
+    "field_acc_after_master": 0.815,
+    "row_acc": 0.796,
+    "docs_fully_correct": 0.403
+   }
+  ],
+  "field": {
+   "lot_no": 0.808,
+   "po_no": 0.898,
+   "inspector": 0.898,
+   "sample_size": 0.922,
+   "lot_size": 0.931,
+   "part_no": 0.937,
+   "inspection_date": 0.943,
+   "supplier_no": 0.943,
+   "supplier_name": 0.952,
+   "drawing_rev": 0.955,
+   "part_name": 0.958,
+   "report_no": 0.964,
+   "decision": 1.0,
+   "deviation_no": 1.0
+  }
+ },
+ "routing": [
+  {
+   "policy": "Trust the report (book if fields present and supplier says OK)",
+   "booked": 0.6933333333333334,
+   "booked_n": 208,
+   "silent_errors": 77,
+   "silent_error_rate": 0.3701923076923077,
+   "nok_lots_booked_unseen": 11,
+   "misread_booked": 54
+  },
+  {
+   "policy": "+ OCR confidence threshold (all fields >= 80)",
+   "booked": 0.5633333333333334,
+   "booked_n": 169,
+   "silent_errors": 43,
+   "silent_error_rate": 0.25443786982248523,
+   "nok_lots_booked_unseen": 9,
+   "misread_booked": 22
+  },
+  {
+   "policy": "Full rule set (this project)",
+   "booked": 0.43666666666666665,
+   "booked_n": 131,
+   "silent_errors": 5,
+   "silent_error_rate": 0.03816793893129771,
+   "nok_lots_booked_unseen": 0,
+   "misread_booked": 5
+  }
+ ],
+ "routing_all_400": [
+  {
+   "policy": "Trust the report (book if fields present and supplier says OK)",
+   "booked": 0.65,
+   "booked_n": 260,
+   "silent_errors": 87,
+   "silent_error_rate": 0.3346153846153846,
+   "nok_lots_booked_unseen": 11,
+   "misread_booked": 61
+  },
+  {
+   "policy": "+ OCR confidence threshold (all fields >= 80)",
+   "booked": 0.535,
+   "booked_n": 214,
+   "silent_errors": 48,
+   "silent_error_rate": 0.22429906542056074,
+   "nok_lots_booked_unseen": 9,
+   "misread_booked": 24
+  },
+  {
+   "policy": "Full rule set (this project)",
+   "booked": 0.43,
+   "booked_n": 172,
+   "silent_errors": 6,
+   "silent_error_rate": 0.03488372093023256,
+   "nok_lots_booked_unseen": 0,
+   "misread_booked": 5
+  }
+ ],
+ "test_documents": 300,
+ "catch": [
+  {
+   "error": "result_wrong",
+   "n": 13,
+   "caught_with_right_code": 11,
+   "stopped_any_reason": 13
+  },
+  {
+   "error": "sample_too_small",
+   "n": 7,
+   "caught_with_right_code": 5,
+   "stopped_any_reason": 7
+  },
+  {
+   "error": "outdated_revision",
+   "n": 9,
+   "caught_with_right_code": 9,
+   "stopped_any_reason": 9
+  },
+  {
+   "error": "missing_field",
+   "n": 10,
+   "caught_with_right_code": 8,
+   "stopped_any_reason": 10
+  },
+  {
+   "error": "decision_inconsistent",
+   "n": 4,
+   "caught_with_right_code": 4,
+   "stopped_any_reason": 4
+  },
+  {
+   "error": "duplicate_report",
+   "n": 11,
+   "caught_with_right_code": 9,
+   "stopped_any_reason": 11
+  },
+  {
+   "error": "part_not_from_supplier",
+   "n": 5,
+   "caught_with_right_code": 3,
+   "stopped_any_reason": 5
+  },
+  {
+   "error": "nonconforming lot (true NOK)",
+   "n": 34,
+   "caught_with_right_code": 28,
+   "stopped_any_reason": 34
+  }
+ ],
+ "grounding": [
+  {
+   "case": "correct summaries (false alarms)",
+   "n": 301,
+   "flagged": 0,
+   "rate": 0.0
+  },
+  {
+   "case": "changed number",
+   "n": 27,
+   "flagged": 22,
+   "rate": 0.815
+  },
+  {
+   "case": "wrong decision",
+   "n": 301,
+   "flagged": 301,
+   "rate": 1.0
+  },
+  {
+   "case": "invented characteristic",
+   "n": 301,
+   "flagged": 301,
+   "rate": 1.0
+  },
+  {
+   "case": "ok claim",
+   "n": 33,
+   "flagged": 33,
+   "rate": 1.0
+  },
+  {
+   "case": "wrong id",
+   "n": 295,
+   "flagged": 292,
+   "rate": 0.99
+  },
+  {
+   "case": "blamed ok characteristic",
+   "n": 301,
+   "flagged": 301,
+   "rate": 1.0
+  }
+ ],
+ "audit": {
+  "events": 1372,
+  "chain_ok": true,
+  "tamper_detected": true,
+  "first_broken_seq": 686,
+  "tampered_seq": 686,
+  "update_blocked_by_trigger": true
+ },
+ "sroie": {
+  "receipts": 586,
+  "date_acc": 0.7832764505119454,
+  "total_acc": 0.5392491467576792,
+  "both_acc": 0.46928327645051193,
+  "word_recall": 0.7795453367355691,
+  "curve": [
+   {
+    "threshold": 0,
+    "consistency_rule": false,
+    "booked": 0.6860068259385665,
+    "wrong_among_booked": 0.31592039800995025,
+    "booked_n": 402,
+    "wrong_n": 127
+   },
+   {
+    "threshold": 0,
+    "consistency_rule": true,
+    "booked": 0.40784982935153585,
+    "wrong_among_booked": 0.16736401673640167,
+    "booked_n": 239,
+    "wrong_n": 40
+   },
+   {
+    "threshold": 50,
+    "consistency_rule": false,
+    "booked": 0.4249146757679181,
+    "wrong_among_booked": 0.26907630522088355,
+    "booked_n": 249,
+    "wrong_n": 67
+   },
+   {
+    "threshold": 50,
+    "consistency_rule": true,
+    "booked": 0.2645051194539249,
+    "wrong_among_booked": 0.1032258064516129,
+    "booked_n": 155,
+    "wrong_n": 16
+   },
+   {
+    "threshold": 60,
+    "consistency_rule": false,
+    "booked": 0.3430034129692833,
+    "wrong_among_booked": 0.27860696517412936,
+    "booked_n": 201,
+    "wrong_n": 56
+   },
+   {
+    "threshold": 60,
+    "consistency_rule": true,
+    "booked": 0.22013651877133106,
+    "wrong_among_booked": 0.10852713178294573,
+    "booked_n": 129,
+    "wrong_n": 14
+   },
+   {
+    "threshold": 70,
+    "consistency_rule": false,
+    "booked": 0.2696245733788396,
+    "wrong_among_booked": 0.25949367088607594,
+    "booked_n": 158,
+    "wrong_n": 41
+   },
+   {
+    "threshold": 70,
+    "consistency_rule": true,
+    "booked": 0.16723549488054607,
+    "wrong_among_booked": 0.07142857142857142,
+    "booked_n": 98,
+    "wrong_n": 7
+   },
+   {
+    "threshold": 80,
+    "consistency_rule": false,
+    "booked": 0.20477815699658702,
+    "wrong_among_booked": 0.21666666666666667,
+    "booked_n": 120,
+    "wrong_n": 26
+   },
+   {
+    "threshold": 80,
+    "consistency_rule": true,
+    "booked": 0.12457337883959044,
+    "wrong_among_booked": 0.0273972602739726,
+    "booked_n": 73,
+    "wrong_n": 2
+   },
+   {
+    "threshold": 85,
+    "consistency_rule": false,
+    "booked": 0.17064846416382254,
+    "wrong_among_booked": 0.2,
+    "booked_n": 100,
+    "wrong_n": 20
+   },
+   {
+    "threshold": 85,
+    "consistency_rule": true,
+    "booked": 0.10580204778156997,
+    "wrong_among_booked": 0.03225806451612903,
+    "booked_n": 62,
+    "wrong_n": 2
+   },
+   {
+    "threshold": 90,
+    "consistency_rule": false,
+    "booked": 0.10238907849829351,
+    "wrong_among_booked": 0.18333333333333332,
+    "booked_n": 60,
+    "wrong_n": 11
+   },
+   {
+    "threshold": 90,
+    "consistency_rule": true,
+    "booked": 0.06143344709897611,
+    "wrong_among_booked": 0.0,
+    "booked_n": 36,
+    "wrong_n": 0
+   },
+   {
+    "threshold": 95,
+    "consistency_rule": false,
+    "booked": 0.023890784982935155,
+    "wrong_among_booked": 0.14285714285714285,
+    "booked_n": 14,
+    "wrong_n": 2
+   },
+   {
+    "threshold": 95,
+    "consistency_rule": true,
+    "booked": 0.01877133105802048,
+    "wrong_among_booked": 0.0,
+    "booked_n": 11,
+    "wrong_n": 0
+   }
+  ]
+ },
+ "stp_by_quality": {
+  "digital": 0.6551724137931034,
+  "scan_bad": 0.0,
+  "scan_clean": 0.5,
+  "scan_degraded": 0.3178294573643411
+ },
+ "stp_clean_docs": 0.5428571428571428
+}

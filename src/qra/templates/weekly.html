@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Incoming quality: week ending {{ week_ending }}</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1f2933; font-size: 10.5pt; margin: 0 auto; max-width: 860px; line-height: 1.4; background: #fff; }
+  h1 { font-size: 17pt; margin: 0 0 2px; }
+  h2 { font-size: 12pt; margin: 20px 0 6px; padding-bottom: 3px; border-bottom: 2px solid #2a6fbb; }
+  .sub { color: #5b6770; font-size: 9pt; }
+  .summary { background: #f2f6fb; border-left: 4px solid #2a6fbb; padding: 9px 12px; margin: 12px 0; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .kpi { flex: 1 1 110px; border: 1px solid #dde3ea; border-radius: 6px; padding: 7px 10px; }
+  .kpi b { display: block; font-size: 15pt; }
+  .kpi span { color: #5b6770; font-size: 8.5pt; }
+  .kpi.warn b { color: #c0392b; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 4px 0 8px; }
+  th { text-align: left; background: #eef2f6; padding: 4px 6px; font-weight: 600; }
+  td { padding: 4px 6px; border-bottom: 1px solid #e6eaee; vertical-align: top; }
+  td.num { text-align: right; white-space: nowrap; }
+  td:first-child { white-space: nowrap; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; }
+  .green { background: #3a9e5f; } .amber { background: #e0a339; } .red { background: #c0392b; }
+  .late { color: #c0392b; font-weight: 600; }
+  .none { color: #5b6770; font-style: italic; }
+  .small { font-size: 8.5pt; color: #5b6770; }
+  img { width: 100%; max-width: 640px; }
+  .foot { color: #8a959e; font-size: 8pt; margin-top: 22px; border-top: 1px solid #e6eaee; padding-top: 6px; word-break: break-all; }
+  tr { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+<h1>Incoming quality: weekly report</h1>
+<div class="sub">Week {{ week_start }} to {{ week_ending }} · generated from the inspection-report workflow · quality policy v{{ policy_version }}</div>
+<div class="summary">{{ summary }}</div>
+<div class="kpis">
+  <div class="kpi"><b>{{ kpi.received }}</b><span>reports received</span></div>
+  <div class="kpi"><b>{{ kpi.booked }}</b><span>booked</span></div>
+  <div class="kpi"><b>{{ kpi.stp }}</b><span>booked without a person</span></div>
+  <div class="kpi {{ 'warn' if kpi.rejected }}"><b>{{ kpi.rejected }}</b><span>rejected or under deviation</span></div>
+  <div class="kpi"><b>{{ kpi.open }}</b><span>open documents</span></div>
+  <div class="kpi {{ 'warn' if kpi.overdue }}"><b>{{ kpi.overdue }}</b><span>open past SLA</span></div>
+</div>
+<img src="{{ trend }}" alt="weekly trend">
+
+<h2>1. Lots rejected or released under deviation this week</h2>
+{% if rejected %}<table><tr><th>Doc</th><th>Supplier</th><th>Part</th><th>Decision</th><th>By</th><th>Summary</th></tr>
+{% for r in rejected %}<tr><td>{{ r.doc_id }}</td><td>{{ r.supplier }}</td><td>{{ r.part }}</td><td>{{ r.decision }}</td><td>{{ r.by }}</td><td class="small">{{ r.summary }}</td></tr>{% endfor %}
+</table>{% else %}<p class="none">None this week.</p>{% endif %}
+
+<h2>2. Supplier scorecard (last 8 weeks)</h2>
+<table><tr><th>Supplier</th><th class="num">Lots</th><th class="num">Rejected</th><th class="num">Deviation</th><th class="num">Rejection rate</th><th class="num">Booked without a person</th></tr>
+{% for s in scorecard %}<tr><td><span class="dot {{ s.rating }}"></span>{{ s.supplier_name }}</td><td class="num">{{ s.lots }}</td><td class="num">{{ s.rejected }}</td><td class="num">{{ s.conditional }}</td><td class="num">{{ "%.0f%%"|format(s.reject_rate * 100) }}</td><td class="num">{{ "%.0f%%"|format(s.stp * 100) }}</td></tr>{% endfor %}
+</table>
+<p class="small">Green: under 5% of lots rejected or under deviation · amber: 5-15% · red: above 15%.</p>
+
+<h2>3. Most frequent nonconformities (last 8 weeks)</h2>
+{% if pareto %}<table><tr><th>Characteristic</th><th class="num">NOK lots</th><th>Critical</th><th>Suppliers</th></tr>
+{% for p in pareto %}<tr><td>{{ p.characteristic }}</td><td class="num">{{ p.nok }}</td><td>{{ "yes" if p.critical else "" }}</td><td>{{ p.suppliers }}</td></tr>{% endfor %}
+</table>{% else %}<p class="none">No nonconformities.</p>{% endif %}
+
+<h2>4. Open documents</h2>
+{% if open %}<table><tr><th>Doc</th><th>Waiting for</th><th>Supplier</th><th>Part</th><th class="num">Age (h)</th><th class="num">SLA (h)</th></tr>
+{% for o in open %}<tr><td>{{ o.doc_id }}</td><td>{{ o.queue }}</td><td>{{ o.supplier }}</td><td>{{ o.part }}</td><td class="num {{ 'late' if o.overdue }}">{{ o.age_h }}</td><td class="num">{{ o.sla_h }}</td></tr>{% endfor %}
+</table>{% else %}<p class="none">Nothing open.</p>{% endif %}
+
+<h2>5. Why documents needed a person this week</h2>
+{% if exceptions %}<table><tr><th>Exception</th><th class="num">Documents</th><th>Meaning</th></tr>
+{% for e in exceptions %}<tr><td>{{ e.code }}</td><td class="num">{{ e.n }}</td><td>{{ e.text }}</td></tr>{% endfor %}
+</table>{% else %}<p class="none">None.</p>{% endif %}
+
+<div class="foot">Audit log: {{ audit_events }} events, hash chain {{ "intact" if audit_ok else "BROKEN at event " ~ audit_broken }}.
+Latest hash {{ audit_hash }}. Keep this report: the hash lets anyone check later that no event before it was changed.</div>
+</body>
+</html>

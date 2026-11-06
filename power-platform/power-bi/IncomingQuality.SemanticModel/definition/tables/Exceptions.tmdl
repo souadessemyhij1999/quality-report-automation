@@ -1,0 +1,24 @@
+table Exceptions
+	lineageTag: 6f0c8f12-66aa-5746-a053-b94862def7b9
+
+	column doc_id
+		dataType: string
+		lineageTag: 3be576df-2e8e-53a7-8993-d284d296bd0a
+		summarizeBy: none
+		sourceColumn: doc_id
+
+	column code
+		dataType: string
+		lineageTag: 56cac563-80fa-5c00-9a15-7364aa95d23e
+		summarizeBy: none
+		sourceColumn: code
+
+	partition Exceptions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "exceptions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"doc_id", type text}, {"code", type text}}, "en-US")
+				in
+				    Typed

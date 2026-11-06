@@ -1,0 +1,509 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "$connections": {
+      "defaultValue": {},
+      "type": "Object"
+    },
+    "$authentication": {
+      "defaultValue": {},
+      "type": "SecureObject"
+    },
+    "qra_SiteUrl (qra_SiteUrl)": {
+      "type": "String",
+      "defaultValue": "https://contoso.sharepoint.com/sites/quality"
+    },
+    "qra_ApiBaseUrl (qra_ApiBaseUrl)": {
+      "type": "String",
+      "defaultValue": "https://qra-api.azurewebsites.net"
+    },
+    "qra_ApiKey (qra_ApiKey)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_PromptId (qra_PromptId)": {
+      "type": "String",
+      "defaultValue": "<AI Builder prompt id: Inspection summary>"
+    },
+    "qra_StewardsTeamId (qra_StewardsTeamId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_StewardsChannelId (qra_StewardsChannelId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_QualityEngineers (qra_QualityEngineers)": {
+      "type": "String",
+      "defaultValue": "quality-engineers@contoso.com"
+    },
+    "qra_QmHead (qra_QmHead)": {
+      "type": "String",
+      "defaultValue": "qm-head@contoso.com"
+    },
+    "qra_Management (qra_Management)": {
+      "type": "String",
+      "defaultValue": "quality-management@contoso.com"
+    }
+  },
+  "triggers": {
+    "When_a_report_lands_in_the_inbox": {
+      "type": "OpenApiConnection",
+      "recurrence": {
+        "frequency": "Minute",
+        "interval": 3
+      },
+      "splitOn": "@triggerOutputs()?['body/value']",
+      "inputs": {
+        "host": {
+          "connectionName": "shared_sharepointonline",
+          "operationId": "GetOnNewFileItems",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+        },
+        "parameters": {
+          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+          "table": "Inspection Reports Inbox"
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    }
+  },
+  "actions": {
+    "Try": {
+      "type": "Scope",
+      "runAfter": {},
+      "actions": {
+        "Get_file_content": {
+          "type": "OpenApiConnection",
+          "runAfter": {},
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetFileContent",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+              "id": "@triggerOutputs()?['body/{Identifier}']",
+              "inferContentType": true
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Recent_report_numbers": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Get_file_content": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "GetItems",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+              "table": "Inspection Documents",
+              "$filter": "Received ge '@{addDays(utcNow(), -180)}'",
+              "$select": "ReportNo",
+              "$top": 5000
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Report_numbers_csv": {
+          "type": "Select",
+          "runAfter": {
+            "Recent_report_numbers": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "from": "@outputs('Recent_report_numbers')?['body/value']",
+            "select": "@item()?['ReportNo']"
+          }
+        },
+        "Extract_and_validate": {
+          "type": "Http",
+          "runAfter": {
+            "Report_numbers_csv": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "method": "POST",
+            "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/process",
+            "headers": {
+              "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+            },
+            "body": {
+              "$content-type": "multipart/form-data",
+              "$multipart": [
+                {
+                  "headers": {
+                    "Content-Disposition": "form-data; name=\"file\"; filename=\"@{triggerOutputs()?['body/{FilenameWithExtension}']}\""
+                  },
+                  "body": "@body('Get_file_content')"
+                },
+                {
+                  "headers": {
+                    "Content-Disposition": "form-data; name=\"received\""
+                  },
+                  "body": "@{formatDateTime(triggerOutputs()?['body/Created'], 'yyyy-MM-dd')}"
+                },
+                {
+                  "headers": {
+                    "Content-Disposition": "form-data; name=\"seen_report_nos\""
+                  },
+                  "body": "@{join(body('Report_numbers_csv'), ',')}"
+                }
+              ]
+            }
+          },
+          "runtimeConfiguration": {
+            "secureData": {
+              "properties": [
+                "inputs"
+              ]
+            }
+          },
+          "retryPolicy": {
+            "type": "exponential",
+            "count": 3,
+            "interval": "PT30S"
+          },
+          "limit": {
+            "timeout": "PT5M"
+          }
+        },
+        "Result": {
+          "type": "ParseJson",
+          "runAfter": {
+            "Extract_and_validate": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "content": "@body('Extract_and_validate')",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "object"
+                },
+                "validation": {
+                  "type": "object",
+                  "properties": {
+                    "queue": {
+                      "type": "string"
+                    },
+                    "exceptions": {
+                      "type": "array"
+                    },
+                    "canonical": {
+                      "type": "object"
+                    },
+                    "characteristics": {
+                      "type": "array"
+                    }
+                  }
+                },
+                "summary": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "Copilot_summary": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Result": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "aibuilderpredict_customprompt",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "recordId": "@parameters('qra_PromptId (qra_PromptId)')",
+              "item/requestv2/record": "@{string(body('Result')?['validation'])}",
+              "item/requestv2/supplier_remarks": "@{body('Result')?['record']?['fields']?['remarks']?['raw']}"
+            },
+            "authentication": "@parameters('$authentication')"
+          },
+          "description": "AI Builder 'Run a prompt' with power-platform/copilot/inspection-summary.prompt.md"
+        },
+        "Grounding_check": {
+          "type": "Http",
+          "runAfter": {
+            "Copilot_summary": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "method": "POST",
+            "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/grounding-check",
+            "headers": {
+              "Content-Type": "application/json",
+              "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+            },
+            "body": {
+              "summary": "@{outputs('Copilot_summary')?['body/responsev2/predictionOutput/text']}",
+              "canonical": "@body('Result')?['validation']?['canonical']",
+              "characteristics": "@body('Result')?['validation']?['characteristics']"
+            }
+          },
+          "runtimeConfiguration": {
+            "secureData": {
+              "properties": [
+                "inputs"
+              ]
+            }
+          }
+        },
+        "Summary_to_use": {
+          "type": "Compose",
+          "runAfter": {
+            "Grounding_check": [
+              "Succeeded",
+              "Failed"
+            ]
+          },
+          "inputs": "@if(equals(body('Grounding_check')?['ok'], true), outputs('Copilot_summary')?['body/responsev2/predictionOutput/text'], body('Result')?['summary']?['text'])",
+          "description": "Copilot text only if every number/ID/name checks out; otherwise the template summary from the API"
+        },
+        "Status": {
+          "type": "Compose",
+          "runAfter": {
+            "Summary_to_use": [
+              "Succeeded"
+            ]
+          },
+          "inputs": "@if(equals(body('Result')?['validation']?['queue'], 'auto_approved'), 'booked', body('Result')?['validation']?['queue'])"
+        },
+        "Create_document_item": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Status": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "PostItem",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+              "table": "Inspection Documents",
+              "item/Title": "@{triggerOutputs()?['body/{FilenameWithExtension}']}",
+              "item/DocId": "@{triggerOutputs()?['body/ID']}",
+              "item/Received": "@triggerOutputs()?['body/Created']",
+              "item/Status/Value": "@outputs('Status')",
+              "item/SupplierNo": "@body('Result')?['validation']?['canonical']?['supplier_no']",
+              "item/SupplierName": "@body('Result')?['validation']?['canonical']?['supplier_name']",
+              "item/PartNo": "@body('Result')?['validation']?['canonical']?['part_no']",
+              "item/ReportNo": "@body('Result')?['validation']?['canonical']?['report_no']",
+              "item/LotNo": "@body('Result')?['validation']?['canonical']?['lot_no']",
+              "item/LotSize": "@body('Result')?['validation']?['canonical']?['lot_size']",
+              "item/SampleSize": "@body('Result')?['validation']?['canonical']?['sample_size']",
+              "item/NokCount": "@body('Result')?['validation']?['canonical']?['n_nok']",
+              "item/PageConfidence": "@body('Result')?['record']?['page_conf']",
+              "item/OpenExceptions": "@{join(xpath(xml(json(concat('{\"r\":{\"e\":', string(body('Result')?['validation']?['exceptions']), '}}'))), '//e/message/text()'), decodeUriComponent('%0A'))}",
+              "item/Summary": "@{outputs('Summary_to_use')}",
+              "item/SummarySource/Value": "@{if(equals(body('Grounding_check')?['ok'], true), 'copilot', 'template')}",
+              "item/RecordJson": "@{string(body('Result')?['record'])}",
+              "item/ValidationJson": "@{string(body('Result')?['validation'])}",
+              "item/BookedAt": "@{if(equals(outputs('Status'), 'booked'), utcNow(), null)}"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Audit_processed": {
+          "type": "Http",
+          "runAfter": {
+            "Create_document_item": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "method": "POST",
+            "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/audit",
+            "headers": {
+              "Content-Type": "application/json",
+              "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+            },
+            "body": {
+              "actor": "flow:intake",
+              "action": "validated",
+              "doc_id": "@{triggerOutputs()?['body/ID']}",
+              "payload": {
+                "status": "@{outputs('Status')}",
+                "exceptions": "@body('Result')?['validation']?['exceptions']"
+              }
+            }
+          },
+          "runtimeConfiguration": {
+            "secureData": {
+              "properties": [
+                "inputs"
+              ]
+            }
+          },
+          "description": "Appends to the hash-chained audit log (API writes the SharePoint 'Inspection Audit Log' item)."
+        },
+        "Route": {
+          "type": "Switch",
+          "runAfter": {
+            "Create_document_item": [
+              "Succeeded"
+            ]
+          },
+          "expression": "@outputs('Status')",
+          "cases": {
+            "Data_check": {
+              "case": "data_review",
+              "actions": {
+                "Tell_the_data_stewards": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_teams",
+                      "operationId": "PostMessageToConversation",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams"
+                    },
+                    "parameters": {
+                      "poster": "Flow bot",
+                      "location": "Channel",
+                      "body/recipient/groupId": "@parameters('qra_StewardsTeamId (qra_StewardsTeamId)')",
+                      "body/recipient/channelId": "@parameters('qra_StewardsChannelId (qra_StewardsChannelId)')",
+                      "body/messageBody": "<p>@{triggerOutputs()?['body/{FilenameWithExtension}']} needs a data check: @{body('Result')?['validation']?['next_step']}</p><p>@{outputs('Summary_to_use')}</p>"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              }
+            },
+            "Quality": {
+              "case": "quality_decision",
+              "actions": {
+                "Start_quality_approval": {
+                  "type": "Workflow",
+                  "inputs": {
+                    "host": {
+                      "workflowReferenceName": "<id of 'Inspection - quality decision' child flow>"
+                    },
+                    "body": {
+                      "text": "@{outputs('Create_document_item')?['body/ID']}"
+                    }
+                  }
+                }
+              }
+            },
+            "Supplier": {
+              "case": "supplier_request",
+              "actions": {
+                "Ask_supplier_for_a_readable_copy": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_office365",
+                      "operationId": "SendEmailV2",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                    },
+                    "parameters": {
+                      "emailMessage/To": "@{triggerOutputs()?['body/SupplierContact']}",
+                      "emailMessage/Subject": "Inspection report not readable: please resend as PDF",
+                      "emailMessage/Body": "<p>We could not read the inspection report @{triggerOutputs()?['body/{FilenameWithExtension}']} reliably (scan quality). Please send it again as a PDF generated from your system, not a scan. Thank you.</p>"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "actions": {}
+          }
+        }
+      }
+    },
+    "Catch": {
+      "type": "Scope",
+      "runAfter": {
+        "Try": [
+          "Failed",
+          "TimedOut"
+        ]
+      },
+      "actions": {
+        "Filter_failed_actions": {
+          "type": "Query",
+          "runAfter": {},
+          "inputs": {
+            "from": "@result('Try')",
+            "where": "@equals(item()['status'], 'Failed')"
+          }
+        },
+        "Park_in_dead_letter": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Filter_failed_actions": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_sharepointonline",
+              "operationId": "PostItem",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+            },
+            "parameters": {
+              "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+              "table": "Inspection Dead Letter",
+              "item/Title": "@{triggerOutputs()?['body/{FilenameWithExtension}']}",
+              "item/DocId": "@{triggerOutputs()?['body/ID']}",
+              "item/FileLink": "@{triggerOutputs()?['body/{Link}']}",
+              "item/Error": "@{string(body('Filter_failed_actions'))}",
+              "item/FlowRunUrl": "@{concat('https://make.powerautomate.com/environments/', workflow()?['tags']?['environmentName'], '/flows/', workflow()?['name'], '/runs/', workflow()?['run']?['name'])}"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Alert_the_team": {
+          "type": "OpenApiConnection",
+          "runAfter": {
+            "Park_in_dead_letter": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "host": {
+              "connectionName": "shared_teams",
+              "operationId": "PostMessageToConversation",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams"
+            },
+            "parameters": {
+              "poster": "Flow bot",
+              "location": "Channel",
+              "body/recipient/groupId": "@parameters('qra_StewardsTeamId (qra_StewardsTeamId)')",
+              "body/recipient/channelId": "@parameters('qra_StewardsChannelId (qra_StewardsChannelId)')",
+              "body/messageBody": "<p><b>Processing failed</b> for @{triggerOutputs()?['body/{FilenameWithExtension}']} after retries. It's in the dead-letter list; nothing was booked.</p>"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "description": "Runs only if anything in Try failed or timed out: the document is never lost, never half-booked."
+    }
+  },
+  "outputs": {}
+}

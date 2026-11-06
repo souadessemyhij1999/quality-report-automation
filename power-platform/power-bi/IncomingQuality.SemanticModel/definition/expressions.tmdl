@@ -1,0 +1,5 @@
+expression ExportFolder = "C:\qra\exports\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 3d9ee6e0-2997-5452-8c98-1b7fcce24bea
+
+	annotation PBI_ResultType = Text
+

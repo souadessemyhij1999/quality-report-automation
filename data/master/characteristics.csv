@@ -1,0 +1,100 @@
+part_no,char_no,characteristic,nominal,upper_tol,lower_tol,unit,critical,type
+4A01211-01,1,Outer diameter,22.0,0.021,0.0,mm,True,variable
+4A01211-01,2,Inner diameter,16.0,0.018,0.0,mm,True,variable
+4A01211-01,3,Length,18.0,0.1,0.1,mm,False,variable
+4A01211-01,4,Chamfer,0.5,0.1,0.1,mm,False,variable
+4A01211-01,5,Surface free of scratches,,,,,False,attribute
+5B01248-02,1,Outer diameter,27.5,0.021,0.0,mm,True,variable
+5B01248-02,2,Inner diameter,20.0,0.018,0.0,mm,True,variable
+5B01248-02,3,Length,22.5,0.1,0.1,mm,False,variable
+5B01248-02,4,Chamfer,0.5,0.1,0.1,mm,False,variable
+5B01248-02,5,Surface free of scratches,,,,,False,attribute
+7C01285-03,1,Outer diameter,17.6,0.021,0.0,mm,True,variable
+7C01285-03,2,Inner diameter,12.8,0.018,0.0,mm,True,variable
+7C01285-03,3,Length,14.4,0.1,0.1,mm,False,variable
+7C01285-03,4,Chamfer,0.5,0.1,0.1,mm,False,variable
+7C01285-03,5,Surface free of scratches,,,,,False,attribute
+4A02211-01,1,Free length,34.5,0.3,0.3,mm,True,variable
+4A02211-01,2,Wire diameter,1.2,0.02,0.02,mm,False,variable
+4A02211-01,3,Spring force at 25 mm,48.0,4.0,4.0,N,True,variable
+4A02211-01,4,No cracks,,,,,False,attribute
+4A02211-01,5,Coating complete,,,,,False,attribute
+5B02248-02,1,Free length,43.12,0.3,0.3,mm,True,variable
+5B02248-02,2,Wire diameter,1.5,0.02,0.02,mm,False,variable
+5B02248-02,3,Spring force at 25 mm,48.0,4.0,4.0,N,True,variable
+5B02248-02,4,No cracks,,,,,False,attribute
+5B02248-02,5,Coating complete,,,,,False,attribute
+7C02285-03,1,Free length,27.6,0.3,0.3,mm,True,variable
+7C02285-03,2,Wire diameter,0.96,0.02,0.02,mm,False,variable
+7C02285-03,3,Spring force at 25 mm,48.0,4.0,4.0,N,True,variable
+7C02285-03,4,No cracks,,,,,False,attribute
+7C02285-03,5,Coating complete,,,,,False,attribute
+4A03211-01,1,Flatness,0.1,0.0,0.1,mm,False,variable
+4A03211-01,2,Hole distance,45.0,0.05,0.05,mm,True,variable
+4A03211-01,3,Wall thickness,2.5,0.15,0.15,mm,False,variable
+4A03211-01,4,Hole diameter,6.4,0.1,0.0,mm,True,variable
+4A03211-01,5,Overall height,31.2,0.2,0.2,mm,False,variable
+4A03211-01,6,No burr,,,,,False,attribute
+4A03211-01,7,Colour as master sample,,,,,False,attribute
+5B03248-02,1,Flatness,0.1,0.0,0.1,mm,False,variable
+5B03248-02,2,Hole distance,56.25,0.05,0.05,mm,True,variable
+5B03248-02,3,Wall thickness,3.12,0.15,0.15,mm,False,variable
+5B03248-02,4,Hole diameter,8.0,0.1,0.0,mm,True,variable
+5B03248-02,5,Overall height,39.0,0.2,0.2,mm,False,variable
+5B03248-02,6,No burr,,,,,False,attribute
+5B03248-02,7,Colour as master sample,,,,,False,attribute
+7C03285-03,1,Flatness,0.1,0.0,0.1,mm,False,variable
+7C03285-03,2,Hole distance,36.0,0.05,0.05,mm,True,variable
+7C03285-03,3,Wall thickness,2.0,0.15,0.15,mm,False,variable
+7C03285-03,4,Hole diameter,5.12,0.1,0.0,mm,True,variable
+7C03285-03,5,Overall height,24.96,0.2,0.2,mm,False,variable
+7C03285-03,6,No burr,,,,,False,attribute
+7C03285-03,7,Colour as master sample,,,,,False,attribute
+4A04211-01,1,Diameter bearing seat,12.0,0.0,0.011,mm,True,variable
+4A04211-01,2,Total length,140.0,0.2,0.2,mm,False,variable
+4A04211-01,3,Runout,0.03,0.0,0.03,mm,True,variable
+4A04211-01,4,Surface roughness Ra,0.4,0.0,0.4,µm,False,variable
+4A04211-01,5,Groove width,1.1,0.06,0.0,mm,False,variable
+4A04211-01,6,Hardness,58.0,4.0,0.0,HRC,True,variable
+5B04248-02,1,Diameter bearing seat,15.0,0.0,0.011,mm,True,variable
+5B04248-02,2,Total length,175.0,0.2,0.2,mm,False,variable
+5B04248-02,3,Runout,0.03,0.0,0.03,mm,True,variable
+5B04248-02,4,Surface roughness Ra,0.4,0.0,0.4,µm,False,variable
+5B04248-02,5,Groove width,1.38,0.06,0.0,mm,False,variable
+5B04248-02,6,Hardness,58.0,4.0,0.0,HRC,True,variable
+7C04285-03,1,Diameter bearing seat,9.6,0.0,0.011,mm,True,variable
+7C04285-03,2,Total length,112.0,0.2,0.2,mm,False,variable
+7C04285-03,3,Runout,0.03,0.0,0.03,mm,True,variable
+7C04285-03,4,Surface roughness Ra,0.4,0.0,0.4,µm,False,variable
+7C04285-03,5,Groove width,0.88,0.06,0.0,mm,False,variable
+7C04285-03,6,Hardness,58.0,4.0,0.0,HRC,True,variable
+4A05211-01,1,Bend angle,90.0,1.0,1.0,°,False,variable
+4A05211-01,2,Slot width,8.2,0.15,0.0,mm,True,variable
+4A05211-01,3,Sheet thickness,3.0,0.12,0.12,mm,False,variable
+4A05211-01,4,Hole position X,25.0,0.1,0.1,mm,True,variable
+4A05211-01,5,No burr,,,,,False,attribute
+5B05248-02,1,Bend angle,90.0,1.0,1.0,°,False,variable
+5B05248-02,2,Slot width,10.25,0.15,0.0,mm,True,variable
+5B05248-02,3,Sheet thickness,3.75,0.12,0.12,mm,False,variable
+5B05248-02,4,Hole position X,31.25,0.1,0.1,mm,True,variable
+5B05248-02,5,No burr,,,,,False,attribute
+7C05285-03,1,Bend angle,90.0,1.0,1.0,°,False,variable
+7C05285-03,2,Slot width,6.56,0.15,0.0,mm,True,variable
+7C05285-03,3,Sheet thickness,2.4,0.12,0.12,mm,False,variable
+7C05285-03,4,Hole position X,20.0,0.1,0.1,mm,True,variable
+7C05285-03,5,No burr,,,,,False,attribute
+4A06211-01,1,Thickness,1.5,0.08,0.08,mm,True,variable
+4A06211-01,2,Shore hardness,70.0,5.0,5.0,Shore A,False,variable
+4A06211-01,3,Inner diameter,38.0,0.3,0.3,mm,False,variable
+4A06211-01,4,No flash,,,,,False,attribute
+4A06211-01,5,Surface free of pores,,,,,False,attribute
+5B06248-02,1,Thickness,1.88,0.08,0.08,mm,True,variable
+5B06248-02,2,Shore hardness,70.0,5.0,5.0,Shore A,False,variable
+5B06248-02,3,Inner diameter,47.5,0.3,0.3,mm,False,variable
+5B06248-02,4,No flash,,,,,False,attribute
+5B06248-02,5,Surface free of pores,,,,,False,attribute
+7C06285-03,1,Thickness,1.2,0.08,0.08,mm,True,variable
+7C06285-03,2,Shore hardness,70.0,5.0,5.0,Shore A,False,variable
+7C06285-03,3,Inner diameter,30.4,0.3,0.3,mm,False,variable
+7C06285-03,4,No flash,,,,,False,attribute
+7C06285-03,5,Surface free of pores,,,,,False,attribute

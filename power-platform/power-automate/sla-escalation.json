@@ -1,0 +1,140 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "$connections": {
+      "defaultValue": {},
+      "type": "Object"
+    },
+    "$authentication": {
+      "defaultValue": {},
+      "type": "SecureObject"
+    },
+    "qra_SiteUrl (qra_SiteUrl)": {
+      "type": "String",
+      "defaultValue": "https://contoso.sharepoint.com/sites/quality"
+    },
+    "qra_ApiBaseUrl (qra_ApiBaseUrl)": {
+      "type": "String",
+      "defaultValue": "https://qra-api.azurewebsites.net"
+    },
+    "qra_ApiKey (qra_ApiKey)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_PromptId (qra_PromptId)": {
+      "type": "String",
+      "defaultValue": "<AI Builder prompt id: Inspection summary>"
+    },
+    "qra_StewardsTeamId (qra_StewardsTeamId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_StewardsChannelId (qra_StewardsChannelId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_QualityEngineers (qra_QualityEngineers)": {
+      "type": "String",
+      "defaultValue": "quality-engineers@contoso.com"
+    },
+    "qra_QmHead (qra_QmHead)": {
+      "type": "String",
+      "defaultValue": "qm-head@contoso.com"
+    },
+    "qra_Management (qra_Management)": {
+      "type": "String",
+      "defaultValue": "quality-management@contoso.com"
+    }
+  },
+  "triggers": {
+    "Every_hour_on_workdays": {
+      "type": "Recurrence",
+      "recurrence": {
+        "frequency": "Hour",
+        "interval": 1,
+        "timeZone": "W. Europe Standard Time",
+        "schedule": {
+          "weekDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ]
+        }
+      }
+    }
+  },
+  "actions": {
+    "Open_documents": {
+      "type": "OpenApiConnection",
+      "runAfter": {},
+      "inputs": {
+        "host": {
+          "connectionName": "shared_sharepointonline",
+          "operationId": "GetItems",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+        },
+        "parameters": {
+          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+          "table": "Inspection Documents",
+          "$filter": "Status eq 'data_review' or Status eq 'quality_decision' or Status eq 'qm_approval' or Status eq 'supplier_request'",
+          "$top": 1000
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    },
+    "Overdue": {
+      "type": "Query",
+      "runAfter": {
+        "Open_documents": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "from": "@outputs('Open_documents')?['body/value']",
+        "where": "@greater(div(sub(ticks(utcNow()), ticks(item()?['Received'])), 36000000000), if(equals(item()?['Status/Value'], 'data_review'), 8, if(equals(item()?['Status/Value'], 'supplier_request'), 72, 24)))"
+      },
+      "description": "SLA hours per queue as in config/quality_policy.yaml: data 8, quality 24, supplier 72"
+    },
+    "Any_overdue": {
+      "type": "If",
+      "runAfter": {
+        "Overdue": [
+          "Succeeded"
+        ]
+      },
+      "expression": {
+        "greater": [
+          "@length(body('Overdue'))",
+          0
+        ]
+      },
+      "actions": {
+        "Escalate": {
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_teams",
+              "operationId": "PostMessageToConversation",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams"
+            },
+            "parameters": {
+              "poster": "Flow bot",
+              "location": "Channel",
+              "body/recipient/groupId": "@parameters('qra_StewardsTeamId (qra_StewardsTeamId)')",
+              "body/recipient/channelId": "@parameters('qra_StewardsChannelId (qra_StewardsChannelId)')",
+              "body/messageBody": "<p><b>@{length(body('Overdue'))} inspection documents are past their SLA.</b> Oldest first in the review app.</p>"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "else": {
+        "actions": {}
+      }
+    }
+  },
+  "outputs": {}
+}

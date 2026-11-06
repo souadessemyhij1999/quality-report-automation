@@ -1,0 +1,400 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "$connections": {
+      "defaultValue": {},
+      "type": "Object"
+    },
+    "$authentication": {
+      "defaultValue": {},
+      "type": "SecureObject"
+    },
+    "qra_SiteUrl (qra_SiteUrl)": {
+      "type": "String",
+      "defaultValue": "https://contoso.sharepoint.com/sites/quality"
+    },
+    "qra_ApiBaseUrl (qra_ApiBaseUrl)": {
+      "type": "String",
+      "defaultValue": "https://qra-api.azurewebsites.net"
+    },
+    "qra_ApiKey (qra_ApiKey)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_PromptId (qra_PromptId)": {
+      "type": "String",
+      "defaultValue": "<AI Builder prompt id: Inspection summary>"
+    },
+    "qra_StewardsTeamId (qra_StewardsTeamId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_StewardsChannelId (qra_StewardsChannelId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_QualityEngineers (qra_QualityEngineers)": {
+      "type": "String",
+      "defaultValue": "quality-engineers@contoso.com"
+    },
+    "qra_QmHead (qra_QmHead)": {
+      "type": "String",
+      "defaultValue": "qm-head@contoso.com"
+    },
+    "qra_Management (qra_Management)": {
+      "type": "String",
+      "defaultValue": "quality-management@contoso.com"
+    }
+  },
+  "triggers": {
+    "manual": {
+      "type": "Request",
+      "kind": "Button",
+      "inputs": {
+        "schema": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "title": "ItemId",
+              "type": "string",
+              "x-ms-content-hint": "TEXT"
+            }
+          },
+          "required": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "actions": {
+    "Get_document": {
+      "type": "OpenApiConnection",
+      "runAfter": {},
+      "inputs": {
+        "host": {
+          "connectionName": "shared_sharepointonline",
+          "operationId": "GetItem",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+        },
+        "parameters": {
+          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+          "table": "Inspection Documents",
+          "id": "@triggerBody()['text']"
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    },
+    "Document": {
+      "type": "Compose",
+      "runAfter": {
+        "Get_document": [
+          "Succeeded"
+        ]
+      },
+      "inputs": "@body('Get_document')"
+    },
+    "Correctors": {
+      "type": "Http",
+      "runAfter": {
+        "Document": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "method": "GET",
+        "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/audit/correctors?doc_id=@{outputs('Document')?['DocId']}",
+        "headers": {
+          "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+        }
+      },
+      "description": "who corrected this document's data: they may not decide on it (four-eyes)"
+    },
+    "Quality_decision": {
+      "type": "OpenApiConnectionWebhook",
+      "runAfter": {
+        "Correctors": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "host": {
+          "connectionName": "shared_approvals",
+          "operationId": "StartAndWaitForAnApproval",
+          "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals"
+        },
+        "parameters": {
+          "approvalType": "CustomResponse",
+          "WebhookApprovalCreationInput/title": "Lot decision: @{outputs('Document')?['PartNo']} from @{outputs('Document')?['SupplierName']}",
+          "WebhookApprovalCreationInput/responseOptions": [
+            "Accept",
+            "Reject",
+            "Conditional release"
+          ],
+          "WebhookApprovalCreationInput/assignedTo": "@parameters('qra_QualityEngineers (qra_QualityEngineers)')",
+          "WebhookApprovalCreationInput/details": "@{outputs('Document')?['Summary']}\n\n**Open points:**\n@{outputs('Document')?['OpenExceptions']}",
+          "WebhookApprovalCreationInput/itemLink": "@{outputs('Document')?['{Link}']}",
+          "WebhookApprovalCreationInput/enableNotifications": true,
+          "WebhookApprovalCreationInput/enableReassignment": true
+        },
+        "authentication": "@parameters('$authentication')"
+      }
+    },
+    "Engineer": {
+      "type": "Compose",
+      "runAfter": {
+        "Quality_decision": [
+          "Succeeded"
+        ]
+      },
+      "inputs": "@first(body('Quality_decision')?['responses'])"
+    },
+    "Four_eyes_ok": {
+      "type": "If",
+      "runAfter": {
+        "Engineer": [
+          "Succeeded"
+        ]
+      },
+      "expression": {
+        "not": {
+          "contains": [
+            "@body('Correctors')",
+            "@outputs('Engineer')?['responder/email']"
+          ]
+        }
+      },
+      "actions": {
+        "Which_decision": {
+          "type": "Switch",
+          "runAfter": {},
+          "expression": "@body('Quality_decision')?['outcome']",
+          "cases": {
+            "Conditional": {
+              "case": "Conditional release",
+              "actions": {
+                "QM_head_approval": {
+                  "type": "OpenApiConnectionWebhook",
+                  "runAfter": {},
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_approvals",
+                      "operationId": "StartAndWaitForAnApproval",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals"
+                    },
+                    "parameters": {
+                      "approvalType": "Basic",
+                      "WebhookApprovalCreationInput/title": "Conditional release: @{outputs('Document')?['PartNo']} lot @{outputs('Document')?['LotNo']}",
+                      "WebhookApprovalCreationInput/assignedTo": "@parameters('qra_QmHead (qra_QmHead)')",
+                      "WebhookApprovalCreationInput/details": "Proposed by @{outputs('Engineer')?['responder/displayName']}: @{outputs('Engineer')?['comments']}\n\n@{outputs('Document')?['Summary']}"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                },
+                "QM_approved_by_someone_else": {
+                  "type": "If",
+                  "runAfter": {
+                    "QM_head_approval": [
+                      "Succeeded"
+                    ]
+                  },
+                  "expression": {
+                    "and": [
+                      {
+                        "equals": [
+                          "@body('QM_head_approval')?['outcome']",
+                          "Approve"
+                        ]
+                      },
+                      {
+                        "not": {
+                          "equals": [
+                            "@first(body('QM_head_approval')?['responses'])?['responder/email']",
+                            "@outputs('Engineer')?['responder/email']"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "actions": {
+                    "Book_conditional": {
+                      "type": "OpenApiConnection",
+                      "runAfter": {},
+                      "inputs": {
+                        "host": {
+                          "connectionName": "shared_sharepointonline",
+                          "operationId": "PatchItem",
+                          "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                        },
+                        "parameters": {
+                          "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+                          "table": "Inspection Documents",
+                          "id": "@outputs('Document')?['ID']",
+                          "item/Status/Value": "booked",
+                          "item/Decision/Value": "conditional",
+                          "item/DecidedBy/Claims": "@outputs('Engineer')?['responder/email']",
+                          "item/QmApprovedBy/Claims": "@first(body('QM_head_approval')?['responses'])?['responder/email']",
+                          "item/BookedAt": "@utcNow()"
+                        },
+                        "authentication": "@parameters('$authentication')"
+                      }
+                    }
+                  },
+                  "else": {
+                    "actions": {
+                      "Back_to_quality_decision": {
+                        "type": "OpenApiConnection",
+                        "runAfter": {},
+                        "inputs": {
+                          "host": {
+                            "connectionName": "shared_sharepointonline",
+                            "operationId": "PatchItem",
+                            "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                          },
+                          "parameters": {
+                            "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+                            "table": "Inspection Documents",
+                            "id": "@outputs('Document')?['ID']",
+                            "item/Status/Value": "quality_decision"
+                          },
+                          "authentication": "@parameters('$authentication')"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "Reject": {
+              "case": "Reject",
+              "actions": {
+                "Book_rejected": {
+                  "type": "OpenApiConnection",
+                  "runAfter": {},
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_sharepointonline",
+                      "operationId": "PatchItem",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                    },
+                    "parameters": {
+                      "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+                      "table": "Inspection Documents",
+                      "id": "@outputs('Document')?['ID']",
+                      "item/Status/Value": "booked",
+                      "item/Decision/Value": "reject",
+                      "item/DecidedBy/Claims": "@outputs('Engineer')?['responder/email']",
+                      "item/BookedAt": "@utcNow()"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                },
+                "Request_8D_from_supplier": {
+                  "type": "OpenApiConnection",
+                  "runAfter": {
+                    "Book_rejected": [
+                      "Succeeded"
+                    ]
+                  },
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_office365",
+                      "operationId": "SendEmailV2",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                    },
+                    "parameters": {
+                      "emailMessage/To": "@{outputs('Document')?['SupplierContact']}",
+                      "emailMessage/Subject": "Lot rejected: @{outputs('Document')?['PartNo']} lot @{outputs('Document')?['LotNo']} - 8D report requested",
+                      "emailMessage/Body": "<p>@{outputs('Document')?['Summary']}</p><p>Please send an 8D report within 10 working days.</p>"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              }
+            },
+            "Accept": {
+              "case": "Accept",
+              "actions": {
+                "Book_accepted": {
+                  "type": "OpenApiConnection",
+                  "runAfter": {},
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_sharepointonline",
+                      "operationId": "PatchItem",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+                    },
+                    "parameters": {
+                      "dataset": "@parameters('qra_SiteUrl (qra_SiteUrl)')",
+                      "table": "Inspection Documents",
+                      "id": "@outputs('Document')?['ID']",
+                      "item/Status/Value": "booked",
+                      "item/Decision/Value": "accept",
+                      "item/DecidedBy/Claims": "@outputs('Engineer')?['responder/email']",
+                      "item/BookedAt": "@utcNow()"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "actions": {}
+          }
+        },
+        "Audit_decision": {
+          "type": "Http",
+          "runAfter": {
+            "Which_decision": [
+              "Succeeded"
+            ]
+          },
+          "inputs": {
+            "method": "POST",
+            "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/audit",
+            "headers": {
+              "Content-Type": "application/json",
+              "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+            },
+            "body": {
+              "actor": "@{outputs('Engineer')?['responder/email']}",
+              "action": "quality_decision",
+              "doc_id": "@{outputs('Document')?['DocId']}",
+              "payload": {
+                "outcome": "@{body('Quality_decision')?['outcome']}",
+                "comment": "@{outputs('Engineer')?['comments']}"
+              }
+            }
+          },
+          "runtimeConfiguration": {
+            "secureData": {
+              "properties": [
+                "inputs"
+              ]
+            }
+          },
+          "description": "Appends to the hash-chained audit log (API writes the SharePoint 'Inspection Audit Log' item)."
+        }
+      },
+      "else": {
+        "actions": {
+          "Restart_with_someone_else": {
+            "type": "Workflow",
+            "inputs": {
+              "host": {
+                "workflowReferenceName": "<this flow's id>"
+              },
+              "body": {
+                "text": "@triggerBody()['text']"
+              }
+            },
+            "description": "the responder had corrected the data themselves; the approval is started again (Approvals lets a colleague take it)"
+          }
+        }
+      }
+    }
+  },
+  "outputs": {}
+}

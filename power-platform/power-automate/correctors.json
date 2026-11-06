@@ -1,0 +1,108 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "$connections": {
+      "defaultValue": {},
+      "type": "Object"
+    },
+    "$authentication": {
+      "defaultValue": {},
+      "type": "SecureObject"
+    },
+    "qra_SiteUrl (qra_SiteUrl)": {
+      "type": "String",
+      "defaultValue": "https://contoso.sharepoint.com/sites/quality"
+    },
+    "qra_ApiBaseUrl (qra_ApiBaseUrl)": {
+      "type": "String",
+      "defaultValue": "https://qra-api.azurewebsites.net"
+    },
+    "qra_ApiKey (qra_ApiKey)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_PromptId (qra_PromptId)": {
+      "type": "String",
+      "defaultValue": "<AI Builder prompt id: Inspection summary>"
+    },
+    "qra_StewardsTeamId (qra_StewardsTeamId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_StewardsChannelId (qra_StewardsChannelId)": {
+      "type": "String",
+      "defaultValue": ""
+    },
+    "qra_QualityEngineers (qra_QualityEngineers)": {
+      "type": "String",
+      "defaultValue": "quality-engineers@contoso.com"
+    },
+    "qra_QmHead (qra_QmHead)": {
+      "type": "String",
+      "defaultValue": "qm-head@contoso.com"
+    },
+    "qra_Management (qra_Management)": {
+      "type": "String",
+      "defaultValue": "quality-management@contoso.com"
+    }
+  },
+  "triggers": {
+    "manual": {
+      "type": "Request",
+      "kind": "PowerAppV2",
+      "inputs": {
+        "schema": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "title": "DocId",
+              "type": "string",
+              "x-ms-content-hint": "TEXT"
+            }
+          },
+          "required": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "actions": {
+    "Who_corrected": {
+      "type": "Http",
+      "runAfter": {},
+      "inputs": {
+        "method": "GET",
+        "uri": "@{parameters('qra_ApiBaseUrl (qra_ApiBaseUrl)')}/audit/correctors?doc_id=@{triggerBody()['text']}",
+        "headers": {
+          "x-api-key": "@parameters('qra_ApiKey (qra_ApiKey)')"
+        }
+      }
+    },
+    "Back_to_the_app": {
+      "type": "Response",
+      "kind": "PowerApp",
+      "runAfter": {
+        "Who_corrected": [
+          "Succeeded"
+        ]
+      },
+      "inputs": {
+        "statusCode": 200,
+        "body": {
+          "correctors": "@{join(body('Who_corrected'), ',')}"
+        },
+        "schema": {
+          "type": "object",
+          "properties": {
+            "correctors": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "outputs": {}
+}

@@ -1,0 +1,16 @@
+relationship dd1b0743-190e-5ff4-b568-35a3378f9bdd
+	fromColumn: Characteristics.doc_id
+	toColumn: Documents.doc_id
+
+relationship 1ed737fc-2e04-5ae2-bfcf-38bb7b42665d
+	fromColumn: Exceptions.doc_id
+	toColumn: Documents.doc_id
+
+relationship 5976cacb-90bd-5cc5-bf4a-3e516c976f19
+	fromColumn: Audit.doc_id
+	toColumn: Documents.doc_id
+	isActive: false
+
+relationship 02e77b9a-e513-5bc0-b563-27c28dcb555e
+	fromColumn: Documents.supplier_no
+	toColumn: Suppliers.supplier_no

@@ -1,0 +1,152 @@
+# Power Apps canvas app: the review screen (pa.yaml source, Power Fx). Left: the open documents and the PDF.
+# Right: the extracted fields with their OCR confidence, the open exceptions, and the actions.
+# Data sources: SharePoint 'Inspection Documents' and 'Inspection Reports Inbox'; the flows
+# 'Inspection-Revalidate' (calls POST /validate with the corrected record) and 'Inspection-Qualitydecision'.
+# Hand-written, not exported from a tenant: paste the controls into Power Apps Studio and let it fix control versions.
+Screens:
+  ReviewScreen:
+    Properties:
+      Fill: =RGBA(248, 250, 252, 1)
+      OnVisible: =Set(varMe, User().Email)
+    Children:
+      - QueueGallery:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Items: |-
+              =SortByColumns(
+                Filter('Inspection Documents', Status.Value in ["data_review", "quality_decision", "qm_approval", "supplier_request"]),
+                "Received", SortOrder.Ascending)
+            TemplateSize: =64
+            X: =0
+            Y: =0
+            Width: =300
+            Height: =Parent.Height
+            OnSelect: =Set(varDoc, ThisItem); Set(varRecord, ParseJSON(ThisItem.RecordJson)); Set(varValidation, ParseJSON(ThisItem.ValidationJson))
+          Children:
+            - DocTitle:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =ThisItem.DocId & " · " & Coalesce(ThisItem.SupplierName, "supplier not read")
+                  FontWeight: =FontWeight.Semibold
+                  Width: =280
+            - DocMeta:
+                Control: Label@2.5.1
+                Properties:
+                  Text: |-
+                    =Switch(ThisItem.Status.Value, "data_review", "Data check", "quality_decision", "Quality decision",
+                            "qm_approval", "QM approval", "Waiting for supplier") & " · " &
+                     Text(DateDiff(ThisItem.Received, Now(), TimeUnit.Hours)) & " h"
+                  Color: |-
+                    =If(DateDiff(ThisItem.Received, Now(), TimeUnit.Hours) >
+                        Switch(ThisItem.Status.Value, "data_review", 8, "supplier_request", 72, 24), Color.Red, Color.DimGray)
+                  Y: =30
+                  Width: =280
+      - PdfView:
+          Control: PdfViewer@2.1.0
+          Properties:
+            # the inbox file behind this document (DocId = the inbox item ID, set by the intake flow)
+            Document: =LookUp('Inspection Reports Inbox', ID = Value(varDoc.DocId)).'Link to item'
+            X: =300
+            Y: =0
+            Width: =560
+            Height: =Parent.Height
+      - SummaryLabel:
+          Control: Label@2.5.1
+          Properties:
+            Text: =varDoc.Summary & If(varDoc.SummarySource.Value = "copilot", "  (Copilot, checked)", "")
+            Fill: =RGBA(242, 246, 251, 1)
+            X: =872
+            Y: =8
+            Width: =480
+            Height: =96
+      - FieldsGallery:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            # one row per extracted field: name, value, confidence; red when below the policy threshold (80)
+            Items: |-
+              =ForAll(
+                ["report_no", "supplier_no", "part_no", "drawing_rev", "po_no", "lot_no", "lot_size", "sample_size",
+                 "inspection_date", "inspector", "decision", "deviation_no"],
+                With({f: Column(varRecord.fields, Value)},
+                  {field: Value, raw: Coalesce(Text(Column(f, "raw")), ""), conf: Coalesce(Value(Column(f, "conf")), 0)}))
+            TemplateSize: =34
+            X: =872
+            Y: =112
+            Width: =480
+            Height: =420
+          Children:
+            - FieldName:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =ThisItem.field
+                  Width: =150
+            - FieldValue:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Default: =ThisItem.raw
+                  BorderColor: =If(ThisItem.conf < 80, Color.Red, RGBA(200, 200, 200, 1))
+                  X: =150
+                  Width: =230
+            - FieldConf:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =Text(ThisItem.conf, "0")
+                  Color: =If(ThisItem.conf < 80, Color.Red, Color.DimGray)
+                  X: =390
+                  Width: =60
+      - OpenPoints:
+          Control: Label@2.5.1
+          Properties:
+            Text: =varDoc.OpenExceptions
+            Color: =RGBA(192, 57, 43, 1)
+            X: =872
+            Y: =540
+            Width: =480
+            Height: =90
+      - ReasonInput:
+          Control: Classic/TextInput@2.3.2
+          Properties:
+            HintText: ="Reason for the correction (required)"
+            X: =872
+            Y: =640
+            Width: =330
+      - SaveCorrections:
+          Control: Classic/Button@2.2.0
+          Properties:
+            Text: ="Save and re-check"
+            DisplayMode: =If(IsBlank(ReasonInput.Text), DisplayMode.Disabled, DisplayMode.Edit)
+            OnSelect: |-
+              =Set(varResult,
+                'Inspection-Revalidate'.Run(
+                  varDoc.ID,
+                  JSON(ForAll(FieldsGallery.AllItems, {field: ThisRecord.field, value: FieldValue.Text}), JSONFormat.Compact),
+                  ReasonInput.Text));
+              Notify("Now: " & varResult.status, NotificationType.Information);
+              Refresh('Inspection Documents')
+            X: =1210
+            Y: =640
+            Width: =142
+      - DecisionRadio:
+          Control: Classic/Radio@2.3.0
+          Properties:
+            Items: =["Accept", "Reject", "Conditional release"]
+            Visible: =varDoc.Status.Value = "quality_decision"
+            Layout: =Layout.Horizontal
+            X: =872
+            Y: =690
+            Width: =480
+      - DecideButton:
+          Control: Classic/Button@2.2.0
+          Properties:
+            Text: ="Send decision"
+            Visible: =varDoc.Status.Value = "quality_decision"
+            OnSelect: |-
+              =If(varMe in Split('Inspection-Correctors'.Run(varDoc.DocId).correctors, ",").Value,
+                Notify("You corrected this document's data. Someone else has to decide on the lot (four-eyes).", NotificationType.Error),
+                'Inspection-Qualitydecision'.Run(Text(varDoc.ID));
+                Notify("Approval started", NotificationType.Success))
+            X: =872
+            Y: =730
+            Width: =200

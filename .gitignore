@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+build/
+dist/
+.ipynb_checkpoints/
+
+# downloaded or regenerated (see data/README.md)
+/data/raw/
+/data/tessdata/
+/data/cache/
+/data/cache_sroie/
+/data/docs/
+/data/docs_resent/
+/data/inbox/
+/data/*.db
+
+# reports: keep the example week
+/reports/weekly/*
+!/reports/weekly/2026-10-30.html
+!/reports/weekly/2026-10-30.pdf

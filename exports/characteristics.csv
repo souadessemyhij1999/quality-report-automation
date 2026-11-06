@@ -1,0 +1,2209 @@
+doc_id,part_no,supplier_name,characteristic,critical,nok
+IR-0001,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0001,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0001,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0001,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0001,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0002,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0002,5B05248-02,Ferro Lusitana Lda.,Slot width,True,True
+IR-0002,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,True
+IR-0002,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0002,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0003,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0004,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0004,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0004,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0004,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0004,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0005,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0005,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0005,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0005,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0005,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0006,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0006,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0006,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0006,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0006,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0010,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0010,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0010,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0010,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0010,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0007,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0007,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0007,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0007,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0007,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0008,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0009,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0009,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0009,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0009,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0009,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0011,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0012,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0013,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0013,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0013,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0013,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0013,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0014,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0016,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0017,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0019,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0019,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0019,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0019,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0019,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0018,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0018,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0018,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0018,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0018,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0021,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0021,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0021,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0021,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0021,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Diameter bearing seat,True,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Total length,False,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Runout,True,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Surface roughness Ra,False,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Groove width,False,False
+IR-0022,4A04211-01,Steinbach Federn GmbH,Hardness,True,False
+IR-0023,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0023,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0023,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0023,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0023,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0024,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0025,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0025,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0025,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0025,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0025,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0026,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0026,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0026,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0026,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0026,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+D00028,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+D00028,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+D00028,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+D00028,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+D00028,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0029,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0029,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0029,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0029,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0029,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0030,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0030,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0030,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0030,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0030,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0032,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0034,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+D00036,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+D00036,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+D00036,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+D00036,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+D00036,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0037,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0038,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0035,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0036,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0036,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0036,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0036,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0036,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+D00041,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+D00041,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0039,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0039,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0039,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0039,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0039,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0040,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0040,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0040,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0040,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0040,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0041,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0042,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0042,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0042,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0042,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0042,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0043,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0043,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0043,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0043,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0043,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0044,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+D00048,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+D00048,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+D00048,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+D00048,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+D00048,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0045,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0045,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0045,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0045,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0045,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+D00050,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,True
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0046,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0047,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0047,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0047,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0047,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0047,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0049,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0049,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0049,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0049,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0049,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0050,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0050,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0050,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0050,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0050,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0051,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0052,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0052,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0052,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0052,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0052,4A05211-01,Steinbach Federn GmbH,No burr,False,True
+D00058,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+D00058,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+D00058,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+D00058,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+D00058,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0055,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0055,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0055,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0055,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0055,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0053,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0054,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0054,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0054,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0054,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0054,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0056,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0056,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0056,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0056,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0056,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0057,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0059,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0059,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0059,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0059,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0059,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+D00066,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+D00066,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+D00066,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+D00066,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+D00066,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0060,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0060,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0060,5B01248-02,Ferro Lusitana Lda.,Length,False,True
+IR-0060,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0060,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0061,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0061,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0061,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0061,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0061,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,True
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0062,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0064,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0066,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0063,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0067,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0067,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0067,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0067,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0067,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0068,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0069,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0069,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0069,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0069,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0069,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+D00077,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+D00077,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+D00077,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+D00077,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+D00077,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0073,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0073,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0073,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0073,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0073,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0070,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0070,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0070,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0070,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0070,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0071,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0071,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0071,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0071,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0071,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0072,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0074,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0074,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0074,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0074,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0074,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0075,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0075,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0075,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0075,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0075,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0076,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0076,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0076,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0076,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0076,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+D00085,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+D00085,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+D00085,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+D00085,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+D00085,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0077,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0077,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0077,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0077,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0077,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0078,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0078,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0078,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0078,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0078,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0083,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0080,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0080,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0080,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0080,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0080,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,True
+IR-0081,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0081,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0081,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0081,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0081,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0084,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0085,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0086,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0087,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0089,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0089,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0089,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0089,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0089,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0091,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0091,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0091,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0091,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0091,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0093,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+D00103,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+D00103,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+D00103,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+D00103,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+D00103,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0094,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0094,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0094,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0094,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0094,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0095,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0095,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0095,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0095,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0095,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0096,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0096,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0096,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0096,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0096,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0097,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0097,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0097,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0097,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0097,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+D00108,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+D00108,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,True
+D00108,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+D00108,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+D00108,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0100,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0100,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0100,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0100,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0100,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0098,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0099,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0099,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0099,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0099,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0099,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+D00112,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+D00112,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+D00112,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+D00112,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+D00112,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+D00112,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+D00112,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0101,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0101,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0101,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0101,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0101,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0102,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0102,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0102,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0102,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0102,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0103,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0103,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0103,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0103,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0103,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Overall height,False,True
+IR-0104,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0104,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+D00117,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+D00117,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+D00117,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+D00117,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+D00117,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0105,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0105,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0105,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0105,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0105,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0106,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0107,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+D00121,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+D00121,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+D00121,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+D00121,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+D00121,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0109,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0110,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0110,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0110,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0110,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0110,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0111,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0108,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0108,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0108,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0108,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0108,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0112,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0112,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0112,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0112,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0112,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0113,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0113,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0113,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0113,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0113,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0114,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0118,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0118,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0118,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0118,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0118,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0115,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0115,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0115,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,True
+IR-0115,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0115,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0116,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0116,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0116,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0116,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0116,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0117,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Overall height,False,True
+IR-0119,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0119,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0120,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0120,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0120,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0120,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0120,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0121,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0121,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0121,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0121,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0121,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0123,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0124,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0125,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0125,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0125,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0125,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0125,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0127,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0127,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0127,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0127,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0127,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0128,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0126,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0126,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0126,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0126,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0126,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0129,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0129,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0129,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0129,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0129,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0130,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0130,5B05248-02,Ferro Lusitana Lda.,Slot width,True,True
+IR-0130,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0130,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0130,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0131,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0131,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0131,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0131,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0131,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0132,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0132,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0132,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0132,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0132,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0133,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0133,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0133,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0133,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0133,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0134,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0134,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0134,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0134,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0134,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0135,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+D00150,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+D00150,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+D00150,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+D00150,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+D00150,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0137,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0137,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0137,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0137,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0137,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0138,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0138,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0138,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0138,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0138,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0139,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0139,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0139,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0139,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0139,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0140,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0141,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0141,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0141,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0141,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0141,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,True
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0142,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0145,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0145,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0145,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0145,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0145,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0146,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+D00160,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+D00160,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0143,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0144,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0147,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0148,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,True
+IR-0148,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0148,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0148,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0148,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0149,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0149,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0149,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0149,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0149,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0150,4A05211-01,Novak Metal Components s.r.o.,Bend angle,False,False
+IR-0150,4A05211-01,Novak Metal Components s.r.o.,Slot width,True,False
+IR-0150,4A05211-01,Novak Metal Components s.r.o.,Sheet thickness,False,True
+IR-0150,4A05211-01,Novak Metal Components s.r.o.,Hole position X,True,False
+IR-0150,4A05211-01,Novak Metal Components s.r.o.,No burr,False,False
+IR-0151,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0151,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0151,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0151,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0151,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0152,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0152,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0152,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0152,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0152,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0153,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0154,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0154,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0154,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,True
+IR-0154,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0154,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0155,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0156,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0156,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0156,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0156,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0156,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0157,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0157,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0157,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0157,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0157,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0158,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0158,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0158,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0158,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0158,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0159,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0159,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0159,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0159,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0159,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0163,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0160,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0161,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0162,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0162,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0162,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0162,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0162,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0165,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0166,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0167,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0167,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0167,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0167,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0167,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0168,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0169,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0169,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0169,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0169,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0169,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0170,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0170,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0170,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0170,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0170,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0172,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0172,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0172,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0172,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0172,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0173,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0173,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0173,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0173,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0173,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0171,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0174,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0174,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0174,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0174,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0174,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0175,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0175,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0175,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0175,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0175,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0176,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0177,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0178,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0178,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0178,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0178,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0178,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0179,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0179,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0179,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0179,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0179,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0180,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0180,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0180,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0180,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0180,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+D00197,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+D00197,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+D00197,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+D00197,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+D00197,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0181,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0181,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0181,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0181,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0181,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0182,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0182,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0182,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0182,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0182,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0183,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0184,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0184,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0184,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0184,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0184,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0185,7C01285-03,Brandt Kunststofftechnik AG,Outer diameter,True,False
+IR-0185,7C01285-03,Brandt Kunststofftechnik AG,Inner diameter,True,False
+IR-0185,7C01285-03,Brandt Kunststofftechnik AG,Length,False,False
+IR-0185,7C01285-03,Brandt Kunststofftechnik AG,Chamfer,False,False
+IR-0185,7C01285-03,Brandt Kunststofftechnik AG,Surface free of scratches,False,False
+IR-0186,4A05211-01,Novak Metal Components s.r.o.,Bend angle,False,False
+IR-0186,4A05211-01,Novak Metal Components s.r.o.,Slot width,True,False
+IR-0186,4A05211-01,Novak Metal Components s.r.o.,Sheet thickness,False,False
+IR-0186,4A05211-01,Novak Metal Components s.r.o.,Hole position X,True,False
+IR-0186,4A05211-01,Novak Metal Components s.r.o.,No burr,False,False
+IR-0187,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0187,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0187,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0187,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0187,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0190,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0190,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0190,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0190,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0190,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0191,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0189,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0189,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0189,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0189,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0189,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0192,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0192,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0192,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0192,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0192,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0193,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0193,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,True
+IR-0193,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0193,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0193,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0194,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0194,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0194,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0194,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0194,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0195,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0195,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0195,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0195,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0195,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0196,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0197,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0197,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0197,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0197,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0197,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0198,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0198,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0198,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0198,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0198,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0199,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0199,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0199,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0199,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0199,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0200,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0201,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0201,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0201,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0201,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0201,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0202,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0202,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0202,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+IR-0202,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0202,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0203,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0203,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0203,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0203,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0203,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0204,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0205,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,True
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0208,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0206,7C06285-03,Lindqvist Fasteners AB,Thickness,True,True
+IR-0206,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0206,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0206,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0206,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0207,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+D00226,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+D00226,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+D00226,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+D00226,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+D00226,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+D00226,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+D00226,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0210,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0211,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0211,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0211,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0211,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0211,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0212,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0212,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0212,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,True
+IR-0212,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0212,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0213,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0214,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0214,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0214,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0214,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0214,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0215,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0215,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0215,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0215,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0215,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0217,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0217,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0217,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0217,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0217,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0219,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0219,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0219,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0219,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0219,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0216,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0216,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0216,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0216,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0216,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+D00238,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+D00238,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,True
+D00238,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+D00238,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+D00238,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0220,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0220,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0220,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0220,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0220,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0222,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0222,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0222,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0222,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0222,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0226,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0223,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0224,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0224,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0224,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0224,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0224,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0225,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0225,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0225,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0225,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0225,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+D00246,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+D00246,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+D00246,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+D00246,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+D00246,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0227,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0228,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0228,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0228,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0228,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0228,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0230,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0230,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0230,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0230,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0230,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0231,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0231,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0231,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0231,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0231,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0232,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0232,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0232,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0232,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0232,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0233,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0233,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0233,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0233,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0233,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0235,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Flatness,False,True
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0236,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0234,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0238,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0239,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+D00260,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+D00260,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+D00260,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+D00260,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+D00260,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+D00261,7C05285-03,Kowalski Odlewnia Sp. z o.o.,Bend angle,False,False
+D00261,7C05285-03,Kowalski Odlewnia Sp. z o.o.,Slot width,True,False
+D00261,7C05285-03,Kowalski Odlewnia Sp. z o.o.,Sheet thickness,False,False
+D00261,7C05285-03,Kowalski Odlewnia Sp. z o.o.,Hole position X,True,False
+D00261,7C05285-03,Kowalski Odlewnia Sp. z o.o.,No burr,False,False
+IR-0240,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0240,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0240,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0240,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0240,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,True
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0241,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0242,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0242,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0242,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0242,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0242,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0243,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0243,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0243,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0243,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0243,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0244,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0244,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0244,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0244,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0244,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0245,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0245,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0245,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+IR-0245,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0245,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0246,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0246,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0246,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0246,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0246,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0247,4A05211-01,Novak Metal Components s.r.o.,Bend angle,False,False
+IR-0247,4A05211-01,Novak Metal Components s.r.o.,Slot width,True,False
+IR-0247,4A05211-01,Novak Metal Components s.r.o.,Sheet thickness,False,False
+IR-0247,4A05211-01,Novak Metal Components s.r.o.,Hole position X,True,False
+IR-0247,4A05211-01,Novak Metal Components s.r.o.,No burr,False,False
+IR-0248,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0248,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0248,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,True
+IR-0248,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0248,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0249,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0249,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0249,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0249,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0249,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0250,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0250,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0250,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0250,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0250,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0253,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0251,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0252,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+D00276,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+D00276,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+D00276,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+D00276,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+D00276,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0254,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0255,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0256,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0256,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0256,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+IR-0256,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0256,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,True
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Overall height,False,True
+IR-0257,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0257,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0259,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0259,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0259,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0259,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0259,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0260,7C01285-03,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0260,7C01285-03,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0260,7C01285-03,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0260,7C01285-03,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0260,7C01285-03,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0262,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0262,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0262,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0262,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0262,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0263,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+IR-0263,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+IR-0263,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0263,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+IR-0263,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0264,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0264,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0264,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0264,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0264,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0261,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0261,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0261,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0261,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0261,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0265,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0265,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0265,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0265,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0265,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,True
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0266,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0267,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0271,7C01285-03,Brandt Kunststofftechnik AG,Outer diameter,True,False
+IR-0271,7C01285-03,Brandt Kunststofftechnik AG,Inner diameter,True,False
+IR-0271,7C01285-03,Brandt Kunststofftechnik AG,Length,False,False
+IR-0271,7C01285-03,Brandt Kunststofftechnik AG,Chamfer,False,False
+IR-0271,7C01285-03,Brandt Kunststofftechnik AG,Surface free of scratches,False,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0268,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0269,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0269,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0269,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0269,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0269,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0270,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+D00295,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+D00295,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+D00295,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+D00295,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+D00295,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0272,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0272,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0272,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0272,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0272,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0273,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0274,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0274,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0274,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+IR-0274,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0274,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0275,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0275,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0275,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,True
+IR-0275,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0275,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0276,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0276,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0276,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0276,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0276,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0278,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0280,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0280,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0280,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0280,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0280,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Flatness,False,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Overall height,False,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,No burr,False,False
+IR-0281,7C03285-03,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0282,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0282,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0282,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0282,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0282,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0283,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0283,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0283,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0283,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0283,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0284,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0285,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+D00310,7C01285-03,Brandt Kunststofftechnik AG,Outer diameter,True,False
+D00310,7C01285-03,Brandt Kunststofftechnik AG,Inner diameter,True,False
+D00310,7C01285-03,Brandt Kunststofftechnik AG,Length,False,False
+D00310,7C01285-03,Brandt Kunststofftechnik AG,Chamfer,False,False
+D00310,7C01285-03,Brandt Kunststofftechnik AG,Surface free of scratches,False,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0286,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0287,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0288,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+D00314,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+D00314,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,True
+D00314,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+D00314,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+D00314,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0289,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0290,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0290,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0290,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0290,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0290,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0292,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0292,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0292,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0292,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0292,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0293,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Flatness,False,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Hole distance,True,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Wall thickness,False,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Hole diameter,True,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Overall height,False,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0294,7C03285-03,Arnaud Mécanique SAS,Colour as master sample,False,False
+IR-0295,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0295,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0295,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0295,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0295,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0298,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0299,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0299,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0299,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0299,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0299,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0296,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0296,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0296,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0296,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0296,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0297,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0300,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0300,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0300,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0300,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0300,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0301,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0301,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0301,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0301,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0301,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0302,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0303,5B02248-02,Steinbach Federn GmbH,Free length,True,False
+IR-0303,5B02248-02,Steinbach Federn GmbH,Wire diameter,False,False
+IR-0303,5B02248-02,Steinbach Federn GmbH,Spring force at 25 mm,True,False
+IR-0303,5B02248-02,Steinbach Federn GmbH,No cracks,False,False
+IR-0303,5B02248-02,Steinbach Federn GmbH,Coating complete,False,False
+IR-0304,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,True
+IR-0304,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0304,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0304,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0304,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0305,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0305,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0305,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0305,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0305,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+IR-0306,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0306,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0306,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0306,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0306,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+D00333,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+D00333,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+D00333,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+D00333,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+D00333,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0307,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0307,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0307,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0307,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0307,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0308,7C05285-03,Arnaud Mécanique SAS,Bend angle,False,False
+IR-0308,7C05285-03,Arnaud Mécanique SAS,Slot width,True,False
+IR-0308,7C05285-03,Arnaud Mécanique SAS,Sheet thickness,False,False
+IR-0308,7C05285-03,Arnaud Mécanique SAS,Hole position X,True,False
+IR-0308,7C05285-03,Arnaud Mécanique SAS,No burr,False,False
+IR-0309,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0309,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0309,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0309,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0309,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,True
+IR-0310,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0310,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0310,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,False
+IR-0310,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0310,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0312,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0313,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0313,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0313,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0313,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0313,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0316,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0314,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0315,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0315,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0315,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0315,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0315,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Flatness,False,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Hole distance,True,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Wall thickness,False,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Hole diameter,True,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Overall height,False,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,No burr,False,False
+IR-0317,5B03248-02,Hessler Präzisionsteile GmbH,Colour as master sample,False,False
+IR-0318,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+IR-0318,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+IR-0318,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+IR-0318,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,False
+IR-0318,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0319,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+IR-0319,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+IR-0319,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+IR-0319,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+IR-0319,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+D00347,5B06248-02,Steinbach Federn GmbH,Thickness,True,False
+D00347,5B06248-02,Steinbach Federn GmbH,Shore hardness,False,False
+D00347,5B06248-02,Steinbach Federn GmbH,Inner diameter,False,False
+D00347,5B06248-02,Steinbach Federn GmbH,No flash,False,False
+D00347,5B06248-02,Steinbach Federn GmbH,Surface free of pores,False,False
+IR-0320,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0320,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0320,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0320,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0320,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0321,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Diameter bearing seat,True,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Total length,False,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Runout,True,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Surface roughness Ra,False,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Groove width,False,False
+IR-0322,4A04211-01,Kowalski Odlewnia Sp. z o.o.,Hardness,True,False
+IR-0323,7C02285-03,Novak Metal Components s.r.o.,Free length,True,False
+IR-0323,7C02285-03,Novak Metal Components s.r.o.,Wire diameter,False,False
+IR-0323,7C02285-03,Novak Metal Components s.r.o.,Spring force at 25 mm,True,True
+IR-0323,7C02285-03,Novak Metal Components s.r.o.,No cracks,False,False
+IR-0323,7C02285-03,Novak Metal Components s.r.o.,Coating complete,False,False
+IR-0325,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0325,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0325,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0325,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0325,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,True
+IR-0326,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0326,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0326,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0326,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0326,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0324,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0324,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0324,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0324,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0324,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0327,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0329,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0330,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0330,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0330,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0330,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0330,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0331,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0331,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0331,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0331,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0331,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,True
+IR-0332,4A02211-01,Ferro Lusitana Lda.,Free length,True,True
+IR-0332,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0332,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0332,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0332,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0333,7C02285-03,Arnaud Mécanique SAS,Free length,True,False
+IR-0333,7C02285-03,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0333,7C02285-03,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0333,7C02285-03,Arnaud Mécanique SAS,No cracks,False,False
+IR-0333,7C02285-03,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0335,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0336,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0336,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0336,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0336,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0336,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0337,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0338,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0338,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0338,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0338,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0338,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0339,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0339,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0339,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0339,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0339,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0340,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0340,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0340,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0340,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0340,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0344,4A05211-01,Steinbach Federn GmbH,Bend angle,False,False
+IR-0344,4A05211-01,Steinbach Federn GmbH,Slot width,True,False
+IR-0344,4A05211-01,Steinbach Federn GmbH,Sheet thickness,False,False
+IR-0344,4A05211-01,Steinbach Federn GmbH,Hole position X,True,False
+IR-0344,4A05211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0341,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0342,7C01285-03,Lindqvist Fasteners AB,Outer diameter,True,False
+IR-0342,7C01285-03,Lindqvist Fasteners AB,Inner diameter,True,False
+IR-0342,7C01285-03,Lindqvist Fasteners AB,Length,False,False
+IR-0342,7C01285-03,Lindqvist Fasteners AB,Chamfer,False,False
+IR-0342,7C01285-03,Lindqvist Fasteners AB,Surface free of scratches,False,False
+D00373,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+D00373,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+D00373,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+D00373,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+D00373,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0345,5B06248-02,Hessler Präzisionsteile GmbH,Thickness,True,False
+IR-0345,5B06248-02,Hessler Präzisionsteile GmbH,Shore hardness,False,False
+IR-0345,5B06248-02,Hessler Präzisionsteile GmbH,Inner diameter,False,False
+IR-0345,5B06248-02,Hessler Präzisionsteile GmbH,No flash,False,False
+IR-0345,5B06248-02,Hessler Präzisionsteile GmbH,Surface free of pores,False,False
+D00375,5B01248-02,Ferro Lusitana Lda.,Outer diameter,True,False
+D00375,5B01248-02,Ferro Lusitana Lda.,Inner diameter,True,False
+D00375,5B01248-02,Ferro Lusitana Lda.,Length,False,False
+D00375,5B01248-02,Ferro Lusitana Lda.,Chamfer,False,True
+D00375,5B01248-02,Ferro Lusitana Lda.,Surface free of scratches,False,False
+IR-0346,4A05211-01,Novak Metal Components s.r.o.,Bend angle,False,False
+IR-0346,4A05211-01,Novak Metal Components s.r.o.,Slot width,True,False
+IR-0346,4A05211-01,Novak Metal Components s.r.o.,Sheet thickness,False,False
+IR-0346,4A05211-01,Novak Metal Components s.r.o.,Hole position X,True,False
+IR-0346,4A05211-01,Novak Metal Components s.r.o.,No burr,False,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Flatness,False,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Hole distance,True,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Wall thickness,False,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Hole diameter,True,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Overall height,False,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,No burr,False,False
+IR-0347,7C03285-03,Lindqvist Fasteners AB,Colour as master sample,False,False
+D00378,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+D00378,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+D00378,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+D00378,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+D00378,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0348,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0348,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0348,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0348,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0348,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0349,7C02285-03,Brandt Kunststofftechnik AG,Free length,True,False
+IR-0349,7C02285-03,Brandt Kunststofftechnik AG,Wire diameter,False,False
+IR-0349,7C02285-03,Brandt Kunststofftechnik AG,Spring force at 25 mm,True,False
+IR-0349,7C02285-03,Brandt Kunststofftechnik AG,No cracks,False,False
+IR-0349,7C02285-03,Brandt Kunststofftechnik AG,Coating complete,False,False
+IR-0350,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0350,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0350,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0350,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0350,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0351,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0352,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0352,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,True
+IR-0352,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0352,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0352,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0353,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0353,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0353,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0353,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0353,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0354,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0354,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,True
+IR-0354,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0354,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0354,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0355,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Diameter bearing seat,True,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Total length,False,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Runout,True,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Surface roughness Ra,False,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Groove width,False,False
+IR-0356,5B04248-02,Brandt Kunststofftechnik AG,Hardness,True,False
+IR-0357,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0357,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0357,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0357,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0357,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0358,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0358,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0358,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0358,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0358,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0361,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0361,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0361,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0361,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0361,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0359,4A02211-01,Hessler Präzisionsteile GmbH,Free length,True,False
+IR-0359,4A02211-01,Hessler Präzisionsteile GmbH,Wire diameter,False,False
+IR-0359,4A02211-01,Hessler Präzisionsteile GmbH,Spring force at 25 mm,True,False
+IR-0359,4A02211-01,Hessler Präzisionsteile GmbH,No cracks,False,False
+IR-0359,4A02211-01,Hessler Präzisionsteile GmbH,Coating complete,False,False
+IR-0360,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0360,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0360,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0360,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0360,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0362,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0363,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0364,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Outer diameter,True,False
+IR-0364,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Inner diameter,True,False
+IR-0364,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Length,False,False
+IR-0364,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Chamfer,False,False
+IR-0364,5B01248-02,Kowalski Odlewnia Sp. z o.o.,Surface free of scratches,False,False
+IR-0365,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0365,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0365,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0365,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0365,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0366,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0367,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0368,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0371,5B05248-02,Brandt Kunststofftechnik AG,Bend angle,False,False
+IR-0371,5B05248-02,Brandt Kunststofftechnik AG,Slot width,True,False
+IR-0371,5B05248-02,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+IR-0371,5B05248-02,Brandt Kunststofftechnik AG,Hole position X,True,False
+IR-0371,5B05248-02,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0372,5B05248-02,Ferro Lusitana Lda.,Bend angle,False,False
+IR-0372,5B05248-02,Ferro Lusitana Lda.,Slot width,True,False
+IR-0372,5B05248-02,Ferro Lusitana Lda.,Sheet thickness,False,False
+IR-0372,5B05248-02,Ferro Lusitana Lda.,Hole position X,True,False
+IR-0372,5B05248-02,Ferro Lusitana Lda.,No burr,False,False
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Total length,False,True
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0369,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0373,4A01211-01,Hessler Präzisionsteile GmbH,Outer diameter,True,False
+IR-0373,4A01211-01,Hessler Präzisionsteile GmbH,Inner diameter,True,False
+IR-0373,4A01211-01,Hessler Präzisionsteile GmbH,Length,False,False
+IR-0373,4A01211-01,Hessler Präzisionsteile GmbH,Chamfer,False,False
+IR-0373,4A01211-01,Hessler Präzisionsteile GmbH,Surface free of scratches,False,False
+IR-0374,5B02248-02,Arnaud Mécanique SAS,Free length,True,False
+IR-0374,5B02248-02,Arnaud Mécanique SAS,Wire diameter,False,False
+IR-0374,5B02248-02,Arnaud Mécanique SAS,Spring force at 25 mm,True,False
+IR-0374,5B02248-02,Arnaud Mécanique SAS,No cracks,False,False
+IR-0374,5B02248-02,Arnaud Mécanique SAS,Coating complete,False,False
+IR-0375,4A05211-01,Novak Metal Components s.r.o.,Bend angle,False,False
+IR-0375,4A05211-01,Novak Metal Components s.r.o.,Slot width,True,False
+IR-0375,4A05211-01,Novak Metal Components s.r.o.,Sheet thickness,False,False
+IR-0375,4A05211-01,Novak Metal Components s.r.o.,Hole position X,True,False
+IR-0375,4A05211-01,Novak Metal Components s.r.o.,No burr,False,False
+IR-0379,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0379,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0379,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0379,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0379,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0376,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0376,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0376,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,True
+IR-0376,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0376,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0377,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Thickness,True,False
+IR-0377,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Shore hardness,False,False
+IR-0377,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Inner diameter,False,False
+IR-0377,4A06211-01,Kowalski Odlewnia Sp. z o.o.,No flash,False,False
+IR-0377,4A06211-01,Kowalski Odlewnia Sp. z o.o.,Surface free of pores,False,False
+IR-0378,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0378,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0378,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0378,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0378,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Overall height,False,True
+IR-0380,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0380,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Flatness,False,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Hole distance,True,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Wall thickness,False,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Hole diameter,True,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Overall height,False,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,No burr,False,False
+IR-0381,5B03248-02,Novak Metal Components s.r.o.,Colour as master sample,False,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0382,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0383,4A01211-01,Arnaud Mécanique SAS,Outer diameter,True,False
+IR-0383,4A01211-01,Arnaud Mécanique SAS,Inner diameter,True,False
+IR-0383,4A01211-01,Arnaud Mécanique SAS,Length,False,False
+IR-0383,4A01211-01,Arnaud Mécanique SAS,Chamfer,False,False
+IR-0383,4A01211-01,Arnaud Mécanique SAS,Surface free of scratches,False,False
+IR-0384,7C06285-03,Brandt Kunststofftechnik AG,Thickness,True,False
+IR-0384,7C06285-03,Brandt Kunststofftechnik AG,Shore hardness,False,False
+IR-0384,7C06285-03,Brandt Kunststofftechnik AG,Inner diameter,False,False
+IR-0384,7C06285-03,Brandt Kunststofftechnik AG,No flash,False,False
+IR-0384,7C06285-03,Brandt Kunststofftechnik AG,Surface free of pores,False,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Flatness,False,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Hole distance,True,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Wall thickness,False,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Hole diameter,True,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Overall height,False,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,No burr,False,False
+IR-0389,4A03211-01,Steinbach Federn GmbH,Colour as master sample,False,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0387,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+D00421,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0390,7C01285-03,Brandt Kunststofftechnik AG,Outer diameter,True,False
+IR-0390,7C01285-03,Brandt Kunststofftechnik AG,Inner diameter,True,False
+IR-0390,7C01285-03,Brandt Kunststofftechnik AG,Length,False,True
+IR-0390,7C01285-03,Brandt Kunststofftechnik AG,Chamfer,False,False
+IR-0390,7C01285-03,Brandt Kunststofftechnik AG,Surface free of scratches,False,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Total length,False,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Runout,True,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Groove width,False,False
+IR-0392,4A04211-01,Arnaud Mécanique SAS,Hardness,True,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Diameter bearing seat,True,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Total length,False,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Runout,True,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Surface roughness Ra,False,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Groove width,False,False
+IR-0393,7C04285-03,Lindqvist Fasteners AB,Hardness,True,False
+D00426,7C05285-03,Steinbach Federn GmbH,Bend angle,False,False
+D00426,7C05285-03,Steinbach Federn GmbH,Slot width,True,False
+D00426,7C05285-03,Steinbach Federn GmbH,Sheet thickness,False,False
+D00426,7C05285-03,Steinbach Federn GmbH,Hole position X,True,False
+D00426,7C05285-03,Steinbach Federn GmbH,No burr,False,False
+IR-0394,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+IR-0394,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,False
+IR-0394,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+IR-0394,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+IR-0394,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Total length,False,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Runout,True,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Groove width,False,False
+IR-0395,5B04248-02,Arnaud Mécanique SAS,Hardness,True,False
+IR-0396,7C06285-03,Lindqvist Fasteners AB,Thickness,True,False
+IR-0396,7C06285-03,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0396,7C06285-03,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0396,7C06285-03,Lindqvist Fasteners AB,No flash,False,False
+IR-0396,7C06285-03,Lindqvist Fasteners AB,Surface free of pores,False,False
+D00430,7C05285-03,Brandt Kunststofftechnik AG,Bend angle,False,False
+D00430,7C05285-03,Brandt Kunststofftechnik AG,Slot width,True,False
+D00430,7C05285-03,Brandt Kunststofftechnik AG,Sheet thickness,False,False
+D00430,7C05285-03,Brandt Kunststofftechnik AG,Hole position X,True,False
+D00430,7C05285-03,Brandt Kunststofftechnik AG,No burr,False,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Diameter bearing seat,True,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Total length,False,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Runout,True,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Surface roughness Ra,False,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Groove width,False,False
+IR-0397,7C04285-03,Arnaud Mécanique SAS,Hardness,True,False
+IR-0398,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0398,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0398,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0398,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0398,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Flatness,False,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Hole distance,True,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Wall thickness,False,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Hole diameter,True,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Overall height,False,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,No burr,False,False
+IR-0399,4A03211-01,Ferro Lusitana Lda.,Colour as master sample,False,False
+IR-0400,4A06211-01,Lindqvist Fasteners AB,Thickness,True,False
+IR-0400,4A06211-01,Lindqvist Fasteners AB,Shore hardness,False,False
+IR-0400,4A06211-01,Lindqvist Fasteners AB,Inner diameter,False,False
+IR-0400,4A06211-01,Lindqvist Fasteners AB,No flash,False,False
+IR-0400,4A06211-01,Lindqvist Fasteners AB,Surface free of pores,False,False
+D00435,4A02211-01,Ferro Lusitana Lda.,Free length,True,False
+D00435,4A02211-01,Ferro Lusitana Lda.,Wire diameter,False,True
+D00435,4A02211-01,Ferro Lusitana Lda.,Spring force at 25 mm,True,False
+D00435,4A02211-01,Ferro Lusitana Lda.,No cracks,False,False
+D00435,4A02211-01,Ferro Lusitana Lda.,Coating complete,False,False

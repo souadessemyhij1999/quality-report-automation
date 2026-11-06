@@ -1,0 +1,170 @@
+table Documents
+	lineageTag: 39ace6d8-382b-5ea0-b8f9-cd6db69d0411
+
+	column doc_id
+		dataType: string
+		lineageTag: 64254080-27f5-5e7c-a640-6201f47cb081
+		summarizeBy: none
+		sourceColumn: doc_id
+
+	column received
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ef782724-f2aa-5df1-a078-4262c426f6a6
+		summarizeBy: none
+		sourceColumn: received
+
+	column status
+		dataType: string
+		lineageTag: 6f926f79-48b1-5f38-b563-1a4e678b0349
+		summarizeBy: none
+		sourceColumn: status
+
+	column decision
+		dataType: string
+		lineageTag: 708791e2-4019-50d1-b8c6-8a3e3b95adc8
+		summarizeBy: none
+		sourceColumn: decision
+
+	column decided_by
+		dataType: string
+		lineageTag: 74885829-9ba3-5d35-95cb-4f527d6f5bf0
+		summarizeBy: none
+		sourceColumn: decided_by
+
+	column booked_at
+		dataType: string
+		lineageTag: 9cab0d2b-f0e7-5572-af2c-4398b726e518
+		summarizeBy: none
+		sourceColumn: booked_at
+
+	column supplier_no
+		dataType: string
+		lineageTag: 89dcec8f-e899-57c1-95ba-d23bd21b3284
+		summarizeBy: none
+		sourceColumn: supplier_no
+
+	column supplier_name
+		dataType: string
+		lineageTag: 7a0b1e88-1d0f-5f90-8708-979c873e7a0c
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+	column part_no
+		dataType: string
+		lineageTag: 6bf75fc4-516d-5019-a127-276d6dc31453
+		summarizeBy: none
+		sourceColumn: part_no
+
+	column part_name
+		dataType: string
+		lineageTag: 3f05d085-fc9a-5d9e-a0c6-57581ad93c24
+		summarizeBy: none
+		sourceColumn: part_name
+
+	column lot_no
+		dataType: string
+		lineageTag: 09df3f0a-9e6b-5e79-a3bb-ce2c0cefb8a7
+		summarizeBy: none
+		sourceColumn: lot_no
+
+	column lot_size
+		dataType: double
+		lineageTag: fa3c60e5-b65a-5da3-9a36-0c2534bf82bd
+		summarizeBy: none
+		sourceColumn: lot_size
+
+	column sample_size
+		dataType: double
+		lineageTag: 07eea55f-c83c-5877-b491-1f46bb93ef52
+		summarizeBy: none
+		sourceColumn: sample_size
+
+	column n_chars
+		dataType: double
+		lineageTag: 3d90268f-1475-5215-9a51-7b169773b628
+		summarizeBy: none
+		sourceColumn: n_chars
+
+	column n_nok
+		dataType: double
+		lineageTag: 0d57c7c2-3e03-5174-8f00-2b38c460ff28
+		summarizeBy: none
+		sourceColumn: n_nok
+
+	column straight_through
+		dataType: boolean
+		lineageTag: 48342bdb-48d0-52fb-87db-4fc5936ae5e4
+		summarizeBy: none
+		sourceColumn: straight_through
+
+	column week
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: eee39897-52ea-5cd5-896e-e3be48d522cc
+		summarizeBy: none
+		sourceColumn: week
+
+	column arrived_at
+		dataType: string
+		lineageTag: 2d49986a-2503-5199-9a3c-05f2f4f45fa1
+		summarizeBy: none
+		sourceColumn: arrived_at
+
+	column hours_to_book
+		dataType: double
+		lineageTag: 90ed1d0d-3b4b-54b4-b86b-a7e1d1d63934
+		summarizeBy: none
+		sourceColumn: hours_to_book
+
+	column exception_count
+		dataType: int64
+		lineageTag: b1718888-990a-57e7-822f-4ea2567f119a
+		summarizeBy: none
+		sourceColumn: exception_count
+
+	measure 'Reports' = COUNTROWS ( Documents )
+		formatString: 0
+		lineageTag: 2df1742c-38e9-579c-8565-eefefbcf94ad
+
+	measure 'Booked' = CALCULATE ( [Reports], Documents[status] = "booked" )
+		formatString: 0
+		lineageTag: d21c81d6-b41a-551f-8d8c-927ccbf9f844
+
+	measure 'Straight-through %' = DIVIDE ( CALCULATE ( [Reports], Documents[straight_through] = TRUE () ), [Reports] )
+		formatString: 0%
+		lineageTag: 89d29876-2001-5830-a015-6afdd9e07df0
+
+	measure 'Rejected' = CALCULATE ( [Reports], Documents[decision] = "reject" )
+		formatString: 0
+		lineageTag: 14f3f5dc-d532-56f9-85a2-e8c1a44d0d6d
+
+	measure 'Under deviation' = CALCULATE ( [Reports], Documents[decision] = "conditional" )
+		formatString: 0
+		lineageTag: 57e5053a-afc1-520f-9e29-255fbb2332a9
+
+	measure 'Rejection rate %' = DIVIDE ( [Rejected] + [Under deviation], [Booked] )
+		formatString: 0%
+		lineageTag: 081256b0-b0f0-5da1-83c7-325bf442b171
+
+	measure 'Open' = CALCULATE ( [Reports], Documents[status] <> "booked" )
+		formatString: 0
+		lineageTag: 616eaafd-da7b-533f-a331-557af63d6718
+
+	measure 'Median hours to book' = CALCULATE ( MEDIAN ( Documents[hours_to_book] ), Documents[straight_through] = FALSE () )
+		formatString: 0.0
+		lineageTag: 7c17bc9e-6474-59c4-a949-152bcd11316f
+
+	measure 'Exceptions per report' = DIVIDE ( SUM ( Documents[exception_count] ), [Reports] )
+		formatString: 0.00
+		lineageTag: 8c7f82e3-02fe-56c5-a081-4e43caae03f4
+
+	partition Documents = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "documents.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"doc_id", type text}, {"received", type date}, {"status", type text}, {"decision", type text}, {"decided_by", type text}, {"booked_at", type text}, {"supplier_no", type text}, {"supplier_name", type text}, {"part_no", type text}, {"part_name", type text}, {"lot_no", type text}, {"lot_size", type number}, {"sample_size", type number}, {"n_chars", type number}, {"n_nok", type number}, {"straight_through", type logical}, {"week", type date}, {"arrived_at", type text}, {"hours_to_book", type number}, {"exception_count", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qra"
+version = "1.0.0"
+description = "Inspection-report automation: OCR, extraction, validation against master data, exception routing, approvals, grounded summaries, audit log and management reports"
+authors = [{ name = "Souad Essemyhij" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26", "pandas>=2.1", "pyyaml>=6", "pillow>=10", "opencv-python-headless>=4.8", "pytesseract>=0.3.10",
+  "pdfplumber>=0.11", "reportlab>=4", "matplotlib>=3.8", "jinja2>=3.1", "fastapi>=0.110", "uvicorn>=0.29",
+  "python-multipart>=0.0.9", "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "plotly>=5.20"]
+pdf = ["playwright>=1.44"]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qra = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: OCR of a scanned page (a few seconds)"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+ignore = ["E501", "B905", "I001", "E731", "B008"]

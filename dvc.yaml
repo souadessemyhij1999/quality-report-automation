@@ -1,0 +1,29 @@
+# dvc repro: every number and figure in the README, from the pinned inputs.
+stages:
+  tessdata:
+    cmd: python scripts/download_tessdata.py
+    outs: [{data/tessdata: {cache: false}}]
+  sroie_download:
+    cmd: python scripts/download_sroie.py
+    outs: [{data/raw/sroie: {cache: false}}]
+  documents:
+    cmd: python -m qra.docgen
+    deps: [src/qra/docgen.py, config/quality_policy.yaml]
+    outs: [{data/docs: {cache: false}}, {data/master: {cache: false}}]
+  ocr:
+    cmd: python -m qra.cache
+    deps: [data/docs, data/tessdata, src/qra/ocr.py]
+    outs: [{data/cache: {cache: false}}]
+  sroie:
+    cmd: python -m qra.sroie
+    deps: [data/raw/sroie, data/tessdata, src/qra/ocr.py, src/qra/sroie.py]
+    outs: [{reports/sroie_rows.csv: {cache: false}}]
+  evaluate:
+    cmd: python -m qra.evaluate
+    deps: [data/cache, reports/sroie_rows.csv, src/qra, config/quality_policy.yaml]
+    metrics: [{reports/evaluation.json: {cache: false}}]
+    plots: [{reports/figures/routing.png: {cache: false}}, {reports/figures/extraction.png: {cache: false}}]
+  demo:
+    cmd: python -m qra.demo && python -m qra.reports && python -m qra.export && python scripts/build_powerbi_model.py
+    deps: [data/cache, src/qra]
+    outs: [{reports/weekly/2026-10-30.html: {cache: false}}, {exports: {cache: false}}]

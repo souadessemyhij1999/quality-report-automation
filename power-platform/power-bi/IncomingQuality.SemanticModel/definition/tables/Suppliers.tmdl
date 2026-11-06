@@ -1,0 +1,24 @@
+table Suppliers
+	lineageTag: e699ee33-3e8f-5951-a161-c9a175eea43a
+
+	column supplier_no
+		dataType: string
+		lineageTag: 1a686698-43f4-5d59-8cd5-68559a2717e9
+		summarizeBy: none
+		sourceColumn: supplier_no
+
+	column supplier_name
+		dataType: string
+		lineageTag: 9f96ff50-d5a9-5bee-bb96-e3d25ef23324
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+	partition Suppliers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "suppliers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"supplier_no", type text}, {"supplier_name", type text}}, "en-US")
+				in
+				    Typed

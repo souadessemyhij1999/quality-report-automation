@@ -1,0 +1,2490 @@
+seq,at,actor,action,doc_id
+1,2026-07-06 08:00,mailbox,received,IR-0001
+2,2026-07-06 08:00,system,extracted,IR-0001
+3,2026-07-06 08:00,system,validated,IR-0001
+4,2026-07-06 08:42,mailbox,received,IR-0002
+5,2026-07-06 08:42,system,extracted,IR-0002
+6,2026-07-06 08:42,system,validated,IR-0002
+7,2026-07-06 09:24,mailbox,received,IR-0003
+8,2026-07-06 09:24,system,extracted,IR-0003
+9,2026-07-06 09:24,system,validated,IR-0003
+10,2026-07-06 09:24,system,booked,IR-0003
+11,2026-07-06 11:37,M. Yilmaz,exception_cleared,IR-0001
+12,2026-07-06 11:37,M. Yilmaz,validated,IR-0001
+13,2026-07-06 11:37,M. Yilmaz,booked,IR-0001
+14,2026-07-07 10:06,mailbox,received,IR-0004
+15,2026-07-07 10:06,system,extracted,IR-0004
+16,2026-07-07 10:06,system,validated,IR-0004
+17,2026-07-07 10:48,mailbox,received,IR-0005
+18,2026-07-07 10:48,system,extracted,IR-0005
+19,2026-07-07 10:48,system,validated,IR-0005
+20,2026-07-07 10:48,system,booked,IR-0005
+21,2026-07-07 11:30,mailbox,received,IR-0006
+22,2026-07-07 11:30,system,extracted,IR-0006
+23,2026-07-07 11:30,system,validated,IR-0006
+24,2026-07-07 15:57,A. Keller,manual_entry,IR-0004
+25,2026-07-07 15:57,A. Keller,validated,IR-0004
+26,2026-07-07 15:57,A. Keller,booked,IR-0004
+27,2026-07-07 18:43,M. Yilmaz,corrected,IR-0006
+28,2026-07-07 18:43,M. Yilmaz,validated,IR-0006
+29,2026-07-07 18:43,M. Yilmaz,corrected,IR-0006
+30,2026-07-07 18:43,M. Yilmaz,validated,IR-0006
+31,2026-07-07 18:43,M. Yilmaz,booked,IR-0006
+32,2026-07-07 20:10,T. Okafor,quality_decision,IR-0002
+33,2026-07-07 20:10,T. Okafor,booked,IR-0002
+34,2026-07-08 08:00,mailbox,received,IR-0010
+35,2026-07-08 08:00,system,extracted,IR-0010
+36,2026-07-08 08:00,system,validated,IR-0010
+37,2026-07-08 11:16,M. Yilmaz,manual_entry,IR-0010
+38,2026-07-08 11:16,M. Yilmaz,validated,IR-0010
+39,2026-07-08 11:16,M. Yilmaz,booked,IR-0010
+40,2026-07-08 12:12,mailbox,received,IR-0007
+41,2026-07-08 12:12,system,extracted,IR-0007
+42,2026-07-08 12:12,system,validated,IR-0007
+43,2026-07-08 12:12,system,booked,IR-0007
+44,2026-07-08 12:54,mailbox,received,IR-0008
+45,2026-07-08 12:54,system,extracted,IR-0008
+46,2026-07-08 12:54,system,validated,IR-0008
+47,2026-07-08 13:36,mailbox,received,IR-0009
+48,2026-07-08 13:36,system,extracted,IR-0009
+49,2026-07-08 13:36,system,validated,IR-0009
+50,2026-07-08 13:36,system,booked,IR-0009
+51,2026-07-08 19:34,M. Yilmaz,corrected,IR-0008
+52,2026-07-08 19:34,M. Yilmaz,validated,IR-0008
+53,2026-07-08 19:34,M. Yilmaz,booked,IR-0008
+54,2026-07-09 08:42,mailbox,received,IR-0011
+55,2026-07-09 08:42,system,extracted,IR-0011
+56,2026-07-09 08:42,system,validated,IR-0011
+57,2026-07-09 08:42,system,booked,IR-0011
+58,2026-07-09 09:24,mailbox,received,IR-0012
+59,2026-07-09 09:24,system,extracted,IR-0012
+60,2026-07-09 09:24,system,validated,IR-0012
+61,2026-07-09 10:06,mailbox,received,IR-0013
+62,2026-07-09 10:06,system,extracted,IR-0013
+63,2026-07-09 10:06,system,validated,IR-0013
+64,2026-07-09 10:06,system,booked,IR-0013
+65,2026-07-09 14:26,A. Keller,manual_entry,IR-0012
+66,2026-07-09 14:26,A. Keller,validated,IR-0012
+67,2026-07-09 14:26,A. Keller,booked,IR-0012
+68,2026-07-10 10:48,mailbox,received,IR-0014
+69,2026-07-10 10:48,system,extracted,IR-0014
+70,2026-07-10 10:48,system,validated,IR-0014
+71,2026-07-10 10:48,system,booked,IR-0014
+72,2026-07-10 11:30,mailbox,received,IR-0015
+73,2026-07-10 11:30,system,extracted,IR-0015
+74,2026-07-10 11:30,system,validated,IR-0015
+75,2026-07-10 12:12,mailbox,received,IR-0016
+76,2026-07-10 12:12,system,extracted,IR-0016
+77,2026-07-10 12:12,system,validated,IR-0016
+78,2026-07-10 12:54,mailbox,received,IR-0017
+79,2026-07-10 12:54,system,extracted,IR-0017
+80,2026-07-10 12:54,system,validated,IR-0017
+81,2026-07-10 12:54,system,booked,IR-0017
+82,2026-07-10 15:11,A. Keller,corrected,IR-0016
+83,2026-07-10 15:11,A. Keller,validated,IR-0016
+84,2026-07-10 15:11,A. Keller,booked,IR-0016
+85,2026-07-11 08:00,mailbox,received,IR-0019
+86,2026-07-11 08:00,system,extracted,IR-0019
+87,2026-07-11 08:00,system,validated,IR-0019
+88,2026-07-11 08:00,system,booked,IR-0019
+89,2026-07-11 08:42,mailbox,received,IR-0020
+90,2026-07-11 08:42,system,extracted,IR-0020
+91,2026-07-11 08:42,system,validated,IR-0020
+92,2026-07-11 13:36,mailbox,received,IR-0018
+93,2026-07-11 13:36,system,extracted,IR-0018
+94,2026-07-11 13:36,system,validated,IR-0018
+95,2026-07-11 13:36,system,booked,IR-0018
+96,2026-07-12 09:24,mailbox,received,IR-0021
+97,2026-07-12 09:24,system,extracted,IR-0021
+98,2026-07-12 09:24,system,validated,IR-0021
+99,2026-07-12 10:06,mailbox,received,IR-0022
+100,2026-07-12 10:06,system,extracted,IR-0022
+101,2026-07-12 10:06,system,validated,IR-0022
+102,2026-07-12 10:48,mailbox,received,IR-0023
+103,2026-07-12 10:48,system,extracted,IR-0023
+104,2026-07-12 10:48,system,validated,IR-0023
+105,2026-07-12 11:30,mailbox,received,IR-0024
+106,2026-07-12 11:30,system,extracted,IR-0024
+107,2026-07-12 11:30,system,validated,IR-0024
+108,2026-07-12 11:30,system,booked,IR-0024
+109,2026-07-12 12:26,A. Keller,exception_cleared,IR-0021
+110,2026-07-12 12:26,A. Keller,validated,IR-0021
+111,2026-07-12 12:26,A. Keller,booked,IR-0021
+112,2026-07-12 13:03,M. Yilmaz,corrected,IR-0023
+113,2026-07-12 13:03,M. Yilmaz,validated,IR-0023
+114,2026-07-12 13:03,M. Yilmaz,corrected,IR-0023
+115,2026-07-12 13:03,M. Yilmaz,validated,IR-0023
+116,2026-07-12 13:03,M. Yilmaz,corrected,IR-0023
+117,2026-07-12 13:03,M. Yilmaz,validated,IR-0023
+118,2026-07-12 13:03,M. Yilmaz,booked,IR-0023
+119,2026-07-13 07:02,M. Yilmaz,manual_entry,IR-0022
+120,2026-07-13 07:02,M. Yilmaz,validated,IR-0022
+121,2026-07-13 07:02,M. Yilmaz,exception_cleared,IR-0022
+122,2026-07-13 07:02,M. Yilmaz,validated,IR-0022
+123,2026-07-13 07:02,M. Yilmaz,booked,IR-0022
+124,2026-07-13 12:12,mailbox,received,IR-0025
+125,2026-07-13 12:12,system,extracted,IR-0025
+126,2026-07-13 12:12,system,validated,IR-0025
+127,2026-07-13 12:54,mailbox,received,IR-0026
+128,2026-07-13 12:54,system,extracted,IR-0026
+129,2026-07-13 12:54,system,validated,IR-0026
+130,2026-07-13 13:36,mailbox,received,IR-0027
+131,2026-07-13 13:36,system,extracted,IR-0027
+132,2026-07-13 13:36,system,validated,IR-0027
+133,2026-07-13 17:22,mailbox,received,D00028
+134,2026-07-13 17:22,mailbox,superseded,IR-0020
+135,2026-07-13 17:22,system,extracted,D00028
+136,2026-07-13 17:22,system,validated,D00028
+137,2026-07-13 17:22,system,booked,D00028
+138,2026-07-13 19:37,M. Yilmaz,manual_entry,IR-0025
+139,2026-07-13 19:37,M. Yilmaz,validated,IR-0025
+140,2026-07-13 19:37,M. Yilmaz,booked,IR-0025
+141,2026-07-14 06:03,M. Yilmaz,manual_entry,IR-0026
+142,2026-07-14 06:03,M. Yilmaz,validated,IR-0026
+143,2026-07-14 06:03,M. Yilmaz,exception_cleared,IR-0026
+144,2026-07-14 06:03,M. Yilmaz,validated,IR-0026
+145,2026-07-14 06:03,M. Yilmaz,booked,IR-0026
+146,2026-07-14 08:00,mailbox,received,IR-0028
+147,2026-07-14 08:00,system,extracted,IR-0028
+148,2026-07-14 08:00,system,validated,IR-0028
+149,2026-07-14 08:42,mailbox,received,IR-0029
+150,2026-07-14 08:42,system,extracted,IR-0029
+151,2026-07-14 08:42,system,validated,IR-0029
+152,2026-07-14 08:42,system,booked,IR-0029
+153,2026-07-14 09:24,mailbox,received,IR-0030
+154,2026-07-14 09:24,system,extracted,IR-0030
+155,2026-07-14 09:24,system,validated,IR-0030
+156,2026-07-14 09:24,system,booked,IR-0030
+157,2026-07-14 10:06,mailbox,received,IR-0031
+158,2026-07-14 10:06,system,extracted,IR-0031
+159,2026-07-14 10:06,system,validated,IR-0031
+160,2026-07-15 10:48,mailbox,received,IR-0032
+161,2026-07-15 10:48,system,extracted,IR-0032
+162,2026-07-15 10:48,system,validated,IR-0032
+163,2026-07-15 10:48,system,booked,IR-0032
+164,2026-07-15 11:30,mailbox,received,IR-0033
+165,2026-07-15 11:30,system,extracted,IR-0033
+166,2026-07-15 11:30,system,validated,IR-0033
+167,2026-07-15 12:12,mailbox,received,IR-0034
+168,2026-07-15 12:12,system,extracted,IR-0034
+169,2026-07-15 12:12,system,validated,IR-0034
+170,2026-07-15 12:12,system,booked,IR-0034
+171,2026-07-15 15:04,mailbox,received,D00036
+172,2026-07-15 15:04,mailbox,superseded,IR-0015
+173,2026-07-15 15:04,system,extracted,D00036
+174,2026-07-15 15:04,system,validated,D00036
+175,2026-07-15 17:03,M. Yilmaz,manual_entry,D00036
+176,2026-07-15 17:03,M. Yilmaz,validated,D00036
+177,2026-07-15 17:03,M. Yilmaz,booked,D00036
+178,2026-07-16 08:00,mailbox,received,IR-0037
+179,2026-07-16 08:00,system,extracted,IR-0037
+180,2026-07-16 08:00,system,validated,IR-0037
+181,2026-07-16 08:42,mailbox,received,IR-0038
+182,2026-07-16 08:42,system,extracted,IR-0038
+183,2026-07-16 08:42,system,validated,IR-0038
+184,2026-07-16 08:42,system,booked,IR-0038
+185,2026-07-16 12:54,mailbox,received,IR-0035
+186,2026-07-16 12:54,system,extracted,IR-0035
+187,2026-07-16 12:54,system,validated,IR-0035
+188,2026-07-16 13:36,mailbox,received,IR-0036
+189,2026-07-16 13:36,system,extracted,IR-0036
+190,2026-07-16 13:36,system,validated,IR-0036
+191,2026-07-16 13:36,system,booked,IR-0036
+192,2026-07-16 19:03,M. Yilmaz,corrected,IR-0037
+193,2026-07-16 19:03,M. Yilmaz,validated,IR-0037
+194,2026-07-16 19:03,M. Yilmaz,exception_cleared,IR-0037
+195,2026-07-16 19:03,M. Yilmaz,validated,IR-0037
+196,2026-07-16 19:03,M. Yilmaz,exception_cleared,IR-0037
+197,2026-07-16 19:03,M. Yilmaz,validated,IR-0037
+198,2026-07-16 19:03,M. Yilmaz,booked,IR-0037
+199,2026-07-17 02:29,M. Yilmaz,manual_entry,IR-0035
+200,2026-07-17 02:29,M. Yilmaz,validated,IR-0035
+201,2026-07-17 02:29,M. Yilmaz,booked,IR-0035
+202,2026-07-17 05:57,mailbox,received,D00041
+203,2026-07-17 05:57,mailbox,superseded,IR-0028
+204,2026-07-17 05:57,system,extracted,D00041
+205,2026-07-17 05:57,system,validated,D00041
+206,2026-07-17 05:57,system,booked,D00041
+207,2026-07-17 09:24,mailbox,received,IR-0039
+208,2026-07-17 09:24,system,extracted,IR-0039
+209,2026-07-17 09:24,system,validated,IR-0039
+210,2026-07-17 10:06,mailbox,received,IR-0040
+211,2026-07-17 10:06,system,extracted,IR-0040
+212,2026-07-17 10:06,system,validated,IR-0040
+213,2026-07-17 10:48,mailbox,received,IR-0041
+214,2026-07-17 10:48,system,extracted,IR-0041
+215,2026-07-17 10:48,system,validated,IR-0041
+216,2026-07-17 15:56,A. Keller,corrected,IR-0041
+217,2026-07-17 15:56,A. Keller,validated,IR-0041
+218,2026-07-17 15:56,A. Keller,corrected,IR-0041
+219,2026-07-17 15:56,A. Keller,validated,IR-0041
+220,2026-07-17 15:56,A. Keller,corrected,IR-0041
+221,2026-07-17 15:56,A. Keller,validated,IR-0041
+222,2026-07-17 15:56,A. Keller,booked,IR-0041
+223,2026-07-17 16:31,M. Yilmaz,corrected,IR-0039
+224,2026-07-17 16:31,M. Yilmaz,validated,IR-0039
+225,2026-07-17 16:31,M. Yilmaz,corrected,IR-0039
+226,2026-07-17 16:31,M. Yilmaz,validated,IR-0039
+227,2026-07-17 16:31,M. Yilmaz,booked,IR-0039
+228,2026-07-17 16:40,A. Keller,exception_cleared,IR-0040
+229,2026-07-17 16:40,A. Keller,validated,IR-0040
+230,2026-07-17 16:40,A. Keller,booked,IR-0040
+231,2026-07-18 11:30,mailbox,received,IR-0042
+232,2026-07-18 11:30,system,extracted,IR-0042
+233,2026-07-18 11:30,system,validated,IR-0042
+234,2026-07-18 11:30,system,booked,IR-0042
+235,2026-07-18 12:12,mailbox,received,IR-0043
+236,2026-07-18 12:12,system,extracted,IR-0043
+237,2026-07-18 12:12,system,validated,IR-0043
+238,2026-07-18 12:12,system,booked,IR-0043
+239,2026-07-18 12:54,mailbox,received,IR-0044
+240,2026-07-18 12:54,system,extracted,IR-0044
+241,2026-07-18 12:54,system,validated,IR-0044
+242,2026-07-18 12:54,system,booked,IR-0044
+243,2026-07-18 12:57,mailbox,received,D00048
+244,2026-07-18 12:57,mailbox,superseded,IR-0031
+245,2026-07-18 12:57,system,extracted,D00048
+246,2026-07-18 12:57,system,validated,D00048
+247,2026-07-18 13:36,mailbox,received,IR-0045
+248,2026-07-18 13:36,system,extracted,IR-0045
+249,2026-07-18 13:36,system,validated,IR-0045
+250,2026-07-18 18:32,mailbox,received,D00050
+251,2026-07-18 18:32,mailbox,superseded,IR-0027
+252,2026-07-18 18:32,system,extracted,D00050
+253,2026-07-18 18:32,system,validated,D00050
+254,2026-07-18 18:32,system,booked,D00050
+255,2026-07-18 21:43,A. Keller,manual_entry,D00048
+256,2026-07-18 21:43,A. Keller,validated,D00048
+257,2026-07-18 21:43,A. Keller,booked,D00048
+258,2026-07-19 08:00,mailbox,received,IR-0046
+259,2026-07-19 08:00,system,extracted,IR-0046
+260,2026-07-19 08:00,system,validated,IR-0046
+261,2026-07-19 08:42,mailbox,received,IR-0047
+262,2026-07-19 08:42,system,extracted,IR-0047
+263,2026-07-19 08:42,system,validated,IR-0047
+264,2026-07-19 09:24,mailbox,received,IR-0048
+265,2026-07-19 09:24,system,extracted,IR-0048
+266,2026-07-19 09:24,system,validated,IR-0048
+267,2026-07-19 13:04,A. Keller,manual_entry,IR-0047
+268,2026-07-19 13:04,A. Keller,validated,IR-0047
+269,2026-07-19 13:04,A. Keller,booked,IR-0047
+270,2026-07-20 07:13,T. Okafor,quality_decision,IR-0046
+271,2026-07-20 07:13,T. Okafor,booked,IR-0046
+272,2026-07-20 10:06,mailbox,received,IR-0049
+273,2026-07-20 10:06,system,extracted,IR-0049
+274,2026-07-20 10:06,system,validated,IR-0049
+275,2026-07-20 10:06,system,booked,IR-0049
+276,2026-07-20 10:48,mailbox,received,IR-0050
+277,2026-07-20 10:48,system,extracted,IR-0050
+278,2026-07-20 10:48,system,validated,IR-0050
+279,2026-07-20 10:48,system,booked,IR-0050
+280,2026-07-20 11:30,mailbox,received,IR-0051
+281,2026-07-20 11:30,system,extracted,IR-0051
+282,2026-07-20 11:30,system,validated,IR-0051
+283,2026-07-20 12:12,mailbox,received,IR-0052
+284,2026-07-20 12:12,system,extracted,IR-0052
+285,2026-07-20 12:12,system,validated,IR-0052
+286,2026-07-20 13:43,mailbox,received,D00058
+287,2026-07-20 13:43,mailbox,superseded,IR-0033
+288,2026-07-20 13:43,system,extracted,D00058
+289,2026-07-20 13:43,system,validated,D00058
+290,2026-07-20 13:43,system,booked,D00058
+291,2026-07-20 13:53,M. Yilmaz,manual_entry,IR-0051
+292,2026-07-20 13:53,M. Yilmaz,validated,IR-0051
+293,2026-07-20 13:53,M. Yilmaz,booked,IR-0051
+294,2026-07-21 01:44,A. Keller,manual_entry,IR-0052
+295,2026-07-21 01:44,A. Keller,validated,IR-0052
+296,2026-07-21 08:00,mailbox,received,IR-0055
+297,2026-07-21 08:00,system,extracted,IR-0055
+298,2026-07-21 08:00,system,validated,IR-0055
+299,2026-07-21 09:57,S. Brandt,quality_decision,IR-0052
+300,2026-07-21 10:24,A. Keller,manual_entry,IR-0055
+301,2026-07-21 10:24,A. Keller,validated,IR-0055
+302,2026-07-21 10:24,A. Keller,booked,IR-0055
+303,2026-07-21 12:54,mailbox,received,IR-0053
+304,2026-07-21 12:54,system,extracted,IR-0053
+305,2026-07-21 12:54,system,validated,IR-0053
+306,2026-07-21 12:54,system,booked,IR-0053
+307,2026-07-21 13:36,mailbox,received,IR-0054
+308,2026-07-21 13:36,system,extracted,IR-0054
+309,2026-07-21 13:36,system,validated,IR-0054
+310,2026-07-21 15:52,A. Keller,manual_entry,IR-0054
+311,2026-07-21 15:52,A. Keller,validated,IR-0054
+312,2026-07-21 15:52,A. Keller,booked,IR-0054
+313,2026-07-21 20:08,T. Okafor,quality_decision,IR-0045
+314,2026-07-21 20:08,T. Okafor,booked,IR-0045
+315,2026-07-22 03:40,U. Richter,qm_approval,IR-0052
+316,2026-07-22 03:40,U. Richter,booked,IR-0052
+317,2026-07-22 08:42,mailbox,received,IR-0056
+318,2026-07-22 08:42,system,extracted,IR-0056
+319,2026-07-22 08:42,system,validated,IR-0056
+320,2026-07-22 09:24,mailbox,received,IR-0057
+321,2026-07-22 09:24,system,extracted,IR-0057
+322,2026-07-22 09:24,system,validated,IR-0057
+323,2026-07-22 09:24,system,booked,IR-0057
+324,2026-07-22 10:06,mailbox,received,IR-0058
+325,2026-07-22 10:06,system,extracted,IR-0058
+326,2026-07-22 10:06,system,validated,IR-0058
+327,2026-07-22 10:48,mailbox,received,IR-0059
+328,2026-07-22 10:48,system,extracted,IR-0059
+329,2026-07-22 10:48,system,validated,IR-0059
+330,2026-07-22 10:48,system,booked,IR-0059
+331,2026-07-22 13:06,M. Yilmaz,manual_entry,IR-0056
+332,2026-07-22 13:06,M. Yilmaz,validated,IR-0056
+333,2026-07-22 13:06,M. Yilmaz,booked,IR-0056
+334,2026-07-22 16:04,mailbox,received,D00066
+335,2026-07-22 16:04,mailbox,superseded,IR-0048
+336,2026-07-22 16:04,system,extracted,D00066
+337,2026-07-22 16:04,system,validated,D00066
+338,2026-07-22 16:04,system,booked,D00066
+339,2026-07-23 11:30,mailbox,received,IR-0060
+340,2026-07-23 11:30,system,extracted,IR-0060
+341,2026-07-23 11:30,system,validated,IR-0060
+342,2026-07-23 12:12,mailbox,received,IR-0061
+343,2026-07-23 12:12,system,extracted,IR-0061
+344,2026-07-23 12:12,system,validated,IR-0061
+345,2026-07-23 12:12,system,booked,IR-0061
+346,2026-07-23 12:54,mailbox,received,IR-0062
+347,2026-07-23 12:54,system,extracted,IR-0062
+348,2026-07-23 12:54,system,validated,IR-0062
+349,2026-07-23 21:55,S. Brandt,quality_decision,IR-0062
+350,2026-07-23 21:55,S. Brandt,booked,IR-0062
+351,2026-07-24 08:00,mailbox,received,IR-0064
+352,2026-07-24 08:00,system,extracted,IR-0064
+353,2026-07-24 08:00,system,validated,IR-0064
+354,2026-07-24 08:00,system,booked,IR-0064
+355,2026-07-24 08:42,mailbox,received,IR-0065
+356,2026-07-24 08:42,system,extracted,IR-0065
+357,2026-07-24 08:42,system,validated,IR-0065
+358,2026-07-24 09:24,mailbox,received,IR-0066
+359,2026-07-24 09:24,system,extracted,IR-0066
+360,2026-07-24 09:24,system,validated,IR-0066
+361,2026-07-24 13:28,M. Yilmaz,manual_entry,IR-0066
+362,2026-07-24 13:28,M. Yilmaz,validated,IR-0066
+363,2026-07-24 13:36,mailbox,received,IR-0063
+364,2026-07-24 13:36,system,extracted,IR-0063
+365,2026-07-24 13:36,system,validated,IR-0063
+366,2026-07-24 13:36,system,booked,IR-0063
+367,2026-07-24 19:10,S. Brandt,quality_decision,IR-0066
+368,2026-07-24 19:10,S. Brandt,booked,IR-0066
+369,2026-07-25 04:32,M. Yilmaz,corrected,IR-0060
+370,2026-07-25 04:32,M. Yilmaz,validated,IR-0060
+371,2026-07-25 04:32,M. Yilmaz,corrected,IR-0060
+372,2026-07-25 04:32,M. Yilmaz,validated,IR-0060
+373,2026-07-25 04:32,M. Yilmaz,corrected,IR-0060
+374,2026-07-25 04:32,M. Yilmaz,validated,IR-0060
+375,2026-07-25 04:32,M. Yilmaz,exception_cleared,IR-0060
+376,2026-07-25 04:32,M. Yilmaz,validated,IR-0060
+377,2026-07-25 10:06,mailbox,received,IR-0067
+378,2026-07-25 10:06,system,extracted,IR-0067
+379,2026-07-25 10:06,system,validated,IR-0067
+380,2026-07-25 10:06,system,booked,IR-0067
+381,2026-07-25 10:48,mailbox,received,IR-0068
+382,2026-07-25 10:48,system,extracted,IR-0068
+383,2026-07-25 10:48,system,validated,IR-0068
+384,2026-07-25 10:48,system,booked,IR-0068
+385,2026-07-25 11:30,mailbox,received,IR-0069
+386,2026-07-25 11:30,system,extracted,IR-0069
+387,2026-07-25 11:30,system,validated,IR-0069
+388,2026-07-25 11:30,system,booked,IR-0069
+389,2026-07-25 12:18,T. Okafor,quality_decision,IR-0060
+390,2026-07-25 12:18,T. Okafor,booked,IR-0060
+391,2026-07-26 00:52,mailbox,received,D00077
+392,2026-07-26 00:52,mailbox,superseded,IR-0058
+393,2026-07-26 00:52,system,extracted,D00077
+394,2026-07-26 00:52,system,validated,D00077
+395,2026-07-26 00:52,system,booked,D00077
+396,2026-07-26 08:00,mailbox,received,IR-0073
+397,2026-07-26 08:00,system,extracted,IR-0073
+398,2026-07-26 08:00,system,validated,IR-0073
+399,2026-07-26 12:12,mailbox,received,IR-0070
+400,2026-07-26 12:12,system,extracted,IR-0070
+401,2026-07-26 12:12,system,validated,IR-0070
+402,2026-07-26 12:54,mailbox,received,IR-0071
+403,2026-07-26 12:54,system,extracted,IR-0071
+404,2026-07-26 12:54,system,validated,IR-0071
+405,2026-07-26 13:36,mailbox,received,IR-0072
+406,2026-07-26 13:36,system,extracted,IR-0072
+407,2026-07-26 13:36,system,validated,IR-0072
+408,2026-07-26 17:07,A. Keller,corrected,IR-0070
+409,2026-07-26 17:07,A. Keller,validated,IR-0070
+410,2026-07-26 17:07,A. Keller,exception_cleared,IR-0070
+411,2026-07-26 17:07,A. Keller,validated,IR-0070
+412,2026-07-26 17:07,A. Keller,booked,IR-0070
+413,2026-07-26 22:14,M. Yilmaz,manual_entry,IR-0073
+414,2026-07-26 22:14,M. Yilmaz,validated,IR-0073
+415,2026-07-26 22:14,M. Yilmaz,booked,IR-0073
+416,2026-07-26 22:27,M. Yilmaz,corrected,IR-0072
+417,2026-07-26 22:27,M. Yilmaz,validated,IR-0072
+418,2026-07-26 22:27,M. Yilmaz,corrected,IR-0072
+419,2026-07-26 22:27,M. Yilmaz,validated,IR-0072
+420,2026-07-26 22:27,M. Yilmaz,corrected,IR-0072
+421,2026-07-26 22:27,M. Yilmaz,validated,IR-0072
+422,2026-07-26 22:27,M. Yilmaz,exception_cleared,IR-0072
+423,2026-07-26 22:27,M. Yilmaz,validated,IR-0072
+424,2026-07-26 22:27,M. Yilmaz,booked,IR-0072
+425,2026-07-27 02:59,A. Keller,manual_entry,IR-0071
+426,2026-07-27 02:59,A. Keller,validated,IR-0071
+427,2026-07-27 02:59,A. Keller,booked,IR-0071
+428,2026-07-27 08:42,mailbox,received,IR-0074
+429,2026-07-27 08:42,system,extracted,IR-0074
+430,2026-07-27 08:42,system,validated,IR-0074
+431,2026-07-27 09:24,mailbox,received,IR-0075
+432,2026-07-27 09:24,system,extracted,IR-0075
+433,2026-07-27 09:24,system,validated,IR-0075
+434,2026-07-27 10:06,mailbox,received,IR-0076
+435,2026-07-27 10:06,system,extracted,IR-0076
+436,2026-07-27 10:06,system,validated,IR-0076
+437,2026-07-27 13:53,M. Yilmaz,manual_entry,IR-0076
+438,2026-07-27 13:53,M. Yilmaz,validated,IR-0076
+439,2026-07-27 13:53,M. Yilmaz,booked,IR-0076
+440,2026-07-27 14:51,M. Yilmaz,corrected,IR-0075
+441,2026-07-27 14:51,M. Yilmaz,validated,IR-0075
+442,2026-07-27 14:51,M. Yilmaz,exception_cleared,IR-0075
+443,2026-07-27 14:51,M. Yilmaz,validated,IR-0075
+444,2026-07-27 14:51,M. Yilmaz,booked,IR-0075
+445,2026-07-28 03:14,A. Keller,manual_entry,IR-0074
+446,2026-07-28 03:14,A. Keller,validated,IR-0074
+447,2026-07-28 03:14,A. Keller,exception_cleared,IR-0074
+448,2026-07-28 03:14,A. Keller,validated,IR-0074
+449,2026-07-28 03:14,A. Keller,booked,IR-0074
+450,2026-07-28 08:01,mailbox,received,D00085
+451,2026-07-28 08:01,mailbox,superseded,IR-0065
+452,2026-07-28 08:01,system,extracted,D00085
+453,2026-07-28 08:01,system,validated,D00085
+454,2026-07-28 08:01,system,booked,D00085
+455,2026-07-28 10:48,mailbox,received,IR-0077
+456,2026-07-28 10:48,system,extracted,IR-0077
+457,2026-07-28 10:48,system,validated,IR-0077
+458,2026-07-28 10:48,system,booked,IR-0077
+459,2026-07-28 11:30,mailbox,received,IR-0078
+460,2026-07-28 11:30,system,extracted,IR-0078
+461,2026-07-28 11:30,system,validated,IR-0078
+462,2026-07-28 12:12,mailbox,received,IR-0079
+463,2026-07-28 12:12,system,extracted,IR-0079
+464,2026-07-28 12:12,system,validated,IR-0079
+465,2026-07-28 22:49,M. Yilmaz,manual_entry,IR-0078
+466,2026-07-28 22:49,M. Yilmaz,validated,IR-0078
+467,2026-07-28 22:49,M. Yilmaz,booked,IR-0078
+468,2026-07-29 08:00,mailbox,received,IR-0082
+469,2026-07-29 08:00,system,extracted,IR-0082
+470,2026-07-29 08:00,system,validated,IR-0082
+471,2026-07-29 08:42,mailbox,received,IR-0083
+472,2026-07-29 08:42,system,extracted,IR-0083
+473,2026-07-29 08:42,system,validated,IR-0083
+474,2026-07-29 08:42,system,booked,IR-0083
+475,2026-07-29 12:54,mailbox,received,IR-0080
+476,2026-07-29 12:54,system,extracted,IR-0080
+477,2026-07-29 12:54,system,validated,IR-0080
+478,2026-07-29 13:36,mailbox,received,IR-0081
+479,2026-07-29 13:36,system,extracted,IR-0081
+480,2026-07-29 13:36,system,validated,IR-0081
+481,2026-07-29 21:31,M. Yilmaz,exception_cleared,IR-0081
+482,2026-07-29 21:31,M. Yilmaz,validated,IR-0081
+483,2026-07-29 21:31,M. Yilmaz,booked,IR-0081
+484,2026-07-30 01:33,T. Okafor,quality_decision,IR-0080
+485,2026-07-30 09:24,mailbox,received,IR-0084
+486,2026-07-30 09:24,system,extracted,IR-0084
+487,2026-07-30 09:24,system,validated,IR-0084
+488,2026-07-30 09:24,system,booked,IR-0084
+489,2026-07-30 10:06,mailbox,received,IR-0085
+490,2026-07-30 10:06,system,extracted,IR-0085
+491,2026-07-30 10:06,system,validated,IR-0085
+492,2026-07-30 10:06,system,booked,IR-0085
+493,2026-07-30 10:48,mailbox,received,IR-0086
+494,2026-07-30 10:48,system,extracted,IR-0086
+495,2026-07-30 10:48,system,validated,IR-0086
+496,2026-07-30 12:55,M. Yilmaz,corrected,IR-0086
+497,2026-07-30 12:55,M. Yilmaz,validated,IR-0086
+498,2026-07-30 12:55,M. Yilmaz,corrected,IR-0086
+499,2026-07-30 12:55,M. Yilmaz,validated,IR-0086
+500,2026-07-30 12:55,M. Yilmaz,booked,IR-0086
+501,2026-07-31 08:19,U. Richter,qm_approval,IR-0080
+502,2026-07-31 08:19,U. Richter,booked,IR-0080
+503,2026-07-31 11:30,mailbox,received,IR-0087
+504,2026-07-31 11:30,system,extracted,IR-0087
+505,2026-07-31 11:30,system,validated,IR-0087
+506,2026-07-31 11:30,system,booked,IR-0087
+507,2026-07-31 12:12,mailbox,received,IR-0088
+508,2026-07-31 12:12,system,extracted,IR-0088
+509,2026-07-31 12:12,system,validated,IR-0088
+510,2026-07-31 12:54,mailbox,received,IR-0089
+511,2026-07-31 12:54,system,extracted,IR-0089
+512,2026-07-31 12:54,system,validated,IR-0089
+513,2026-07-31 12:54,system,booked,IR-0089
+514,2026-07-31 13:36,mailbox,received,IR-0090
+515,2026-07-31 13:36,system,extracted,IR-0090
+516,2026-07-31 13:36,system,validated,IR-0090
+517,2026-08-01 08:00,mailbox,received,IR-0091
+518,2026-08-01 08:00,system,extracted,IR-0091
+519,2026-08-01 08:00,system,validated,IR-0091
+520,2026-08-01 08:00,system,booked,IR-0091
+521,2026-08-01 08:42,mailbox,received,IR-0092
+522,2026-08-01 08:42,system,extracted,IR-0092
+523,2026-08-01 08:42,system,validated,IR-0092
+524,2026-08-01 09:24,mailbox,received,IR-0093
+525,2026-08-01 09:24,system,extracted,IR-0093
+526,2026-08-01 09:24,system,validated,IR-0093
+527,2026-08-01 10:07,mailbox,received,D00103
+528,2026-08-01 10:07,mailbox,superseded,IR-0082
+529,2026-08-01 10:07,system,extracted,D00103
+530,2026-08-01 10:07,system,validated,D00103
+531,2026-08-01 10:07,system,booked,D00103
+532,2026-08-01 13:38,M. Yilmaz,corrected,IR-0093
+533,2026-08-01 13:38,M. Yilmaz,validated,IR-0093
+534,2026-08-01 13:38,M. Yilmaz,corrected,IR-0093
+535,2026-08-01 13:38,M. Yilmaz,validated,IR-0093
+536,2026-08-01 13:38,M. Yilmaz,corrected,IR-0093
+537,2026-08-01 13:38,M. Yilmaz,validated,IR-0093
+538,2026-08-01 13:38,M. Yilmaz,corrected,IR-0093
+539,2026-08-01 13:38,M. Yilmaz,validated,IR-0093
+540,2026-08-01 13:38,M. Yilmaz,booked,IR-0093
+541,2026-08-02 10:06,mailbox,received,IR-0094
+542,2026-08-02 10:06,system,extracted,IR-0094
+543,2026-08-02 10:06,system,validated,IR-0094
+544,2026-08-02 10:48,mailbox,received,IR-0095
+545,2026-08-02 10:48,system,extracted,IR-0095
+546,2026-08-02 10:48,system,validated,IR-0095
+547,2026-08-02 11:30,mailbox,received,IR-0096
+548,2026-08-02 11:30,system,extracted,IR-0096
+549,2026-08-02 11:30,system,validated,IR-0096
+550,2026-08-02 12:12,mailbox,received,IR-0097
+551,2026-08-02 12:12,system,extracted,IR-0097
+552,2026-08-02 12:12,system,validated,IR-0097
+553,2026-08-02 12:12,system,booked,IR-0097
+554,2026-08-02 14:14,A. Keller,corrected,IR-0094
+555,2026-08-02 14:14,A. Keller,validated,IR-0094
+556,2026-08-02 14:14,A. Keller,booked,IR-0094
+557,2026-08-02 15:38,A. Keller,exception_cleared,IR-0095
+558,2026-08-02 15:38,A. Keller,validated,IR-0095
+559,2026-08-02 15:38,A. Keller,booked,IR-0095
+560,2026-08-02 16:28,mailbox,received,D00108
+561,2026-08-02 16:28,mailbox,superseded,IR-0079
+562,2026-08-02 16:28,system,extracted,D00108
+563,2026-08-02 16:28,system,validated,D00108
+564,2026-08-03 01:28,S. Brandt,quality_decision,D00108
+565,2026-08-03 08:00,mailbox,received,IR-0100
+566,2026-08-03 08:00,system,extracted,IR-0100
+567,2026-08-03 08:00,system,validated,IR-0100
+568,2026-08-03 08:00,system,booked,IR-0100
+569,2026-08-03 10:39,U. Richter,qm_approval,D00108
+570,2026-08-03 10:39,U. Richter,booked,D00108
+571,2026-08-03 12:54,mailbox,received,IR-0098
+572,2026-08-03 12:54,system,extracted,IR-0098
+573,2026-08-03 12:54,system,validated,IR-0098
+574,2026-08-03 13:36,mailbox,received,IR-0099
+575,2026-08-03 13:36,system,extracted,IR-0099
+576,2026-08-03 13:36,system,validated,IR-0099
+577,2026-08-03 18:39,S. Brandt,quality_decision,IR-0096
+578,2026-08-03 18:39,S. Brandt,booked,IR-0096
+579,2026-08-03 19:15,mailbox,received,D00112
+580,2026-08-03 19:15,mailbox,superseded,IR-0090
+581,2026-08-03 19:15,system,extracted,D00112
+582,2026-08-03 19:15,system,validated,D00112
+583,2026-08-03 20:41,M. Yilmaz,manual_entry,D00112
+584,2026-08-03 20:41,M. Yilmaz,validated,D00112
+585,2026-08-03 20:41,M. Yilmaz,booked,D00112
+586,2026-08-03 21:42,M. Yilmaz,corrected,IR-0098
+587,2026-08-03 21:42,M. Yilmaz,validated,IR-0098
+588,2026-08-03 21:42,M. Yilmaz,exception_cleared,IR-0098
+589,2026-08-03 21:42,M. Yilmaz,validated,IR-0098
+590,2026-08-03 21:42,M. Yilmaz,booked,IR-0098
+591,2026-08-03 21:53,A. Keller,manual_entry,IR-0099
+592,2026-08-03 21:53,A. Keller,validated,IR-0099
+593,2026-08-03 21:53,A. Keller,booked,IR-0099
+594,2026-08-04 08:42,mailbox,received,IR-0101
+595,2026-08-04 08:42,system,extracted,IR-0101
+596,2026-08-04 08:42,system,validated,IR-0101
+597,2026-08-04 09:24,mailbox,received,IR-0102
+598,2026-08-04 09:24,system,extracted,IR-0102
+599,2026-08-04 09:24,system,validated,IR-0102
+600,2026-08-04 10:06,mailbox,received,IR-0103
+601,2026-08-04 10:06,system,extracted,IR-0103
+602,2026-08-04 10:06,system,validated,IR-0103
+603,2026-08-04 10:48,mailbox,received,IR-0104
+604,2026-08-04 10:48,system,extracted,IR-0104
+605,2026-08-04 10:48,system,validated,IR-0104
+606,2026-08-04 14:09,M. Yilmaz,corrected,IR-0101
+607,2026-08-04 14:09,M. Yilmaz,validated,IR-0101
+608,2026-08-04 14:09,M. Yilmaz,corrected,IR-0101
+609,2026-08-04 14:09,M. Yilmaz,validated,IR-0101
+610,2026-08-04 14:09,M. Yilmaz,corrected,IR-0101
+611,2026-08-04 14:09,M. Yilmaz,validated,IR-0101
+612,2026-08-04 14:09,M. Yilmaz,booked,IR-0101
+613,2026-08-04 15:15,M. Yilmaz,corrected,IR-0104
+614,2026-08-04 15:15,M. Yilmaz,validated,IR-0104
+615,2026-08-04 15:56,mailbox,received,D00117
+616,2026-08-04 15:56,mailbox,superseded,IR-0088
+617,2026-08-04 15:56,system,extracted,D00117
+618,2026-08-04 15:56,system,validated,D00117
+619,2026-08-04 15:56,system,booked,D00117
+620,2026-08-04 21:48,S. Brandt,quality_decision,IR-0104
+621,2026-08-04 23:00,A. Keller,corrected,IR-0102
+622,2026-08-04 23:00,A. Keller,validated,IR-0102
+623,2026-08-04 23:00,A. Keller,exception_cleared,IR-0102
+624,2026-08-04 23:00,A. Keller,validated,IR-0102
+625,2026-08-04 23:00,A. Keller,booked,IR-0102
+626,2026-08-05 03:43,T. Okafor,quality_decision,IR-0103
+627,2026-08-05 03:43,T. Okafor,booked,IR-0103
+628,2026-08-05 06:50,U. Richter,qm_approval,IR-0104
+629,2026-08-05 06:50,U. Richter,booked,IR-0104
+630,2026-08-05 11:30,mailbox,received,IR-0105
+631,2026-08-05 11:30,system,extracted,IR-0105
+632,2026-08-05 11:30,system,validated,IR-0105
+633,2026-08-05 12:12,mailbox,received,IR-0106
+634,2026-08-05 12:12,system,extracted,IR-0106
+635,2026-08-05 12:12,system,validated,IR-0106
+636,2026-08-05 12:54,mailbox,received,IR-0107
+637,2026-08-05 12:54,system,extracted,IR-0107
+638,2026-08-05 12:54,system,validated,IR-0107
+639,2026-08-05 12:54,system,booked,IR-0107
+640,2026-08-05 13:24,mailbox,received,D00121
+641,2026-08-05 13:24,mailbox,superseded,IR-0092
+642,2026-08-05 13:24,system,extracted,D00121
+643,2026-08-05 13:24,system,validated,D00121
+644,2026-08-05 13:24,system,booked,D00121
+645,2026-08-05 15:59,A. Keller,corrected,IR-0105
+646,2026-08-05 15:59,A. Keller,validated,IR-0105
+647,2026-08-05 15:59,A. Keller,corrected,IR-0105
+648,2026-08-05 15:59,A. Keller,validated,IR-0105
+649,2026-08-05 15:59,A. Keller,booked,IR-0105
+650,2026-08-06 00:45,M. Yilmaz,corrected,IR-0106
+651,2026-08-06 00:45,M. Yilmaz,validated,IR-0106
+652,2026-08-06 00:45,M. Yilmaz,corrected,IR-0106
+653,2026-08-06 00:45,M. Yilmaz,validated,IR-0106
+654,2026-08-06 00:45,M. Yilmaz,corrected,IR-0106
+655,2026-08-06 00:45,M. Yilmaz,validated,IR-0106
+656,2026-08-06 00:45,M. Yilmaz,exception_cleared,IR-0106
+657,2026-08-06 00:45,M. Yilmaz,validated,IR-0106
+658,2026-08-06 00:45,M. Yilmaz,exception_cleared,IR-0106
+659,2026-08-06 00:45,M. Yilmaz,validated,IR-0106
+660,2026-08-06 00:45,M. Yilmaz,booked,IR-0106
+661,2026-08-06 08:00,mailbox,received,IR-0109
+662,2026-08-06 08:00,system,extracted,IR-0109
+663,2026-08-06 08:00,system,validated,IR-0109
+664,2026-08-06 08:42,mailbox,received,IR-0110
+665,2026-08-06 08:42,system,extracted,IR-0110
+666,2026-08-06 08:42,system,validated,IR-0110
+667,2026-08-06 08:42,system,booked,IR-0110
+668,2026-08-06 09:24,mailbox,received,IR-0111
+669,2026-08-06 09:24,system,extracted,IR-0111
+670,2026-08-06 09:24,system,validated,IR-0111
+671,2026-08-06 09:24,system,booked,IR-0111
+672,2026-08-06 13:36,mailbox,received,IR-0108
+673,2026-08-06 13:36,system,extracted,IR-0108
+674,2026-08-06 13:36,system,validated,IR-0108
+675,2026-08-06 15:20,M. Yilmaz,manual_entry,IR-0109
+676,2026-08-06 15:20,M. Yilmaz,validated,IR-0109
+677,2026-08-06 15:20,M. Yilmaz,booked,IR-0109
+678,2026-08-06 18:52,M. Yilmaz,manual_entry,IR-0108
+679,2026-08-06 18:52,M. Yilmaz,validated,IR-0108
+680,2026-08-06 18:52,M. Yilmaz,booked,IR-0108
+681,2026-08-07 10:06,mailbox,received,IR-0112
+682,2026-08-07 10:06,system,extracted,IR-0112
+683,2026-08-07 10:06,system,validated,IR-0112
+684,2026-08-07 10:48,mailbox,received,IR-0113
+685,2026-08-07 10:48,system,extracted,IR-0113
+686,2026-08-07 10:48,system,validated,IR-0113
+687,2026-08-07 11:30,mailbox,received,IR-0114
+688,2026-08-07 11:30,system,extracted,IR-0114
+689,2026-08-07 11:30,system,validated,IR-0114
+690,2026-08-07 14:39,M. Yilmaz,manual_entry,IR-0112
+691,2026-08-07 14:39,M. Yilmaz,validated,IR-0112
+692,2026-08-07 14:39,M. Yilmaz,booked,IR-0112
+693,2026-08-07 16:02,A. Keller,manual_entry,IR-0113
+694,2026-08-07 16:02,A. Keller,validated,IR-0113
+695,2026-08-07 16:02,A. Keller,booked,IR-0113
+696,2026-08-07 16:45,M. Yilmaz,manual_entry,IR-0114
+697,2026-08-07 16:45,M. Yilmaz,validated,IR-0114
+698,2026-08-07 16:45,M. Yilmaz,booked,IR-0114
+699,2026-08-08 08:00,mailbox,received,IR-0118
+700,2026-08-08 08:00,system,extracted,IR-0118
+701,2026-08-08 08:00,system,validated,IR-0118
+702,2026-08-08 11:01,A. Keller,corrected,IR-0118
+703,2026-08-08 11:01,A. Keller,validated,IR-0118
+704,2026-08-08 11:01,A. Keller,exception_cleared,IR-0118
+705,2026-08-08 11:01,A. Keller,validated,IR-0118
+706,2026-08-08 11:01,A. Keller,booked,IR-0118
+707,2026-08-08 12:12,mailbox,received,IR-0115
+708,2026-08-08 12:12,system,extracted,IR-0115
+709,2026-08-08 12:12,system,validated,IR-0115
+710,2026-08-08 12:54,mailbox,received,IR-0116
+711,2026-08-08 12:54,system,extracted,IR-0116
+712,2026-08-08 12:54,system,validated,IR-0116
+713,2026-08-08 12:54,system,booked,IR-0116
+714,2026-08-08 13:36,mailbox,received,IR-0117
+715,2026-08-08 13:36,system,extracted,IR-0117
+716,2026-08-08 13:36,system,validated,IR-0117
+717,2026-08-08 18:05,M. Yilmaz,manual_entry,IR-0115
+718,2026-08-08 18:05,M. Yilmaz,validated,IR-0115
+719,2026-08-09 02:19,A. Keller,exception_cleared,IR-0117
+720,2026-08-09 02:19,A. Keller,validated,IR-0117
+721,2026-08-09 02:19,A. Keller,exception_cleared,IR-0117
+722,2026-08-09 02:19,A. Keller,validated,IR-0117
+723,2026-08-09 02:19,A. Keller,booked,IR-0117
+724,2026-08-09 06:16,S. Brandt,quality_decision,IR-0115
+725,2026-08-09 06:16,S. Brandt,booked,IR-0115
+726,2026-08-09 08:42,mailbox,received,IR-0119
+727,2026-08-09 08:42,system,extracted,IR-0119
+728,2026-08-09 08:42,system,validated,IR-0119
+729,2026-08-09 09:24,mailbox,received,IR-0120
+730,2026-08-09 09:24,system,extracted,IR-0120
+731,2026-08-09 09:24,system,validated,IR-0120
+732,2026-08-09 10:06,mailbox,received,IR-0121
+733,2026-08-09 10:06,system,extracted,IR-0121
+734,2026-08-09 10:06,system,validated,IR-0121
+735,2026-08-09 16:29,M. Yilmaz,corrected,IR-0121
+736,2026-08-09 16:29,M. Yilmaz,validated,IR-0121
+737,2026-08-09 16:29,M. Yilmaz,booked,IR-0121
+738,2026-08-09 17:55,M. Yilmaz,corrected,IR-0120
+739,2026-08-09 17:55,M. Yilmaz,validated,IR-0120
+740,2026-08-09 17:55,M. Yilmaz,corrected,IR-0120
+741,2026-08-09 17:55,M. Yilmaz,validated,IR-0120
+742,2026-08-09 17:55,M. Yilmaz,booked,IR-0120
+743,2026-08-09 21:34,A. Keller,corrected,IR-0119
+744,2026-08-09 21:34,A. Keller,validated,IR-0119
+745,2026-08-09 21:34,A. Keller,exception_cleared,IR-0119
+746,2026-08-09 21:34,A. Keller,validated,IR-0119
+747,2026-08-10 10:48,mailbox,received,IR-0122
+748,2026-08-10 10:48,system,extracted,IR-0122
+749,2026-08-10 10:48,system,validated,IR-0122
+750,2026-08-10 11:30,mailbox,received,IR-0123
+751,2026-08-10 11:30,system,extracted,IR-0123
+752,2026-08-10 11:30,system,validated,IR-0123
+753,2026-08-10 11:30,system,booked,IR-0123
+754,2026-08-10 12:12,mailbox,received,IR-0124
+755,2026-08-10 12:12,system,extracted,IR-0124
+756,2026-08-10 12:12,system,validated,IR-0124
+757,2026-08-10 12:12,system,booked,IR-0124
+758,2026-08-10 12:54,mailbox,received,IR-0125
+759,2026-08-10 12:54,system,extracted,IR-0125
+760,2026-08-10 12:54,system,validated,IR-0125
+761,2026-08-10 12:54,system,booked,IR-0125
+762,2026-08-10 21:20,T. Okafor,quality_decision,IR-0119
+763,2026-08-11 03:42,U. Richter,qm_approval,IR-0119
+764,2026-08-11 03:42,U. Richter,booked,IR-0119
+765,2026-08-11 08:00,mailbox,received,IR-0127
+766,2026-08-11 08:00,system,extracted,IR-0127
+767,2026-08-11 08:00,system,validated,IR-0127
+768,2026-08-11 08:42,mailbox,received,IR-0128
+769,2026-08-11 08:42,system,extracted,IR-0128
+770,2026-08-11 08:42,system,validated,IR-0128
+771,2026-08-11 08:42,system,booked,IR-0128
+772,2026-08-11 13:36,mailbox,received,IR-0126
+773,2026-08-11 13:36,system,extracted,IR-0126
+774,2026-08-11 13:36,system,validated,IR-0126
+775,2026-08-11 13:36,system,booked,IR-0126
+776,2026-08-11 23:36,M. Yilmaz,manual_entry,IR-0127
+777,2026-08-11 23:36,M. Yilmaz,validated,IR-0127
+778,2026-08-11 23:36,M. Yilmaz,booked,IR-0127
+779,2026-08-12 09:24,mailbox,received,IR-0129
+780,2026-08-12 09:24,system,extracted,IR-0129
+781,2026-08-12 09:24,system,validated,IR-0129
+782,2026-08-12 10:06,mailbox,received,IR-0130
+783,2026-08-12 10:06,system,extracted,IR-0130
+784,2026-08-12 10:06,system,validated,IR-0130
+785,2026-08-12 10:48,mailbox,received,IR-0131
+786,2026-08-12 10:48,system,extracted,IR-0131
+787,2026-08-12 10:48,system,validated,IR-0131
+788,2026-08-12 10:48,system,booked,IR-0131
+789,2026-08-12 11:30,mailbox,received,IR-0132
+790,2026-08-12 11:30,system,extracted,IR-0132
+791,2026-08-12 11:30,system,validated,IR-0132
+792,2026-08-12 11:30,system,booked,IR-0132
+793,2026-08-12 16:33,A. Keller,manual_entry,IR-0129
+794,2026-08-12 16:33,A. Keller,validated,IR-0129
+795,2026-08-12 16:33,A. Keller,booked,IR-0129
+796,2026-08-13 05:51,T. Okafor,quality_decision,IR-0130
+797,2026-08-13 05:51,T. Okafor,booked,IR-0130
+798,2026-08-13 12:12,mailbox,received,IR-0133
+799,2026-08-13 12:12,system,extracted,IR-0133
+800,2026-08-13 12:12,system,validated,IR-0133
+801,2026-08-13 12:54,mailbox,received,IR-0134
+802,2026-08-13 12:54,system,extracted,IR-0134
+803,2026-08-13 12:54,system,validated,IR-0134
+804,2026-08-13 13:36,mailbox,received,IR-0135
+805,2026-08-13 13:36,system,extracted,IR-0135
+806,2026-08-13 13:36,system,validated,IR-0135
+807,2026-08-13 13:36,system,booked,IR-0135
+808,2026-08-13 14:19,A. Keller,manual_entry,IR-0133
+809,2026-08-13 14:19,A. Keller,validated,IR-0133
+810,2026-08-13 14:19,A. Keller,booked,IR-0133
+811,2026-08-13 19:31,A. Keller,manual_entry,IR-0134
+812,2026-08-13 19:31,A. Keller,validated,IR-0134
+813,2026-08-13 19:31,A. Keller,booked,IR-0134
+814,2026-08-14 00:30,mailbox,received,D00150
+815,2026-08-14 00:30,mailbox,superseded,IR-0122
+816,2026-08-14 00:30,system,extracted,D00150
+817,2026-08-14 00:30,system,validated,D00150
+818,2026-08-14 00:30,system,booked,D00150
+819,2026-08-14 08:00,mailbox,received,IR-0136
+820,2026-08-14 08:00,system,extracted,IR-0136
+821,2026-08-14 08:00,system,validated,IR-0136
+822,2026-08-14 08:42,mailbox,received,IR-0137
+823,2026-08-14 08:42,system,extracted,IR-0137
+824,2026-08-14 08:42,system,validated,IR-0137
+825,2026-08-14 09:24,mailbox,received,IR-0138
+826,2026-08-14 09:24,system,extracted,IR-0138
+827,2026-08-14 09:24,system,validated,IR-0138
+828,2026-08-14 09:24,system,booked,IR-0138
+829,2026-08-14 10:06,mailbox,received,IR-0139
+830,2026-08-14 10:06,system,extracted,IR-0139
+831,2026-08-14 10:06,system,validated,IR-0139
+832,2026-08-14 12:26,M. Yilmaz,corrected,IR-0137
+833,2026-08-14 12:26,M. Yilmaz,validated,IR-0137
+834,2026-08-14 12:26,M. Yilmaz,corrected,IR-0137
+835,2026-08-14 12:26,M. Yilmaz,validated,IR-0137
+836,2026-08-14 12:26,M. Yilmaz,exception_cleared,IR-0137
+837,2026-08-14 12:26,M. Yilmaz,validated,IR-0137
+838,2026-08-14 12:26,M. Yilmaz,booked,IR-0137
+839,2026-08-14 23:58,M. Yilmaz,corrected,IR-0139
+840,2026-08-14 23:58,M. Yilmaz,validated,IR-0139
+841,2026-08-14 23:58,M. Yilmaz,booked,IR-0139
+842,2026-08-15 10:48,mailbox,received,IR-0140
+843,2026-08-15 10:48,system,extracted,IR-0140
+844,2026-08-15 10:48,system,validated,IR-0140
+845,2026-08-15 10:48,system,booked,IR-0140
+846,2026-08-15 11:30,mailbox,received,IR-0141
+847,2026-08-15 11:30,system,extracted,IR-0141
+848,2026-08-15 11:30,system,validated,IR-0141
+849,2026-08-15 12:12,mailbox,received,IR-0142
+850,2026-08-15 12:12,system,extracted,IR-0142
+851,2026-08-15 12:12,system,validated,IR-0142
+852,2026-08-15 14:58,A. Keller,corrected,IR-0142
+853,2026-08-15 14:58,A. Keller,validated,IR-0142
+854,2026-08-15 14:58,A. Keller,corrected,IR-0142
+855,2026-08-15 14:58,A. Keller,validated,IR-0142
+856,2026-08-15 14:58,A. Keller,corrected,IR-0142
+857,2026-08-15 14:58,A. Keller,validated,IR-0142
+858,2026-08-15 14:58,A. Keller,corrected,IR-0142
+859,2026-08-15 14:58,A. Keller,validated,IR-0142
+860,2026-08-15 14:59,M. Yilmaz,manual_entry,IR-0141
+861,2026-08-15 14:59,M. Yilmaz,validated,IR-0141
+862,2026-08-15 20:51,S. Brandt,quality_decision,IR-0142
+863,2026-08-16 08:00,mailbox,received,IR-0145
+864,2026-08-16 08:00,system,extracted,IR-0145
+865,2026-08-16 08:00,system,validated,IR-0145
+866,2026-08-16 08:00,system,booked,IR-0145
+867,2026-08-16 08:42,mailbox,received,IR-0146
+868,2026-08-16 08:42,system,extracted,IR-0146
+869,2026-08-16 08:42,system,validated,IR-0146
+870,2026-08-16 08:42,system,booked,IR-0146
+871,2026-08-16 12:30,mailbox,received,D00160
+872,2026-08-16 12:30,mailbox,superseded,IR-0136
+873,2026-08-16 12:30,system,extracted,D00160
+874,2026-08-16 12:30,system,validated,D00160
+875,2026-08-16 12:30,system,booked,D00160
+876,2026-08-16 12:54,mailbox,received,IR-0143
+877,2026-08-16 12:54,system,extracted,IR-0143
+878,2026-08-16 12:54,system,validated,IR-0143
+879,2026-08-16 13:36,mailbox,received,IR-0144
+880,2026-08-16 13:36,system,extracted,IR-0144
+881,2026-08-16 13:36,system,validated,IR-0144
+882,2026-08-16 13:36,system,booked,IR-0144
+883,2026-08-16 14:56,M. Yilmaz,exception_cleared,IR-0143
+884,2026-08-16 14:56,M. Yilmaz,validated,IR-0143
+885,2026-08-16 14:56,M. Yilmaz,booked,IR-0143
+886,2026-08-16 16:44,U. Richter,qm_approval,IR-0142
+887,2026-08-16 16:44,U. Richter,booked,IR-0142
+888,2026-08-16 20:28,S. Brandt,quality_decision,IR-0141
+889,2026-08-16 20:28,S. Brandt,booked,IR-0141
+890,2026-08-17 09:24,mailbox,received,IR-0147
+891,2026-08-17 09:24,system,extracted,IR-0147
+892,2026-08-17 09:24,system,validated,IR-0147
+893,2026-08-17 09:24,system,booked,IR-0147
+894,2026-08-17 10:06,mailbox,received,IR-0148
+895,2026-08-17 10:06,system,extracted,IR-0148
+896,2026-08-17 10:06,system,validated,IR-0148
+897,2026-08-17 10:48,mailbox,received,IR-0149
+898,2026-08-17 10:48,system,extracted,IR-0149
+899,2026-08-17 10:48,system,validated,IR-0149
+900,2026-08-17 13:48,M. Yilmaz,corrected,IR-0148
+901,2026-08-17 13:48,M. Yilmaz,validated,IR-0148
+902,2026-08-17 18:20,T. Okafor,quality_decision,IR-0148
+903,2026-08-17 18:20,T. Okafor,booked,IR-0148
+904,2026-08-17 18:34,A. Keller,corrected,IR-0149
+905,2026-08-17 18:34,A. Keller,validated,IR-0149
+906,2026-08-17 18:34,A. Keller,booked,IR-0149
+907,2026-08-18 11:30,mailbox,received,IR-0150
+908,2026-08-18 11:30,system,extracted,IR-0150
+909,2026-08-18 11:30,system,validated,IR-0150
+910,2026-08-18 12:12,mailbox,received,IR-0151
+911,2026-08-18 12:12,system,extracted,IR-0151
+912,2026-08-18 12:12,system,validated,IR-0151
+913,2026-08-18 12:54,mailbox,received,IR-0152
+914,2026-08-18 12:54,system,extracted,IR-0152
+915,2026-08-18 12:54,system,validated,IR-0152
+916,2026-08-18 12:54,system,booked,IR-0152
+917,2026-08-18 13:36,mailbox,received,IR-0153
+918,2026-08-18 13:36,system,extracted,IR-0153
+919,2026-08-18 13:36,system,validated,IR-0153
+920,2026-08-18 13:36,system,booked,IR-0153
+921,2026-08-18 23:09,A. Keller,manual_entry,IR-0151
+922,2026-08-18 23:09,A. Keller,validated,IR-0151
+923,2026-08-18 23:09,A. Keller,booked,IR-0151
+924,2026-08-19 01:10,A. Keller,exception_cleared,IR-0150
+925,2026-08-19 01:10,A. Keller,validated,IR-0150
+926,2026-08-19 05:40,T. Okafor,quality_decision,IR-0150
+927,2026-08-19 05:40,T. Okafor,booked,IR-0150
+928,2026-08-19 08:00,mailbox,received,IR-0154
+929,2026-08-19 08:00,system,extracted,IR-0154
+930,2026-08-19 08:00,system,validated,IR-0154
+931,2026-08-19 08:42,mailbox,received,IR-0155
+932,2026-08-19 08:42,system,extracted,IR-0155
+933,2026-08-19 08:42,system,validated,IR-0155
+934,2026-08-19 08:42,system,booked,IR-0155
+935,2026-08-19 09:24,mailbox,received,IR-0156
+936,2026-08-19 09:24,system,extracted,IR-0156
+937,2026-08-19 09:24,system,validated,IR-0156
+938,2026-08-19 09:24,system,booked,IR-0156
+939,2026-08-20 02:27,T. Okafor,quality_decision,IR-0154
+940,2026-08-20 02:27,T. Okafor,booked,IR-0154
+941,2026-08-20 10:06,mailbox,received,IR-0157
+942,2026-08-20 10:06,system,extracted,IR-0157
+943,2026-08-20 10:06,system,validated,IR-0157
+944,2026-08-20 10:48,mailbox,received,IR-0158
+945,2026-08-20 10:48,system,extracted,IR-0158
+946,2026-08-20 10:48,system,validated,IR-0158
+947,2026-08-20 10:48,system,booked,IR-0158
+948,2026-08-20 11:30,mailbox,received,IR-0159
+949,2026-08-20 11:30,system,extracted,IR-0159
+950,2026-08-20 11:30,system,validated,IR-0159
+951,2026-08-20 11:30,system,booked,IR-0159
+952,2026-08-20 14:21,M. Yilmaz,corrected,IR-0157
+953,2026-08-20 14:21,M. Yilmaz,validated,IR-0157
+954,2026-08-20 14:21,M. Yilmaz,corrected,IR-0157
+955,2026-08-20 14:21,M. Yilmaz,validated,IR-0157
+956,2026-08-20 14:21,M. Yilmaz,booked,IR-0157
+957,2026-08-21 08:00,mailbox,received,IR-0163
+958,2026-08-21 08:00,system,extracted,IR-0163
+959,2026-08-21 08:00,system,validated,IR-0163
+960,2026-08-21 08:00,system,booked,IR-0163
+961,2026-08-21 12:12,mailbox,received,IR-0160
+962,2026-08-21 12:12,system,extracted,IR-0160
+963,2026-08-21 12:12,system,validated,IR-0160
+964,2026-08-21 12:12,system,booked,IR-0160
+965,2026-08-21 12:54,mailbox,received,IR-0161
+966,2026-08-21 12:54,system,extracted,IR-0161
+967,2026-08-21 12:54,system,validated,IR-0161
+968,2026-08-21 12:54,system,booked,IR-0161
+969,2026-08-21 13:36,mailbox,received,IR-0162
+970,2026-08-21 13:36,system,extracted,IR-0162
+971,2026-08-21 13:36,system,validated,IR-0162
+972,2026-08-21 18:31,M. Yilmaz,manual_entry,IR-0162
+973,2026-08-21 18:31,M. Yilmaz,validated,IR-0162
+974,2026-08-21 18:31,M. Yilmaz,booked,IR-0162
+975,2026-08-22 08:42,mailbox,received,IR-0164
+976,2026-08-22 08:42,system,extracted,IR-0164
+977,2026-08-22 08:42,system,validated,IR-0164
+978,2026-08-22 09:24,mailbox,received,IR-0165
+979,2026-08-22 09:24,system,extracted,IR-0165
+980,2026-08-22 09:24,system,validated,IR-0165
+981,2026-08-22 10:06,mailbox,received,IR-0166
+982,2026-08-22 10:06,system,extracted,IR-0166
+983,2026-08-22 10:06,system,validated,IR-0166
+984,2026-08-22 10:06,system,booked,IR-0166
+985,2026-08-22 14:05,A. Keller,manual_entry,IR-0165
+986,2026-08-22 14:05,A. Keller,validated,IR-0165
+987,2026-08-22 14:05,A. Keller,booked,IR-0165
+988,2026-08-23 10:48,mailbox,received,IR-0167
+989,2026-08-23 10:48,system,extracted,IR-0167
+990,2026-08-23 10:48,system,validated,IR-0167
+991,2026-08-23 10:48,system,booked,IR-0167
+992,2026-08-23 11:30,mailbox,received,IR-0168
+993,2026-08-23 11:30,system,extracted,IR-0168
+994,2026-08-23 11:30,system,validated,IR-0168
+995,2026-08-23 11:30,system,booked,IR-0168
+996,2026-08-23 12:12,mailbox,received,IR-0169
+997,2026-08-23 12:12,system,extracted,IR-0169
+998,2026-08-23 12:12,system,validated,IR-0169
+999,2026-08-23 12:12,system,booked,IR-0169
+1000,2026-08-23 12:54,mailbox,received,IR-0170
+1001,2026-08-23 12:54,system,extracted,IR-0170
+1002,2026-08-23 12:54,system,validated,IR-0170
+1003,2026-08-23 18:15,A. Keller,corrected,IR-0170
+1004,2026-08-23 18:15,A. Keller,validated,IR-0170
+1005,2026-08-23 18:15,A. Keller,corrected,IR-0170
+1006,2026-08-23 18:15,A. Keller,validated,IR-0170
+1007,2026-08-23 18:15,A. Keller,booked,IR-0170
+1008,2026-08-24 08:00,mailbox,received,IR-0172
+1009,2026-08-24 08:00,system,extracted,IR-0172
+1010,2026-08-24 08:00,system,validated,IR-0172
+1011,2026-08-24 08:42,mailbox,received,IR-0173
+1012,2026-08-24 08:42,system,extracted,IR-0173
+1013,2026-08-24 08:42,system,validated,IR-0173
+1014,2026-08-24 08:42,system,booked,IR-0173
+1015,2026-08-24 13:36,mailbox,received,IR-0171
+1016,2026-08-24 13:36,system,extracted,IR-0171
+1017,2026-08-24 13:36,system,validated,IR-0171
+1018,2026-08-24 13:36,system,booked,IR-0171
+1019,2026-08-24 14:51,M. Yilmaz,exception_cleared,IR-0172
+1020,2026-08-24 14:51,M. Yilmaz,validated,IR-0172
+1021,2026-08-24 14:51,M. Yilmaz,booked,IR-0172
+1022,2026-08-25 09:24,mailbox,received,IR-0174
+1023,2026-08-25 09:24,system,extracted,IR-0174
+1024,2026-08-25 09:24,system,validated,IR-0174
+1025,2026-08-25 10:06,mailbox,received,IR-0175
+1026,2026-08-25 10:06,system,extracted,IR-0175
+1027,2026-08-25 10:06,system,validated,IR-0175
+1028,2026-08-25 10:48,mailbox,received,IR-0176
+1029,2026-08-25 10:48,system,extracted,IR-0176
+1030,2026-08-25 10:48,system,validated,IR-0176
+1031,2026-08-25 10:48,system,booked,IR-0176
+1032,2026-08-25 11:30,mailbox,received,IR-0177
+1033,2026-08-25 11:30,system,extracted,IR-0177
+1034,2026-08-25 11:30,system,validated,IR-0177
+1035,2026-08-25 11:30,system,booked,IR-0177
+1036,2026-08-25 17:07,A. Keller,manual_entry,IR-0175
+1037,2026-08-25 17:07,A. Keller,validated,IR-0175
+1038,2026-08-25 17:07,A. Keller,booked,IR-0175
+1039,2026-08-25 20:55,M. Yilmaz,corrected,IR-0174
+1040,2026-08-25 20:55,M. Yilmaz,validated,IR-0174
+1041,2026-08-25 20:55,M. Yilmaz,booked,IR-0174
+1042,2026-08-26 12:12,mailbox,received,IR-0178
+1043,2026-08-26 12:12,system,extracted,IR-0178
+1044,2026-08-26 12:12,system,validated,IR-0178
+1045,2026-08-26 12:12,system,booked,IR-0178
+1046,2026-08-26 12:54,mailbox,received,IR-0179
+1047,2026-08-26 12:54,system,extracted,IR-0179
+1048,2026-08-26 12:54,system,validated,IR-0179
+1049,2026-08-26 12:54,system,booked,IR-0179
+1050,2026-08-26 13:36,mailbox,received,IR-0180
+1051,2026-08-26 13:36,system,extracted,IR-0180
+1052,2026-08-26 13:36,system,validated,IR-0180
+1053,2026-08-26 13:36,system,booked,IR-0180
+1054,2026-08-26 16:00,mailbox,received,D00197
+1055,2026-08-26 16:00,mailbox,superseded,IR-0164
+1056,2026-08-26 16:00,system,extracted,D00197
+1057,2026-08-26 16:00,system,validated,D00197
+1058,2026-08-26 16:00,system,booked,D00197
+1059,2026-08-27 08:00,mailbox,received,IR-0181
+1060,2026-08-27 08:00,system,extracted,IR-0181
+1061,2026-08-27 08:00,system,validated,IR-0181
+1062,2026-08-27 08:42,mailbox,received,IR-0182
+1063,2026-08-27 08:42,system,extracted,IR-0182
+1064,2026-08-27 08:42,system,validated,IR-0182
+1065,2026-08-27 09:24,mailbox,received,IR-0183
+1066,2026-08-27 09:24,system,extracted,IR-0183
+1067,2026-08-27 09:24,system,validated,IR-0183
+1068,2026-08-27 09:24,system,booked,IR-0183
+1069,2026-08-27 10:06,mailbox,received,IR-0184
+1070,2026-08-27 10:06,system,extracted,IR-0184
+1071,2026-08-27 10:06,system,validated,IR-0184
+1072,2026-08-27 13:42,A. Keller,manual_entry,IR-0181
+1073,2026-08-27 13:42,A. Keller,validated,IR-0181
+1074,2026-08-27 13:42,A. Keller,booked,IR-0181
+1075,2026-08-27 16:46,M. Yilmaz,corrected,IR-0184
+1076,2026-08-27 16:46,M. Yilmaz,validated,IR-0184
+1077,2026-08-27 16:46,M. Yilmaz,corrected,IR-0184
+1078,2026-08-27 16:46,M. Yilmaz,validated,IR-0184
+1079,2026-08-27 16:46,M. Yilmaz,booked,IR-0184
+1080,2026-08-27 21:32,T. Okafor,quality_decision,IR-0182
+1081,2026-08-27 21:32,T. Okafor,booked,IR-0182
+1082,2026-08-28 10:48,mailbox,received,IR-0185
+1083,2026-08-28 10:48,system,extracted,IR-0185
+1084,2026-08-28 10:48,system,validated,IR-0185
+1085,2026-08-28 11:30,mailbox,received,IR-0186
+1086,2026-08-28 11:30,system,extracted,IR-0186
+1087,2026-08-28 11:30,system,validated,IR-0186
+1088,2026-08-28 12:12,mailbox,received,IR-0187
+1089,2026-08-28 12:12,system,extracted,IR-0187
+1090,2026-08-28 12:12,system,validated,IR-0187
+1091,2026-08-28 12:12,system,booked,IR-0187
+1092,2026-08-28 21:21,M. Yilmaz,corrected,IR-0185
+1093,2026-08-28 21:21,M. Yilmaz,validated,IR-0185
+1094,2026-08-28 21:21,M. Yilmaz,corrected,IR-0185
+1095,2026-08-28 21:21,M. Yilmaz,validated,IR-0185
+1096,2026-08-28 21:21,M. Yilmaz,corrected,IR-0185
+1097,2026-08-28 21:21,M. Yilmaz,validated,IR-0185
+1098,2026-08-28 21:21,M. Yilmaz,corrected,IR-0185
+1099,2026-08-28 21:21,M. Yilmaz,validated,IR-0185
+1100,2026-08-28 21:21,M. Yilmaz,booked,IR-0185
+1101,2026-08-29 08:00,mailbox,received,IR-0190
+1102,2026-08-29 08:00,system,extracted,IR-0190
+1103,2026-08-29 08:00,system,validated,IR-0190
+1104,2026-08-29 08:42,mailbox,received,IR-0191
+1105,2026-08-29 08:42,system,extracted,IR-0191
+1106,2026-08-29 08:42,system,validated,IR-0191
+1107,2026-08-29 12:23,M. Yilmaz,manual_entry,IR-0191
+1108,2026-08-29 12:23,M. Yilmaz,validated,IR-0191
+1109,2026-08-29 12:23,M. Yilmaz,booked,IR-0191
+1110,2026-08-29 12:54,mailbox,received,IR-0188
+1111,2026-08-29 12:54,system,extracted,IR-0188
+1112,2026-08-29 12:54,system,validated,IR-0188
+1113,2026-08-29 13:36,mailbox,received,IR-0189
+1114,2026-08-29 13:36,system,extracted,IR-0189
+1115,2026-08-29 13:36,system,validated,IR-0189
+1116,2026-08-29 13:36,system,booked,IR-0189
+1117,2026-08-29 13:42,A. Keller,corrected,IR-0190
+1118,2026-08-29 13:42,A. Keller,validated,IR-0190
+1119,2026-08-29 13:42,A. Keller,corrected,IR-0190
+1120,2026-08-29 13:42,A. Keller,validated,IR-0190
+1121,2026-08-29 13:42,A. Keller,booked,IR-0190
+1122,2026-08-30 01:47,S. Brandt,quality_decision,IR-0186
+1123,2026-08-30 01:47,S. Brandt,booked,IR-0186
+1124,2026-08-30 09:24,mailbox,received,IR-0192
+1125,2026-08-30 09:24,system,extracted,IR-0192
+1126,2026-08-30 09:24,system,validated,IR-0192
+1127,2026-08-30 09:24,system,booked,IR-0192
+1128,2026-08-30 10:06,mailbox,received,IR-0193
+1129,2026-08-30 10:06,system,extracted,IR-0193
+1130,2026-08-30 10:06,system,validated,IR-0193
+1131,2026-08-30 10:48,mailbox,received,IR-0194
+1132,2026-08-30 10:48,system,extracted,IR-0194
+1133,2026-08-30 10:48,system,validated,IR-0194
+1134,2026-08-31 00:48,M. Yilmaz,manual_entry,IR-0193
+1135,2026-08-31 00:48,M. Yilmaz,validated,IR-0193
+1136,2026-08-31 05:20,M. Yilmaz,manual_entry,IR-0194
+1137,2026-08-31 05:20,M. Yilmaz,validated,IR-0194
+1138,2026-08-31 05:20,M. Yilmaz,booked,IR-0194
+1139,2026-08-31 11:30,mailbox,received,IR-0195
+1140,2026-08-31 11:30,system,extracted,IR-0195
+1141,2026-08-31 11:30,system,validated,IR-0195
+1142,2026-08-31 12:12,mailbox,received,IR-0196
+1143,2026-08-31 12:12,system,extracted,IR-0196
+1144,2026-08-31 12:12,system,validated,IR-0196
+1145,2026-08-31 12:12,system,booked,IR-0196
+1146,2026-08-31 12:54,mailbox,received,IR-0197
+1147,2026-08-31 12:54,system,extracted,IR-0197
+1148,2026-08-31 12:54,system,validated,IR-0197
+1149,2026-08-31 13:36,mailbox,received,IR-0198
+1150,2026-08-31 13:36,system,extracted,IR-0198
+1151,2026-08-31 13:36,system,validated,IR-0198
+1152,2026-08-31 14:16,M. Yilmaz,corrected,IR-0195
+1153,2026-08-31 14:16,M. Yilmaz,validated,IR-0195
+1154,2026-08-31 14:16,M. Yilmaz,exception_cleared,IR-0195
+1155,2026-08-31 14:16,M. Yilmaz,validated,IR-0195
+1156,2026-08-31 14:16,M. Yilmaz,booked,IR-0195
+1157,2026-08-31 21:56,A. Keller,manual_entry,IR-0197
+1158,2026-08-31 21:56,A. Keller,validated,IR-0197
+1159,2026-08-31 21:56,A. Keller,booked,IR-0197
+1160,2026-09-01 08:00,mailbox,received,IR-0199
+1161,2026-09-01 08:00,system,extracted,IR-0199
+1162,2026-09-01 08:00,system,validated,IR-0199
+1163,2026-09-01 08:23,A. Keller,corrected,IR-0198
+1164,2026-09-01 08:23,A. Keller,validated,IR-0198
+1165,2026-09-01 08:23,A. Keller,corrected,IR-0198
+1166,2026-09-01 08:23,A. Keller,validated,IR-0198
+1167,2026-09-01 08:23,A. Keller,exception_cleared,IR-0198
+1168,2026-09-01 08:23,A. Keller,validated,IR-0198
+1169,2026-09-01 08:23,A. Keller,exception_cleared,IR-0198
+1170,2026-09-01 08:23,A. Keller,validated,IR-0198
+1171,2026-09-01 08:23,A. Keller,booked,IR-0198
+1172,2026-09-01 08:42,mailbox,received,IR-0200
+1173,2026-09-01 08:42,system,extracted,IR-0200
+1174,2026-09-01 08:42,system,validated,IR-0200
+1175,2026-09-01 08:42,system,booked,IR-0200
+1176,2026-09-01 09:24,mailbox,received,IR-0201
+1177,2026-09-01 09:24,system,extracted,IR-0201
+1178,2026-09-01 09:24,system,validated,IR-0201
+1179,2026-09-01 15:28,S. Brandt,quality_decision,IR-0193
+1180,2026-09-01 15:28,S. Brandt,booked,IR-0193
+1181,2026-09-01 17:56,A. Keller,corrected,IR-0199
+1182,2026-09-01 17:56,A. Keller,validated,IR-0199
+1183,2026-09-01 17:56,A. Keller,corrected,IR-0199
+1184,2026-09-01 17:56,A. Keller,validated,IR-0199
+1185,2026-09-01 17:56,A. Keller,exception_cleared,IR-0199
+1186,2026-09-01 17:56,A. Keller,validated,IR-0199
+1187,2026-09-01 17:56,A. Keller,exception_cleared,IR-0199
+1188,2026-09-01 17:56,A. Keller,validated,IR-0199
+1189,2026-09-01 17:56,A. Keller,booked,IR-0199
+1190,2026-09-01 21:24,M. Yilmaz,corrected,IR-0201
+1191,2026-09-01 21:24,M. Yilmaz,validated,IR-0201
+1192,2026-09-01 21:24,M. Yilmaz,corrected,IR-0201
+1193,2026-09-01 21:24,M. Yilmaz,validated,IR-0201
+1194,2026-09-01 21:24,M. Yilmaz,corrected,IR-0201
+1195,2026-09-01 21:24,M. Yilmaz,validated,IR-0201
+1196,2026-09-01 21:24,M. Yilmaz,corrected,IR-0201
+1197,2026-09-01 21:24,M. Yilmaz,validated,IR-0201
+1198,2026-09-01 21:24,M. Yilmaz,corrected,IR-0201
+1199,2026-09-01 21:24,M. Yilmaz,validated,IR-0201
+1200,2026-09-01 21:24,M. Yilmaz,booked,IR-0201
+1201,2026-09-02 10:06,mailbox,received,IR-0202
+1202,2026-09-02 10:06,system,extracted,IR-0202
+1203,2026-09-02 10:06,system,validated,IR-0202
+1204,2026-09-02 10:48,mailbox,received,IR-0203
+1205,2026-09-02 10:48,system,extracted,IR-0203
+1206,2026-09-02 10:48,system,validated,IR-0203
+1207,2026-09-02 10:48,system,booked,IR-0203
+1208,2026-09-02 11:30,mailbox,received,IR-0204
+1209,2026-09-02 11:30,system,extracted,IR-0204
+1210,2026-09-02 11:30,system,validated,IR-0204
+1211,2026-09-02 12:12,mailbox,received,IR-0205
+1212,2026-09-02 12:12,system,extracted,IR-0205
+1213,2026-09-02 12:12,system,validated,IR-0205
+1214,2026-09-02 12:12,system,booked,IR-0205
+1215,2026-09-02 12:22,A. Keller,corrected,IR-0202
+1216,2026-09-02 12:22,A. Keller,validated,IR-0202
+1217,2026-09-02 12:22,A. Keller,corrected,IR-0202
+1218,2026-09-02 12:22,A. Keller,validated,IR-0202
+1219,2026-09-02 12:22,A. Keller,booked,IR-0202
+1220,2026-09-02 14:04,M. Yilmaz,corrected,IR-0204
+1221,2026-09-02 14:04,M. Yilmaz,validated,IR-0204
+1222,2026-09-02 14:04,M. Yilmaz,exception_cleared,IR-0204
+1223,2026-09-02 14:04,M. Yilmaz,validated,IR-0204
+1224,2026-09-02 14:04,M. Yilmaz,booked,IR-0204
+1225,2026-09-03 08:00,mailbox,received,IR-0208
+1226,2026-09-03 08:00,system,extracted,IR-0208
+1227,2026-09-03 08:00,system,validated,IR-0208
+1228,2026-09-03 11:11,A. Keller,corrected,IR-0208
+1229,2026-09-03 11:11,A. Keller,validated,IR-0208
+1230,2026-09-03 11:11,A. Keller,corrected,IR-0208
+1231,2026-09-03 11:11,A. Keller,validated,IR-0208
+1232,2026-09-03 11:11,A. Keller,corrected,IR-0208
+1233,2026-09-03 11:11,A. Keller,validated,IR-0208
+1234,2026-09-03 11:11,A. Keller,corrected,IR-0208
+1235,2026-09-03 11:11,A. Keller,validated,IR-0208
+1236,2026-09-03 11:11,A. Keller,corrected,IR-0208
+1237,2026-09-03 11:11,A. Keller,validated,IR-0208
+1238,2026-09-03 11:11,A. Keller,exception_cleared,IR-0208
+1239,2026-09-03 11:11,A. Keller,validated,IR-0208
+1240,2026-09-03 12:54,mailbox,received,IR-0206
+1241,2026-09-03 12:54,system,extracted,IR-0206
+1242,2026-09-03 12:54,system,validated,IR-0206
+1243,2026-09-03 13:36,mailbox,received,IR-0207
+1244,2026-09-03 13:36,system,extracted,IR-0207
+1245,2026-09-03 13:36,system,validated,IR-0207
+1246,2026-09-03 13:36,system,booked,IR-0207
+1247,2026-09-03 19:21,S. Brandt,quality_decision,IR-0208
+1248,2026-09-03 22:01,mailbox,received,D00226
+1249,2026-09-03 22:01,mailbox,superseded,IR-0188
+1250,2026-09-03 22:01,system,extracted,D00226
+1251,2026-09-03 22:01,system,validated,D00226
+1252,2026-09-04 03:30,M. Yilmaz,manual_entry,D00226
+1253,2026-09-04 03:30,M. Yilmaz,validated,D00226
+1254,2026-09-04 03:30,M. Yilmaz,booked,D00226
+1255,2026-09-04 08:42,mailbox,received,IR-0209
+1256,2026-09-04 08:42,system,extracted,IR-0209
+1257,2026-09-04 08:42,system,validated,IR-0209
+1258,2026-09-04 09:24,mailbox,received,IR-0210
+1259,2026-09-04 09:24,system,extracted,IR-0210
+1260,2026-09-04 09:24,system,validated,IR-0210
+1261,2026-09-04 09:24,system,booked,IR-0210
+1262,2026-09-04 10:06,mailbox,received,IR-0211
+1263,2026-09-04 10:06,system,extracted,IR-0211
+1264,2026-09-04 10:06,system,validated,IR-0211
+1265,2026-09-04 10:48,mailbox,received,IR-0212
+1266,2026-09-04 10:48,system,extracted,IR-0212
+1267,2026-09-04 10:48,system,validated,IR-0212
+1268,2026-09-04 13:01,A. Keller,corrected,IR-0212
+1269,2026-09-04 13:01,A. Keller,validated,IR-0212
+1270,2026-09-04 13:01,A. Keller,exception_cleared,IR-0212
+1271,2026-09-04 13:01,A. Keller,validated,IR-0212
+1272,2026-09-04 16:13,U. Richter,qm_approval,IR-0208
+1273,2026-09-04 16:13,U. Richter,booked,IR-0208
+1274,2026-09-04 18:09,S. Brandt,quality_decision,IR-0212
+1275,2026-09-04 18:09,S. Brandt,booked,IR-0212
+1276,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1277,2026-09-04 21:43,A. Keller,validated,IR-0211
+1278,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1279,2026-09-04 21:43,A. Keller,validated,IR-0211
+1280,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1281,2026-09-04 21:43,A. Keller,validated,IR-0211
+1282,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1283,2026-09-04 21:43,A. Keller,validated,IR-0211
+1284,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1285,2026-09-04 21:43,A. Keller,validated,IR-0211
+1286,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1287,2026-09-04 21:43,A. Keller,validated,IR-0211
+1288,2026-09-04 21:43,A. Keller,corrected,IR-0211
+1289,2026-09-04 21:43,A. Keller,validated,IR-0211
+1290,2026-09-04 21:43,A. Keller,booked,IR-0211
+1291,2026-09-05 00:27,S. Brandt,quality_decision,IR-0206
+1292,2026-09-05 00:27,S. Brandt,booked,IR-0206
+1293,2026-09-05 11:30,mailbox,received,IR-0213
+1294,2026-09-05 11:30,system,extracted,IR-0213
+1295,2026-09-05 11:30,system,validated,IR-0213
+1296,2026-09-05 12:12,mailbox,received,IR-0214
+1297,2026-09-05 12:12,system,extracted,IR-0214
+1298,2026-09-05 12:12,system,validated,IR-0214
+1299,2026-09-05 12:12,system,booked,IR-0214
+1300,2026-09-05 12:54,mailbox,received,IR-0215
+1301,2026-09-05 12:54,system,extracted,IR-0215
+1302,2026-09-05 12:54,system,validated,IR-0215
+1303,2026-09-05 14:41,M. Yilmaz,corrected,IR-0213
+1304,2026-09-05 14:41,M. Yilmaz,validated,IR-0213
+1305,2026-09-05 14:41,M. Yilmaz,corrected,IR-0213
+1306,2026-09-05 14:41,M. Yilmaz,validated,IR-0213
+1307,2026-09-05 14:41,M. Yilmaz,corrected,IR-0213
+1308,2026-09-05 14:41,M. Yilmaz,validated,IR-0213
+1309,2026-09-05 14:41,M. Yilmaz,exception_cleared,IR-0213
+1310,2026-09-05 14:41,M. Yilmaz,validated,IR-0213
+1311,2026-09-05 14:41,M. Yilmaz,booked,IR-0213
+1312,2026-09-05 16:37,M. Yilmaz,manual_entry,IR-0215
+1313,2026-09-05 16:37,M. Yilmaz,validated,IR-0215
+1314,2026-09-05 16:37,M. Yilmaz,booked,IR-0215
+1315,2026-09-06 08:00,mailbox,received,IR-0217
+1316,2026-09-06 08:00,system,extracted,IR-0217
+1317,2026-09-06 08:00,system,validated,IR-0217
+1318,2026-09-06 08:42,mailbox,received,IR-0218
+1319,2026-09-06 08:42,system,extracted,IR-0218
+1320,2026-09-06 08:42,system,validated,IR-0218
+1321,2026-09-06 09:24,mailbox,received,IR-0219
+1322,2026-09-06 09:24,system,extracted,IR-0219
+1323,2026-09-06 09:24,system,validated,IR-0219
+1324,2026-09-06 12:44,M. Yilmaz,manual_entry,IR-0217
+1325,2026-09-06 12:44,M. Yilmaz,validated,IR-0217
+1326,2026-09-06 12:44,M. Yilmaz,booked,IR-0217
+1327,2026-09-06 13:36,mailbox,received,IR-0216
+1328,2026-09-06 13:36,system,extracted,IR-0216
+1329,2026-09-06 13:36,system,validated,IR-0216
+1330,2026-09-06 13:36,system,booked,IR-0216
+1331,2026-09-06 13:59,M. Yilmaz,corrected,IR-0219
+1332,2026-09-06 13:59,M. Yilmaz,validated,IR-0219
+1333,2026-09-06 13:59,M. Yilmaz,booked,IR-0219
+1334,2026-09-06 15:53,mailbox,received,D00238
+1335,2026-09-06 15:53,mailbox,superseded,IR-0209
+1336,2026-09-06 15:53,system,extracted,D00238
+1337,2026-09-06 15:53,system,validated,D00238
+1338,2026-09-07 10:06,mailbox,received,IR-0220
+1339,2026-09-07 10:06,system,extracted,IR-0220
+1340,2026-09-07 10:06,system,validated,IR-0220
+1341,2026-09-07 10:48,mailbox,received,IR-0221
+1342,2026-09-07 10:48,system,extracted,IR-0221
+1343,2026-09-07 10:48,system,validated,IR-0221
+1344,2026-09-07 11:30,mailbox,received,IR-0222
+1345,2026-09-07 11:30,system,extracted,IR-0222
+1346,2026-09-07 11:30,system,validated,IR-0222
+1347,2026-09-07 14:33,M. Yilmaz,corrected,IR-0222
+1348,2026-09-07 14:33,M. Yilmaz,validated,IR-0222
+1349,2026-09-07 14:33,M. Yilmaz,exception_cleared,IR-0222
+1350,2026-09-07 14:33,M. Yilmaz,validated,IR-0222
+1351,2026-09-07 14:33,M. Yilmaz,booked,IR-0222
+1352,2026-09-07 15:17,A. Keller,manual_entry,IR-0220
+1353,2026-09-07 15:17,A. Keller,validated,IR-0220
+1354,2026-09-07 15:17,A. Keller,booked,IR-0220
+1355,2026-09-08 08:00,mailbox,received,IR-0226
+1356,2026-09-08 08:00,system,extracted,IR-0226
+1357,2026-09-08 08:00,system,validated,IR-0226
+1358,2026-09-08 11:48,S. Brandt,quality_decision,D00238
+1359,2026-09-08 12:12,mailbox,received,IR-0223
+1360,2026-09-08 12:12,system,extracted,IR-0223
+1361,2026-09-08 12:12,system,validated,IR-0223
+1362,2026-09-08 12:54,mailbox,received,IR-0224
+1363,2026-09-08 12:54,system,extracted,IR-0224
+1364,2026-09-08 12:54,system,validated,IR-0224
+1365,2026-09-08 13:36,mailbox,received,IR-0225
+1366,2026-09-08 13:36,system,extracted,IR-0225
+1367,2026-09-08 13:36,system,validated,IR-0225
+1368,2026-09-08 13:36,system,booked,IR-0225
+1369,2026-09-08 13:43,mailbox,received,D00246
+1370,2026-09-08 13:43,mailbox,superseded,IR-0218
+1371,2026-09-08 13:43,system,extracted,D00246
+1372,2026-09-08 13:43,system,validated,D00246
+1373,2026-09-08 13:43,system,booked,D00246
+1374,2026-09-08 18:20,M. Yilmaz,corrected,IR-0223
+1375,2026-09-08 18:20,M. Yilmaz,validated,IR-0223
+1376,2026-09-08 18:20,M. Yilmaz,corrected,IR-0223
+1377,2026-09-08 18:20,M. Yilmaz,validated,IR-0223
+1378,2026-09-08 18:20,M. Yilmaz,corrected,IR-0223
+1379,2026-09-08 18:20,M. Yilmaz,validated,IR-0223
+1380,2026-09-08 18:20,M. Yilmaz,exception_cleared,IR-0223
+1381,2026-09-08 18:20,M. Yilmaz,validated,IR-0223
+1382,2026-09-08 18:20,M. Yilmaz,exception_cleared,IR-0223
+1383,2026-09-08 18:20,M. Yilmaz,validated,IR-0223
+1384,2026-09-08 18:20,M. Yilmaz,booked,IR-0223
+1385,2026-09-08 18:51,A. Keller,corrected,IR-0224
+1386,2026-09-08 18:51,A. Keller,validated,IR-0224
+1387,2026-09-08 18:51,A. Keller,exception_cleared,IR-0224
+1388,2026-09-08 18:51,A. Keller,validated,IR-0224
+1389,2026-09-08 18:51,A. Keller,exception_cleared,IR-0224
+1390,2026-09-08 18:51,A. Keller,validated,IR-0224
+1391,2026-09-08 18:51,A. Keller,booked,IR-0224
+1392,2026-09-08 19:13,U. Richter,qm_approval,D00238
+1393,2026-09-08 19:13,U. Richter,booked,D00238
+1394,2026-09-08 23:39,A. Keller,manual_entry,IR-0226
+1395,2026-09-08 23:39,A. Keller,validated,IR-0226
+1396,2026-09-08 23:39,A. Keller,booked,IR-0226
+1397,2026-09-09 08:42,mailbox,received,IR-0227
+1398,2026-09-09 08:42,system,extracted,IR-0227
+1399,2026-09-09 08:42,system,validated,IR-0227
+1400,2026-09-09 08:42,system,booked,IR-0227
+1401,2026-09-09 09:24,mailbox,received,IR-0228
+1402,2026-09-09 09:24,system,extracted,IR-0228
+1403,2026-09-09 09:24,system,validated,IR-0228
+1404,2026-09-09 09:24,system,booked,IR-0228
+1405,2026-09-09 10:06,mailbox,received,IR-0229
+1406,2026-09-09 10:06,system,extracted,IR-0229
+1407,2026-09-09 10:06,system,validated,IR-0229
+1408,2026-09-10 10:48,mailbox,received,IR-0230
+1409,2026-09-10 10:48,system,extracted,IR-0230
+1410,2026-09-10 10:48,system,validated,IR-0230
+1411,2026-09-10 10:48,system,booked,IR-0230
+1412,2026-09-10 11:30,mailbox,received,IR-0231
+1413,2026-09-10 11:30,system,extracted,IR-0231
+1414,2026-09-10 11:30,system,validated,IR-0231
+1415,2026-09-10 11:30,system,booked,IR-0231
+1416,2026-09-10 12:12,mailbox,received,IR-0232
+1417,2026-09-10 12:12,system,extracted,IR-0232
+1418,2026-09-10 12:12,system,validated,IR-0232
+1419,2026-09-10 12:12,system,booked,IR-0232
+1420,2026-09-10 12:54,mailbox,received,IR-0233
+1421,2026-09-10 12:54,system,extracted,IR-0233
+1422,2026-09-10 12:54,system,validated,IR-0233
+1423,2026-09-10 12:54,system,booked,IR-0233
+1424,2026-09-11 08:00,mailbox,received,IR-0235
+1425,2026-09-11 08:00,system,extracted,IR-0235
+1426,2026-09-11 08:00,system,validated,IR-0235
+1427,2026-09-11 08:00,system,booked,IR-0235
+1428,2026-09-11 08:42,mailbox,received,IR-0236
+1429,2026-09-11 08:42,system,extracted,IR-0236
+1430,2026-09-11 08:42,system,validated,IR-0236
+1431,2026-09-11 13:36,mailbox,received,IR-0234
+1432,2026-09-11 13:36,system,extracted,IR-0234
+1433,2026-09-11 13:36,system,validated,IR-0234
+1434,2026-09-11 22:53,T. Okafor,quality_decision,IR-0236
+1435,2026-09-11 22:53,T. Okafor,booked,IR-0236
+1436,2026-09-12 07:58,M. Yilmaz,manual_entry,IR-0234
+1437,2026-09-12 07:58,M. Yilmaz,validated,IR-0234
+1438,2026-09-12 07:58,M. Yilmaz,booked,IR-0234
+1439,2026-09-12 09:24,mailbox,received,IR-0237
+1440,2026-09-12 09:24,system,extracted,IR-0237
+1441,2026-09-12 09:24,system,validated,IR-0237
+1442,2026-09-12 10:06,mailbox,received,IR-0238
+1443,2026-09-12 10:06,system,extracted,IR-0238
+1444,2026-09-12 10:06,system,validated,IR-0238
+1445,2026-09-12 10:48,mailbox,received,IR-0239
+1446,2026-09-12 10:48,system,extracted,IR-0239
+1447,2026-09-12 10:48,system,validated,IR-0239
+1448,2026-09-12 10:48,system,booked,IR-0239
+1449,2026-09-12 13:57,mailbox,received,D00260
+1450,2026-09-12 13:57,mailbox,superseded,IR-0229
+1451,2026-09-12 13:57,system,extracted,D00260
+1452,2026-09-12 13:57,system,validated,D00260
+1453,2026-09-12 13:57,system,booked,D00260
+1454,2026-09-12 17:22,A. Keller,manual_entry,IR-0238
+1455,2026-09-12 17:22,A. Keller,validated,IR-0238
+1456,2026-09-12 17:22,A. Keller,booked,IR-0238
+1457,2026-09-12 21:03,mailbox,received,D00261
+1458,2026-09-12 21:03,mailbox,superseded,IR-0221
+1459,2026-09-12 21:03,system,extracted,D00261
+1460,2026-09-12 21:03,system,validated,D00261
+1461,2026-09-12 23:31,M. Yilmaz,exception_cleared,D00261
+1462,2026-09-12 23:31,M. Yilmaz,validated,D00261
+1463,2026-09-12 23:31,M. Yilmaz,booked,D00261
+1464,2026-09-13 11:30,mailbox,received,IR-0240
+1465,2026-09-13 11:30,system,extracted,IR-0240
+1466,2026-09-13 11:30,system,validated,IR-0240
+1467,2026-09-13 12:12,mailbox,received,IR-0241
+1468,2026-09-13 12:12,system,extracted,IR-0241
+1469,2026-09-13 12:12,system,validated,IR-0241
+1470,2026-09-13 12:54,mailbox,received,IR-0242
+1471,2026-09-13 12:54,system,extracted,IR-0242
+1472,2026-09-13 12:54,system,validated,IR-0242
+1473,2026-09-13 12:54,system,booked,IR-0242
+1474,2026-09-13 13:36,mailbox,received,IR-0243
+1475,2026-09-13 13:36,system,extracted,IR-0243
+1476,2026-09-13 13:36,system,validated,IR-0243
+1477,2026-09-13 13:36,system,booked,IR-0243
+1478,2026-09-13 17:05,A. Keller,corrected,IR-0241
+1479,2026-09-13 17:05,A. Keller,validated,IR-0241
+1480,2026-09-13 17:05,A. Keller,booked,IR-0241
+1481,2026-09-14 05:51,S. Brandt,quality_decision,IR-0240
+1482,2026-09-14 05:51,S. Brandt,booked,IR-0240
+1483,2026-09-14 08:00,mailbox,received,IR-0244
+1484,2026-09-14 08:00,system,extracted,IR-0244
+1485,2026-09-14 08:00,system,validated,IR-0244
+1486,2026-09-14 08:00,system,booked,IR-0244
+1487,2026-09-14 08:42,mailbox,received,IR-0245
+1488,2026-09-14 08:42,system,extracted,IR-0245
+1489,2026-09-14 08:42,system,validated,IR-0245
+1490,2026-09-14 09:24,mailbox,received,IR-0246
+1491,2026-09-14 09:24,system,extracted,IR-0246
+1492,2026-09-14 09:24,system,validated,IR-0246
+1493,2026-09-14 12:19,M. Yilmaz,manual_entry,IR-0246
+1494,2026-09-14 12:19,M. Yilmaz,validated,IR-0246
+1495,2026-09-14 12:19,M. Yilmaz,booked,IR-0246
+1496,2026-09-14 19:37,A. Keller,manual_entry,IR-0245
+1497,2026-09-14 19:37,A. Keller,validated,IR-0245
+1498,2026-09-14 19:37,A. Keller,booked,IR-0245
+1499,2026-09-15 10:06,mailbox,received,IR-0247
+1500,2026-09-15 10:06,system,extracted,IR-0247
+1501,2026-09-15 10:06,system,validated,IR-0247
+1502,2026-09-15 10:48,mailbox,received,IR-0248
+1503,2026-09-15 10:48,system,extracted,IR-0248
+1504,2026-09-15 10:48,system,validated,IR-0248
+1505,2026-09-15 11:30,mailbox,received,IR-0249
+1506,2026-09-15 11:30,system,extracted,IR-0249
+1507,2026-09-15 11:30,system,validated,IR-0249
+1508,2026-09-15 12:12,mailbox,received,IR-0250
+1509,2026-09-15 12:12,system,extracted,IR-0250
+1510,2026-09-15 12:12,system,validated,IR-0250
+1511,2026-09-15 15:53,M. Yilmaz,exception_cleared,IR-0247
+1512,2026-09-15 15:53,M. Yilmaz,validated,IR-0247
+1513,2026-09-15 15:53,M. Yilmaz,booked,IR-0247
+1514,2026-09-15 19:05,A. Keller,manual_entry,IR-0250
+1515,2026-09-15 19:05,A. Keller,validated,IR-0250
+1516,2026-09-15 19:05,A. Keller,exception_cleared,IR-0250
+1517,2026-09-15 19:05,A. Keller,validated,IR-0250
+1518,2026-09-15 19:05,A. Keller,booked,IR-0250
+1519,2026-09-15 23:50,M. Yilmaz,manual_entry,IR-0249
+1520,2026-09-15 23:50,M. Yilmaz,validated,IR-0249
+1521,2026-09-15 23:50,M. Yilmaz,booked,IR-0249
+1522,2026-09-16 08:00,mailbox,received,IR-0253
+1523,2026-09-16 08:00,system,extracted,IR-0253
+1524,2026-09-16 08:00,system,validated,IR-0253
+1525,2026-09-16 12:54,mailbox,received,IR-0251
+1526,2026-09-16 12:54,system,extracted,IR-0251
+1527,2026-09-16 12:54,system,validated,IR-0251
+1528,2026-09-16 12:54,system,booked,IR-0251
+1529,2026-09-16 13:36,mailbox,received,IR-0252
+1530,2026-09-16 13:36,system,extracted,IR-0252
+1531,2026-09-16 13:36,system,validated,IR-0252
+1532,2026-09-16 13:36,system,booked,IR-0252
+1533,2026-09-16 16:49,mailbox,received,D00276
+1534,2026-09-16 16:49,mailbox,superseded,IR-0237
+1535,2026-09-16 16:49,system,extracted,D00276
+1536,2026-09-16 16:49,system,validated,D00276
+1537,2026-09-16 19:10,A. Keller,corrected,IR-0253
+1538,2026-09-16 19:10,A. Keller,validated,IR-0253
+1539,2026-09-16 19:10,A. Keller,corrected,IR-0253
+1540,2026-09-16 19:10,A. Keller,validated,IR-0253
+1541,2026-09-16 19:10,A. Keller,corrected,IR-0253
+1542,2026-09-16 19:10,A. Keller,validated,IR-0253
+1543,2026-09-16 19:10,A. Keller,corrected,IR-0253
+1544,2026-09-16 19:10,A. Keller,validated,IR-0253
+1545,2026-09-16 19:10,A. Keller,corrected,IR-0253
+1546,2026-09-16 19:10,A. Keller,validated,IR-0253
+1547,2026-09-16 19:10,A. Keller,booked,IR-0253
+1548,2026-09-16 23:01,T. Okafor,quality_decision,IR-0248
+1549,2026-09-16 23:01,T. Okafor,booked,IR-0248
+1550,2026-09-17 02:22,A. Keller,manual_entry,D00276
+1551,2026-09-17 02:22,A. Keller,validated,D00276
+1552,2026-09-17 02:22,A. Keller,booked,D00276
+1553,2026-09-17 08:42,mailbox,received,IR-0254
+1554,2026-09-17 08:42,system,extracted,IR-0254
+1555,2026-09-17 08:42,system,validated,IR-0254
+1556,2026-09-17 08:42,system,booked,IR-0254
+1557,2026-09-17 09:24,mailbox,received,IR-0255
+1558,2026-09-17 09:24,system,extracted,IR-0255
+1559,2026-09-17 09:24,system,validated,IR-0255
+1560,2026-09-17 09:24,system,booked,IR-0255
+1561,2026-09-17 10:06,mailbox,received,IR-0256
+1562,2026-09-17 10:06,system,extracted,IR-0256
+1563,2026-09-17 10:06,system,validated,IR-0256
+1564,2026-09-17 10:06,system,booked,IR-0256
+1565,2026-09-17 10:48,mailbox,received,IR-0257
+1566,2026-09-17 10:48,system,extracted,IR-0257
+1567,2026-09-17 10:48,system,validated,IR-0257
+1568,2026-09-18 11:30,mailbox,received,IR-0258
+1569,2026-09-18 11:30,system,extracted,IR-0258
+1570,2026-09-18 11:30,system,validated,IR-0258
+1571,2026-09-18 12:12,mailbox,received,IR-0259
+1572,2026-09-18 12:12,system,extracted,IR-0259
+1573,2026-09-18 12:12,system,validated,IR-0259
+1574,2026-09-18 12:54,mailbox,received,IR-0260
+1575,2026-09-18 12:54,system,extracted,IR-0260
+1576,2026-09-18 12:54,system,validated,IR-0260
+1577,2026-09-18 14:05,T. Okafor,quality_decision,IR-0257
+1578,2026-09-18 15:40,A. Keller,manual_entry,IR-0259
+1579,2026-09-18 15:40,A. Keller,validated,IR-0259
+1580,2026-09-18 15:40,A. Keller,booked,IR-0259
+1581,2026-09-18 16:39,M. Yilmaz,exception_cleared,IR-0260
+1582,2026-09-18 16:39,M. Yilmaz,validated,IR-0260
+1583,2026-09-18 22:31,S. Brandt,quality_decision,IR-0260
+1584,2026-09-18 22:31,S. Brandt,booked,IR-0260
+1585,2026-09-19 05:50,U. Richter,qm_approval,IR-0257
+1586,2026-09-19 05:50,U. Richter,booked,IR-0257
+1587,2026-09-19 08:00,mailbox,received,IR-0262
+1588,2026-09-19 08:00,system,extracted,IR-0262
+1589,2026-09-19 08:00,system,validated,IR-0262
+1590,2026-09-19 08:42,mailbox,received,IR-0263
+1591,2026-09-19 08:42,system,extracted,IR-0263
+1592,2026-09-19 08:42,system,validated,IR-0263
+1593,2026-09-19 09:24,mailbox,received,IR-0264
+1594,2026-09-19 09:24,system,extracted,IR-0264
+1595,2026-09-19 09:24,system,validated,IR-0264
+1596,2026-09-19 09:24,system,booked,IR-0264
+1597,2026-09-19 12:15,A. Keller,corrected,IR-0262
+1598,2026-09-19 12:15,A. Keller,validated,IR-0262
+1599,2026-09-19 12:15,A. Keller,corrected,IR-0262
+1600,2026-09-19 12:15,A. Keller,validated,IR-0262
+1601,2026-09-19 12:15,A. Keller,corrected,IR-0262
+1602,2026-09-19 12:15,A. Keller,validated,IR-0262
+1603,2026-09-19 12:15,A. Keller,exception_cleared,IR-0262
+1604,2026-09-19 12:15,A. Keller,validated,IR-0262
+1605,2026-09-19 12:15,A. Keller,booked,IR-0262
+1606,2026-09-19 13:36,mailbox,received,IR-0261
+1607,2026-09-19 13:36,system,extracted,IR-0261
+1608,2026-09-19 13:36,system,validated,IR-0261
+1609,2026-09-19 14:00,M. Yilmaz,manual_entry,IR-0263
+1610,2026-09-19 14:00,M. Yilmaz,validated,IR-0263
+1611,2026-09-19 14:00,M. Yilmaz,booked,IR-0263
+1612,2026-09-19 16:21,M. Yilmaz,corrected,IR-0261
+1613,2026-09-19 16:21,M. Yilmaz,validated,IR-0261
+1614,2026-09-19 16:21,M. Yilmaz,corrected,IR-0261
+1615,2026-09-19 16:21,M. Yilmaz,validated,IR-0261
+1616,2026-09-19 16:21,M. Yilmaz,exception_cleared,IR-0261
+1617,2026-09-19 16:21,M. Yilmaz,validated,IR-0261
+1618,2026-09-19 16:21,M. Yilmaz,booked,IR-0261
+1619,2026-09-20 10:06,mailbox,received,IR-0265
+1620,2026-09-20 10:06,system,extracted,IR-0265
+1621,2026-09-20 10:06,system,validated,IR-0265
+1622,2026-09-20 10:48,mailbox,received,IR-0266
+1623,2026-09-20 10:48,system,extracted,IR-0266
+1624,2026-09-20 10:48,system,validated,IR-0266
+1625,2026-09-20 10:48,system,booked,IR-0266
+1626,2026-09-20 11:30,mailbox,received,IR-0267
+1627,2026-09-20 11:30,system,extracted,IR-0267
+1628,2026-09-20 11:30,system,validated,IR-0267
+1629,2026-09-20 11:30,system,booked,IR-0267
+1630,2026-09-20 22:20,T. Okafor,quality_decision,IR-0265
+1631,2026-09-21 07:33,U. Richter,qm_approval,IR-0265
+1632,2026-09-21 07:33,U. Richter,booked,IR-0265
+1633,2026-09-21 08:00,mailbox,received,IR-0271
+1634,2026-09-21 08:00,system,extracted,IR-0271
+1635,2026-09-21 08:00,system,validated,IR-0271
+1636,2026-09-21 12:12,mailbox,received,IR-0268
+1637,2026-09-21 12:12,system,extracted,IR-0268
+1638,2026-09-21 12:12,system,validated,IR-0268
+1639,2026-09-21 12:12,system,booked,IR-0268
+1640,2026-09-21 12:51,A. Keller,corrected,IR-0271
+1641,2026-09-21 12:51,A. Keller,validated,IR-0271
+1642,2026-09-21 12:51,A. Keller,corrected,IR-0271
+1643,2026-09-21 12:51,A. Keller,validated,IR-0271
+1644,2026-09-21 12:51,A. Keller,exception_cleared,IR-0271
+1645,2026-09-21 12:51,A. Keller,validated,IR-0271
+1646,2026-09-21 12:51,A. Keller,exception_cleared,IR-0271
+1647,2026-09-21 12:51,A. Keller,validated,IR-0271
+1648,2026-09-21 12:51,A. Keller,booked,IR-0271
+1649,2026-09-21 12:54,mailbox,received,IR-0269
+1650,2026-09-21 12:54,system,extracted,IR-0269
+1651,2026-09-21 12:54,system,validated,IR-0269
+1652,2026-09-21 13:36,mailbox,received,IR-0270
+1653,2026-09-21 13:36,system,extracted,IR-0270
+1654,2026-09-21 13:36,system,validated,IR-0270
+1655,2026-09-21 13:36,system,booked,IR-0270
+1656,2026-09-21 13:55,mailbox,received,D00295
+1657,2026-09-21 13:55,mailbox,superseded,IR-0258
+1658,2026-09-21 13:55,system,extracted,D00295
+1659,2026-09-21 13:55,system,validated,D00295
+1660,2026-09-21 13:55,system,booked,D00295
+1661,2026-09-21 16:18,M. Yilmaz,manual_entry,IR-0269
+1662,2026-09-21 16:18,M. Yilmaz,validated,IR-0269
+1663,2026-09-21 16:18,M. Yilmaz,booked,IR-0269
+1664,2026-09-22 08:42,mailbox,received,IR-0272
+1665,2026-09-22 08:42,system,extracted,IR-0272
+1666,2026-09-22 08:42,system,validated,IR-0272
+1667,2026-09-22 09:24,mailbox,received,IR-0273
+1668,2026-09-22 09:24,system,extracted,IR-0273
+1669,2026-09-22 09:24,system,validated,IR-0273
+1670,2026-09-22 09:24,system,booked,IR-0273
+1671,2026-09-22 10:06,mailbox,received,IR-0274
+1672,2026-09-22 10:06,system,extracted,IR-0274
+1673,2026-09-22 10:06,system,validated,IR-0274
+1674,2026-09-22 13:40,A. Keller,corrected,IR-0272
+1675,2026-09-22 13:40,A. Keller,validated,IR-0272
+1676,2026-09-22 13:40,A. Keller,booked,IR-0272
+1677,2026-09-22 16:48,M. Yilmaz,corrected,IR-0274
+1678,2026-09-22 16:48,M. Yilmaz,validated,IR-0274
+1679,2026-09-22 16:48,M. Yilmaz,corrected,IR-0274
+1680,2026-09-22 16:48,M. Yilmaz,validated,IR-0274
+1681,2026-09-22 16:48,M. Yilmaz,booked,IR-0274
+1682,2026-09-23 10:48,mailbox,received,IR-0275
+1683,2026-09-23 10:48,system,extracted,IR-0275
+1684,2026-09-23 10:48,system,validated,IR-0275
+1685,2026-09-23 11:30,mailbox,received,IR-0276
+1686,2026-09-23 11:30,system,extracted,IR-0276
+1687,2026-09-23 11:30,system,validated,IR-0276
+1688,2026-09-23 12:12,mailbox,received,IR-0277
+1689,2026-09-23 12:12,system,extracted,IR-0277
+1690,2026-09-23 12:12,system,validated,IR-0277
+1691,2026-09-23 12:54,mailbox,received,IR-0278
+1692,2026-09-23 12:54,system,extracted,IR-0278
+1693,2026-09-23 12:54,system,validated,IR-0278
+1694,2026-09-23 12:54,system,booked,IR-0278
+1695,2026-09-23 16:53,M. Yilmaz,exception_cleared,IR-0276
+1696,2026-09-23 16:53,M. Yilmaz,validated,IR-0276
+1697,2026-09-23 16:53,M. Yilmaz,booked,IR-0276
+1698,2026-09-24 00:46,T. Okafor,quality_decision,IR-0275
+1699,2026-09-24 00:46,T. Okafor,booked,IR-0275
+1700,2026-09-24 08:00,mailbox,received,IR-0280
+1701,2026-09-24 08:00,system,extracted,IR-0280
+1702,2026-09-24 08:00,system,validated,IR-0280
+1703,2026-09-24 08:42,mailbox,received,IR-0281
+1704,2026-09-24 08:42,system,extracted,IR-0281
+1705,2026-09-24 08:42,system,validated,IR-0281
+1706,2026-09-24 13:36,mailbox,received,IR-0279
+1707,2026-09-24 13:36,system,extracted,IR-0279
+1708,2026-09-24 13:36,system,validated,IR-0279
+1709,2026-09-24 14:17,M. Yilmaz,corrected,IR-0281
+1710,2026-09-24 14:17,M. Yilmaz,validated,IR-0281
+1711,2026-09-24 14:17,M. Yilmaz,corrected,IR-0281
+1712,2026-09-24 14:17,M. Yilmaz,validated,IR-0281
+1713,2026-09-24 14:17,M. Yilmaz,corrected,IR-0281
+1714,2026-09-24 14:17,M. Yilmaz,validated,IR-0281
+1715,2026-09-24 14:17,M. Yilmaz,corrected,IR-0281
+1716,2026-09-24 14:17,M. Yilmaz,validated,IR-0281
+1717,2026-09-24 14:17,M. Yilmaz,corrected,IR-0281
+1718,2026-09-24 14:17,M. Yilmaz,validated,IR-0281
+1719,2026-09-24 14:17,M. Yilmaz,booked,IR-0281
+1720,2026-09-25 03:37,T. Okafor,quality_decision,IR-0280
+1721,2026-09-25 03:37,T. Okafor,booked,IR-0280
+1722,2026-09-25 09:24,mailbox,received,IR-0282
+1723,2026-09-25 09:24,system,extracted,IR-0282
+1724,2026-09-25 09:24,system,validated,IR-0282
+1725,2026-09-25 10:06,mailbox,received,IR-0283
+1726,2026-09-25 10:06,system,extracted,IR-0283
+1727,2026-09-25 10:06,system,validated,IR-0283
+1728,2026-09-25 10:06,system,booked,IR-0283
+1729,2026-09-25 10:48,mailbox,received,IR-0284
+1730,2026-09-25 10:48,system,extracted,IR-0284
+1731,2026-09-25 10:48,system,validated,IR-0284
+1732,2026-09-25 10:48,system,booked,IR-0284
+1733,2026-09-25 11:30,mailbox,received,IR-0285
+1734,2026-09-25 11:30,system,extracted,IR-0285
+1735,2026-09-25 11:30,system,validated,IR-0285
+1736,2026-09-25 14:13,M. Yilmaz,exception_cleared,IR-0285
+1737,2026-09-25 14:13,M. Yilmaz,validated,IR-0285
+1738,2026-09-25 14:13,M. Yilmaz,booked,IR-0285
+1739,2026-09-25 16:00,M. Yilmaz,corrected,IR-0282
+1740,2026-09-25 16:00,M. Yilmaz,validated,IR-0282
+1741,2026-09-25 16:00,M. Yilmaz,corrected,IR-0282
+1742,2026-09-25 16:00,M. Yilmaz,validated,IR-0282
+1743,2026-09-25 16:00,M. Yilmaz,corrected,IR-0282
+1744,2026-09-25 16:00,M. Yilmaz,validated,IR-0282
+1745,2026-09-25 16:00,M. Yilmaz,booked,IR-0282
+1746,2026-09-25 17:39,mailbox,received,D00310
+1747,2026-09-25 17:39,mailbox,superseded,IR-0277
+1748,2026-09-25 17:39,system,extracted,D00310
+1749,2026-09-25 17:39,system,validated,D00310
+1750,2026-09-25 17:39,system,booked,D00310
+1751,2026-09-26 12:12,mailbox,received,IR-0286
+1752,2026-09-26 12:12,system,extracted,IR-0286
+1753,2026-09-26 12:12,system,validated,IR-0286
+1754,2026-09-26 12:54,mailbox,received,IR-0287
+1755,2026-09-26 12:54,system,extracted,IR-0287
+1756,2026-09-26 12:54,system,validated,IR-0287
+1757,2026-09-26 13:36,mailbox,received,IR-0288
+1758,2026-09-26 13:36,system,extracted,IR-0288
+1759,2026-09-26 13:36,system,validated,IR-0288
+1760,2026-09-26 13:36,system,booked,IR-0288
+1761,2026-09-26 14:34,A. Keller,manual_entry,IR-0286
+1762,2026-09-26 14:34,A. Keller,validated,IR-0286
+1763,2026-09-26 22:15,mailbox,received,D00314
+1764,2026-09-26 22:15,mailbox,superseded,IR-0279
+1765,2026-09-26 22:15,system,extracted,D00314
+1766,2026-09-26 22:15,system,validated,D00314
+1767,2026-09-27 04:56,T. Okafor,quality_decision,IR-0286
+1768,2026-09-27 04:56,T. Okafor,booked,IR-0286
+1769,2026-09-27 08:00,mailbox,received,IR-0289
+1770,2026-09-27 08:00,system,extracted,IR-0289
+1771,2026-09-27 08:00,system,validated,IR-0289
+1772,2026-09-27 08:00,system,booked,IR-0289
+1773,2026-09-27 08:31,S. Brandt,quality_decision,D00314
+1774,2026-09-27 08:31,S. Brandt,booked,D00314
+1775,2026-09-27 08:42,mailbox,received,IR-0290
+1776,2026-09-27 08:42,system,extracted,IR-0290
+1777,2026-09-27 08:42,system,validated,IR-0290
+1778,2026-09-27 08:42,system,booked,IR-0290
+1779,2026-09-27 09:24,mailbox,received,IR-0291
+1780,2026-09-27 09:24,system,extracted,IR-0291
+1781,2026-09-27 09:24,system,validated,IR-0291
+1782,2026-09-27 10:05,T. Okafor,quality_decision,IR-0287
+1783,2026-09-27 10:05,T. Okafor,booked,IR-0287
+1784,2026-09-27 10:06,mailbox,received,IR-0292
+1785,2026-09-27 10:06,system,extracted,IR-0292
+1786,2026-09-27 10:06,system,validated,IR-0292
+1787,2026-09-27 10:06,system,booked,IR-0292
+1788,2026-09-28 10:48,mailbox,received,IR-0293
+1789,2026-09-28 10:48,system,extracted,IR-0293
+1790,2026-09-28 10:48,system,validated,IR-0293
+1791,2026-09-28 10:48,system,booked,IR-0293
+1792,2026-09-28 11:30,mailbox,received,IR-0294
+1793,2026-09-28 11:30,system,extracted,IR-0294
+1794,2026-09-28 11:30,system,validated,IR-0294
+1795,2026-09-28 12:12,mailbox,received,IR-0295
+1796,2026-09-28 12:12,system,extracted,IR-0295
+1797,2026-09-28 12:12,system,validated,IR-0295
+1798,2026-09-28 12:12,system,booked,IR-0295
+1799,2026-09-28 19:45,M. Yilmaz,exception_cleared,IR-0294
+1800,2026-09-28 19:45,M. Yilmaz,validated,IR-0294
+1801,2026-09-28 19:45,M. Yilmaz,exception_cleared,IR-0294
+1802,2026-09-28 19:45,M. Yilmaz,validated,IR-0294
+1803,2026-09-28 19:45,M. Yilmaz,booked,IR-0294
+1804,2026-09-29 08:00,mailbox,received,IR-0298
+1805,2026-09-29 08:00,system,extracted,IR-0298
+1806,2026-09-29 08:00,system,validated,IR-0298
+1807,2026-09-29 08:42,mailbox,received,IR-0299
+1808,2026-09-29 08:42,system,extracted,IR-0299
+1809,2026-09-29 08:42,system,validated,IR-0299
+1810,2026-09-29 08:42,system,booked,IR-0299
+1811,2026-09-29 12:54,mailbox,received,IR-0296
+1812,2026-09-29 12:54,system,extracted,IR-0296
+1813,2026-09-29 12:54,system,validated,IR-0296
+1814,2026-09-29 12:54,system,booked,IR-0296
+1815,2026-09-29 13:36,mailbox,received,IR-0297
+1816,2026-09-29 13:36,system,extracted,IR-0297
+1817,2026-09-29 13:36,system,validated,IR-0297
+1818,2026-09-29 13:57,A. Keller,exception_cleared,IR-0298
+1819,2026-09-29 13:57,A. Keller,validated,IR-0298
+1820,2026-09-29 13:57,A. Keller,booked,IR-0298
+1821,2026-09-30 00:44,A. Keller,manual_entry,IR-0297
+1822,2026-09-30 00:44,A. Keller,validated,IR-0297
+1823,2026-09-30 00:44,A. Keller,booked,IR-0297
+1824,2026-09-30 09:24,mailbox,received,IR-0300
+1825,2026-09-30 09:24,system,extracted,IR-0300
+1826,2026-09-30 09:24,system,validated,IR-0300
+1827,2026-09-30 09:24,system,booked,IR-0300
+1828,2026-09-30 10:06,mailbox,received,IR-0301
+1829,2026-09-30 10:06,system,extracted,IR-0301
+1830,2026-09-30 10:06,system,validated,IR-0301
+1831,2026-09-30 10:06,system,booked,IR-0301
+1832,2026-09-30 10:48,mailbox,received,IR-0302
+1833,2026-09-30 10:48,system,extracted,IR-0302
+1834,2026-09-30 10:48,system,validated,IR-0302
+1835,2026-09-30 20:20,M. Yilmaz,manual_entry,IR-0302
+1836,2026-09-30 20:20,M. Yilmaz,validated,IR-0302
+1837,2026-09-30 20:20,M. Yilmaz,exception_cleared,IR-0302
+1838,2026-09-30 20:20,M. Yilmaz,validated,IR-0302
+1839,2026-09-30 20:20,M. Yilmaz,booked,IR-0302
+1840,2026-10-01 11:30,mailbox,received,IR-0303
+1841,2026-10-01 11:30,system,extracted,IR-0303
+1842,2026-10-01 11:30,system,validated,IR-0303
+1843,2026-10-01 12:12,mailbox,received,IR-0304
+1844,2026-10-01 12:12,system,extracted,IR-0304
+1845,2026-10-01 12:12,system,validated,IR-0304
+1846,2026-10-01 12:54,mailbox,received,IR-0305
+1847,2026-10-01 12:54,system,extracted,IR-0305
+1848,2026-10-01 12:54,system,validated,IR-0305
+1849,2026-10-01 12:54,system,booked,IR-0305
+1850,2026-10-01 13:36,mailbox,received,IR-0306
+1851,2026-10-01 13:36,system,extracted,IR-0306
+1852,2026-10-01 13:36,system,validated,IR-0306
+1853,2026-10-01 16:03,A. Keller,corrected,IR-0304
+1854,2026-10-01 16:03,A. Keller,validated,IR-0304
+1855,2026-10-01 16:03,A. Keller,corrected,IR-0304
+1856,2026-10-01 16:03,A. Keller,validated,IR-0304
+1857,2026-10-01 16:03,A. Keller,corrected,IR-0304
+1858,2026-10-01 16:03,A. Keller,validated,IR-0304
+1859,2026-10-01 16:03,A. Keller,corrected,IR-0304
+1860,2026-10-01 16:03,A. Keller,validated,IR-0304
+1861,2026-10-01 16:10,M. Yilmaz,manual_entry,IR-0303
+1862,2026-10-01 16:10,M. Yilmaz,validated,IR-0303
+1863,2026-10-01 16:10,M. Yilmaz,booked,IR-0303
+1864,2026-10-01 17:36,mailbox,received,D00333
+1865,2026-10-01 17:36,mailbox,superseded,IR-0291
+1866,2026-10-01 17:36,system,extracted,D00333
+1867,2026-10-01 17:36,system,validated,D00333
+1868,2026-10-01 17:36,system,booked,D00333
+1869,2026-10-01 18:30,A. Keller,corrected,IR-0306
+1870,2026-10-01 18:30,A. Keller,validated,IR-0306
+1871,2026-10-01 18:30,A. Keller,booked,IR-0306
+1872,2026-10-01 20:29,T. Okafor,quality_decision,IR-0304
+1873,2026-10-01 20:29,T. Okafor,booked,IR-0304
+1874,2026-10-02 08:00,mailbox,received,IR-0307
+1875,2026-10-02 08:00,system,extracted,IR-0307
+1876,2026-10-02 08:00,system,validated,IR-0307
+1877,2026-10-02 08:00,system,booked,IR-0307
+1878,2026-10-02 08:42,mailbox,received,IR-0308
+1879,2026-10-02 08:42,system,extracted,IR-0308
+1880,2026-10-02 08:42,system,validated,IR-0308
+1881,2026-10-02 08:42,system,booked,IR-0308
+1882,2026-10-02 09:24,mailbox,received,IR-0309
+1883,2026-10-02 09:24,system,extracted,IR-0309
+1884,2026-10-02 09:24,system,validated,IR-0309
+1885,2026-10-03 10:06,mailbox,received,IR-0310
+1886,2026-10-03 10:06,system,extracted,IR-0310
+1887,2026-10-03 10:06,system,validated,IR-0310
+1888,2026-10-03 10:06,system,booked,IR-0310
+1889,2026-10-03 10:48,mailbox,received,IR-0311
+1890,2026-10-03 10:48,system,extracted,IR-0311
+1891,2026-10-03 10:48,system,validated,IR-0311
+1892,2026-10-03 11:30,mailbox,received,IR-0312
+1893,2026-10-03 11:30,system,extracted,IR-0312
+1894,2026-10-03 11:30,system,validated,IR-0312
+1895,2026-10-03 11:30,system,booked,IR-0312
+1896,2026-10-03 12:12,mailbox,received,IR-0313
+1897,2026-10-03 12:12,system,extracted,IR-0313
+1898,2026-10-03 12:12,system,validated,IR-0313
+1899,2026-10-03 12:12,system,booked,IR-0313
+1900,2026-10-03 14:45,S. Brandt,quality_decision,IR-0309
+1901,2026-10-03 14:45,S. Brandt,booked,IR-0309
+1902,2026-10-04 08:00,mailbox,received,IR-0316
+1903,2026-10-04 08:00,system,extracted,IR-0316
+1904,2026-10-04 08:00,system,validated,IR-0316
+1905,2026-10-04 10:59,A. Keller,corrected,IR-0316
+1906,2026-10-04 10:59,A. Keller,validated,IR-0316
+1907,2026-10-04 10:59,A. Keller,booked,IR-0316
+1908,2026-10-04 12:54,mailbox,received,IR-0314
+1909,2026-10-04 12:54,system,extracted,IR-0314
+1910,2026-10-04 12:54,system,validated,IR-0314
+1911,2026-10-04 12:54,system,booked,IR-0314
+1912,2026-10-04 13:36,mailbox,received,IR-0315
+1913,2026-10-04 13:36,system,extracted,IR-0315
+1914,2026-10-04 13:36,system,validated,IR-0315
+1915,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1916,2026-10-04 22:27,A. Keller,validated,IR-0315
+1917,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1918,2026-10-04 22:27,A. Keller,validated,IR-0315
+1919,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1920,2026-10-04 22:27,A. Keller,validated,IR-0315
+1921,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1922,2026-10-04 22:27,A. Keller,validated,IR-0315
+1923,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1924,2026-10-04 22:27,A. Keller,validated,IR-0315
+1925,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1926,2026-10-04 22:27,A. Keller,validated,IR-0315
+1927,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1928,2026-10-04 22:27,A. Keller,validated,IR-0315
+1929,2026-10-04 22:27,A. Keller,corrected,IR-0315
+1930,2026-10-04 22:27,A. Keller,validated,IR-0315
+1931,2026-10-04 22:27,A. Keller,exception_cleared,IR-0315
+1932,2026-10-04 22:27,A. Keller,validated,IR-0315
+1933,2026-10-04 22:27,A. Keller,booked,IR-0315
+1934,2026-10-05 08:42,mailbox,received,IR-0317
+1935,2026-10-05 08:42,system,extracted,IR-0317
+1936,2026-10-05 08:42,system,validated,IR-0317
+1937,2026-10-05 08:42,system,booked,IR-0317
+1938,2026-10-05 09:24,mailbox,received,IR-0318
+1939,2026-10-05 09:24,system,extracted,IR-0318
+1940,2026-10-05 09:24,system,validated,IR-0318
+1941,2026-10-05 10:06,mailbox,received,IR-0319
+1942,2026-10-05 10:06,system,extracted,IR-0319
+1943,2026-10-05 10:06,system,validated,IR-0319
+1944,2026-10-05 12:37,M. Yilmaz,corrected,IR-0318
+1945,2026-10-05 12:37,M. Yilmaz,validated,IR-0318
+1946,2026-10-05 12:37,M. Yilmaz,corrected,IR-0318
+1947,2026-10-05 12:37,M. Yilmaz,validated,IR-0318
+1948,2026-10-05 12:37,M. Yilmaz,corrected,IR-0318
+1949,2026-10-05 12:37,M. Yilmaz,validated,IR-0318
+1950,2026-10-05 12:37,M. Yilmaz,corrected,IR-0318
+1951,2026-10-05 12:37,M. Yilmaz,validated,IR-0318
+1952,2026-10-05 12:37,M. Yilmaz,corrected,IR-0318
+1953,2026-10-05 12:37,M. Yilmaz,validated,IR-0318
+1954,2026-10-05 13:21,M. Yilmaz,manual_entry,IR-0319
+1955,2026-10-05 13:21,M. Yilmaz,validated,IR-0319
+1956,2026-10-05 13:21,M. Yilmaz,booked,IR-0319
+1957,2026-10-05 22:44,mailbox,received,D00347
+1958,2026-10-05 22:44,mailbox,superseded,IR-0311
+1959,2026-10-05 22:44,system,extracted,D00347
+1960,2026-10-05 22:44,system,validated,D00347
+1961,2026-10-06 03:43,S. Brandt,quality_decision,IR-0318
+1962,2026-10-06 03:43,S. Brandt,booked,IR-0318
+1963,2026-10-06 06:30,A. Keller,manual_entry,D00347
+1964,2026-10-06 06:30,A. Keller,validated,D00347
+1965,2026-10-06 06:30,A. Keller,booked,D00347
+1966,2026-10-06 10:48,mailbox,received,IR-0320
+1967,2026-10-06 10:48,system,extracted,IR-0320
+1968,2026-10-06 10:48,system,validated,IR-0320
+1969,2026-10-06 10:48,system,booked,IR-0320
+1970,2026-10-06 11:30,mailbox,received,IR-0321
+1971,2026-10-06 11:30,system,extracted,IR-0321
+1972,2026-10-06 11:30,system,validated,IR-0321
+1973,2026-10-06 12:12,mailbox,received,IR-0322
+1974,2026-10-06 12:12,system,extracted,IR-0322
+1975,2026-10-06 12:12,system,validated,IR-0322
+1976,2026-10-06 12:54,mailbox,received,IR-0323
+1977,2026-10-06 12:54,system,extracted,IR-0323
+1978,2026-10-06 12:54,system,validated,IR-0323
+1979,2026-10-06 23:48,A. Keller,corrected,IR-0322
+1980,2026-10-06 23:48,A. Keller,validated,IR-0322
+1981,2026-10-06 23:48,A. Keller,corrected,IR-0322
+1982,2026-10-06 23:48,A. Keller,validated,IR-0322
+1983,2026-10-06 23:48,A. Keller,booked,IR-0322
+1984,2026-10-07 01:16,A. Keller,corrected,IR-0321
+1985,2026-10-07 01:16,A. Keller,validated,IR-0321
+1986,2026-10-07 01:16,A. Keller,corrected,IR-0321
+1987,2026-10-07 01:16,A. Keller,validated,IR-0321
+1988,2026-10-07 01:16,A. Keller,booked,IR-0321
+1989,2026-10-07 01:29,T. Okafor,quality_decision,IR-0323
+1990,2026-10-07 01:29,T. Okafor,booked,IR-0323
+1991,2026-10-07 08:00,mailbox,received,IR-0325
+1992,2026-10-07 08:00,system,extracted,IR-0325
+1993,2026-10-07 08:00,system,validated,IR-0325
+1994,2026-10-07 08:42,mailbox,received,IR-0326
+1995,2026-10-07 08:42,system,extracted,IR-0326
+1996,2026-10-07 08:42,system,validated,IR-0326
+1997,2026-10-07 08:42,system,booked,IR-0326
+1998,2026-10-07 13:36,mailbox,received,IR-0324
+1999,2026-10-07 13:36,system,extracted,IR-0324
+2000,2026-10-07 13:36,system,validated,IR-0324
+2001,2026-10-07 13:36,system,booked,IR-0324
+2002,2026-10-08 09:24,mailbox,received,IR-0327
+2003,2026-10-08 09:24,system,extracted,IR-0327
+2004,2026-10-08 09:24,system,validated,IR-0327
+2005,2026-10-08 09:24,system,booked,IR-0327
+2006,2026-10-08 10:06,mailbox,received,IR-0328
+2007,2026-10-08 10:06,system,extracted,IR-0328
+2008,2026-10-08 10:06,system,validated,IR-0328
+2009,2026-10-08 10:33,T. Okafor,quality_decision,IR-0325
+2010,2026-10-08 10:33,T. Okafor,booked,IR-0325
+2011,2026-10-08 10:48,mailbox,received,IR-0329
+2012,2026-10-08 10:48,system,extracted,IR-0329
+2013,2026-10-08 10:48,system,validated,IR-0329
+2014,2026-10-08 10:48,system,booked,IR-0329
+2015,2026-10-08 11:30,mailbox,received,IR-0330
+2016,2026-10-08 11:30,system,extracted,IR-0330
+2017,2026-10-08 11:30,system,validated,IR-0330
+2018,2026-10-08 16:23,M. Yilmaz,corrected,IR-0330
+2019,2026-10-08 16:23,M. Yilmaz,validated,IR-0330
+2020,2026-10-08 16:23,M. Yilmaz,booked,IR-0330
+2021,2026-10-09 12:12,mailbox,received,IR-0331
+2022,2026-10-09 12:12,system,extracted,IR-0331
+2023,2026-10-09 12:12,system,validated,IR-0331
+2024,2026-10-09 12:54,mailbox,received,IR-0332
+2025,2026-10-09 12:54,system,extracted,IR-0332
+2026,2026-10-09 12:54,system,validated,IR-0332
+2027,2026-10-09 13:36,mailbox,received,IR-0333
+2028,2026-10-09 13:36,system,extracted,IR-0333
+2029,2026-10-09 13:36,system,validated,IR-0333
+2030,2026-10-09 17:44,M. Yilmaz,exception_cleared,IR-0333
+2031,2026-10-09 17:44,M. Yilmaz,validated,IR-0333
+2032,2026-10-09 17:44,M. Yilmaz,booked,IR-0333
+2033,2026-10-10 02:10,S. Brandt,quality_decision,IR-0332
+2034,2026-10-10 02:10,S. Brandt,booked,IR-0332
+2035,2026-10-10 08:00,mailbox,received,IR-0334
+2036,2026-10-10 08:00,system,extracted,IR-0334
+2037,2026-10-10 08:00,system,validated,IR-0334
+2038,2026-10-10 08:42,mailbox,received,IR-0335
+2039,2026-10-10 08:42,system,extracted,IR-0335
+2040,2026-10-10 08:42,system,validated,IR-0335
+2041,2026-10-10 09:24,mailbox,received,IR-0336
+2042,2026-10-10 09:24,system,extracted,IR-0336
+2043,2026-10-10 09:24,system,validated,IR-0336
+2044,2026-10-10 09:24,system,booked,IR-0336
+2045,2026-10-10 10:06,mailbox,received,IR-0337
+2046,2026-10-10 10:06,system,extracted,IR-0337
+2047,2026-10-10 10:06,system,validated,IR-0337
+2048,2026-10-10 10:06,system,booked,IR-0337
+2049,2026-10-10 19:31,M. Yilmaz,manual_entry,IR-0335
+2050,2026-10-10 19:31,M. Yilmaz,validated,IR-0335
+2051,2026-10-10 19:31,M. Yilmaz,booked,IR-0335
+2052,2026-10-10 23:35,S. Brandt,quality_decision,IR-0331
+2053,2026-10-11 07:30,U. Richter,qm_approval,IR-0331
+2054,2026-10-11 07:30,U. Richter,booked,IR-0331
+2055,2026-10-11 10:48,mailbox,received,IR-0338
+2056,2026-10-11 10:48,system,extracted,IR-0338
+2057,2026-10-11 10:48,system,validated,IR-0338
+2058,2026-10-11 10:48,system,booked,IR-0338
+2059,2026-10-11 11:30,mailbox,received,IR-0339
+2060,2026-10-11 11:30,system,extracted,IR-0339
+2061,2026-10-11 11:30,system,validated,IR-0339
+2062,2026-10-11 12:12,mailbox,received,IR-0340
+2063,2026-10-11 12:12,system,extracted,IR-0340
+2064,2026-10-11 12:12,system,validated,IR-0340
+2065,2026-10-11 23:33,M. Yilmaz,corrected,IR-0339
+2066,2026-10-11 23:33,M. Yilmaz,validated,IR-0339
+2067,2026-10-11 23:33,M. Yilmaz,corrected,IR-0339
+2068,2026-10-11 23:33,M. Yilmaz,validated,IR-0339
+2069,2026-10-12 04:44,T. Okafor,quality_decision,IR-0339
+2070,2026-10-12 04:44,T. Okafor,booked,IR-0339
+2071,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2072,2026-10-12 05:49,A. Keller,validated,IR-0340
+2073,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2074,2026-10-12 05:49,A. Keller,validated,IR-0340
+2075,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2076,2026-10-12 05:49,A. Keller,validated,IR-0340
+2077,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2078,2026-10-12 05:49,A. Keller,validated,IR-0340
+2079,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2080,2026-10-12 05:49,A. Keller,validated,IR-0340
+2081,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2082,2026-10-12 05:49,A. Keller,validated,IR-0340
+2083,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2084,2026-10-12 05:49,A. Keller,validated,IR-0340
+2085,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2086,2026-10-12 05:49,A. Keller,validated,IR-0340
+2087,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2088,2026-10-12 05:49,A. Keller,validated,IR-0340
+2089,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2090,2026-10-12 05:49,A. Keller,validated,IR-0340
+2091,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2092,2026-10-12 05:49,A. Keller,validated,IR-0340
+2093,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2094,2026-10-12 05:49,A. Keller,validated,IR-0340
+2095,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2096,2026-10-12 05:49,A. Keller,validated,IR-0340
+2097,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2098,2026-10-12 05:49,A. Keller,validated,IR-0340
+2099,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2100,2026-10-12 05:49,A. Keller,validated,IR-0340
+2101,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2102,2026-10-12 05:49,A. Keller,validated,IR-0340
+2103,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2104,2026-10-12 05:49,A. Keller,validated,IR-0340
+2105,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2106,2026-10-12 05:49,A. Keller,validated,IR-0340
+2107,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2108,2026-10-12 05:49,A. Keller,validated,IR-0340
+2109,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2110,2026-10-12 05:49,A. Keller,validated,IR-0340
+2111,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2112,2026-10-12 05:49,A. Keller,validated,IR-0340
+2113,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2114,2026-10-12 05:49,A. Keller,validated,IR-0340
+2115,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2116,2026-10-12 05:49,A. Keller,validated,IR-0340
+2117,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2118,2026-10-12 05:49,A. Keller,validated,IR-0340
+2119,2026-10-12 05:49,A. Keller,corrected,IR-0340
+2120,2026-10-12 05:49,A. Keller,validated,IR-0340
+2121,2026-10-12 05:49,A. Keller,manual_entry,IR-0340
+2122,2026-10-12 05:49,A. Keller,validated,IR-0340
+2123,2026-10-12 05:49,A. Keller,booked,IR-0340
+2124,2026-10-12 08:00,mailbox,received,IR-0343
+2125,2026-10-12 08:00,system,extracted,IR-0343
+2126,2026-10-12 08:00,system,validated,IR-0343
+2127,2026-10-12 08:42,mailbox,received,IR-0344
+2128,2026-10-12 08:42,system,extracted,IR-0344
+2129,2026-10-12 08:42,system,validated,IR-0344
+2130,2026-10-12 12:54,mailbox,received,IR-0341
+2131,2026-10-12 12:54,system,extracted,IR-0341
+2132,2026-10-12 12:54,system,validated,IR-0341
+2133,2026-10-12 13:36,mailbox,received,IR-0342
+2134,2026-10-12 13:36,system,extracted,IR-0342
+2135,2026-10-12 13:36,system,validated,IR-0342
+2136,2026-10-12 13:36,system,booked,IR-0342
+2137,2026-10-12 15:03,A. Keller,manual_entry,IR-0341
+2138,2026-10-12 15:03,A. Keller,validated,IR-0341
+2139,2026-10-12 15:03,A. Keller,booked,IR-0341
+2140,2026-10-12 15:37,mailbox,received,D00373
+2141,2026-10-12 15:37,mailbox,superseded,IR-0328
+2142,2026-10-12 15:37,system,extracted,D00373
+2143,2026-10-12 15:37,system,validated,D00373
+2144,2026-10-12 15:37,system,booked,D00373
+2145,2026-10-12 20:07,A. Keller,manual_entry,IR-0344
+2146,2026-10-12 20:07,A. Keller,validated,IR-0344
+2147,2026-10-12 20:07,A. Keller,booked,IR-0344
+2148,2026-10-13 09:24,mailbox,received,IR-0345
+2149,2026-10-13 09:24,system,extracted,IR-0345
+2150,2026-10-13 09:24,system,validated,IR-0345
+2151,2026-10-13 09:24,system,booked,IR-0345
+2152,2026-10-13 10:00,mailbox,received,D00375
+2153,2026-10-13 10:00,mailbox,superseded,IR-0334
+2154,2026-10-13 10:00,system,extracted,D00375
+2155,2026-10-13 10:00,system,validated,D00375
+2156,2026-10-13 10:06,mailbox,received,IR-0346
+2157,2026-10-13 10:06,system,extracted,IR-0346
+2158,2026-10-13 10:06,system,validated,IR-0346
+2159,2026-10-13 10:06,system,booked,IR-0346
+2160,2026-10-13 10:48,mailbox,received,IR-0347
+2161,2026-10-13 10:48,system,extracted,IR-0347
+2162,2026-10-13 10:48,system,validated,IR-0347
+2163,2026-10-13 12:54,M. Yilmaz,corrected,IR-0347
+2164,2026-10-13 12:54,M. Yilmaz,validated,IR-0347
+2165,2026-10-13 12:54,M. Yilmaz,corrected,IR-0347
+2166,2026-10-13 12:54,M. Yilmaz,validated,IR-0347
+2167,2026-10-13 12:54,M. Yilmaz,booked,IR-0347
+2168,2026-10-13 21:40,T. Okafor,quality_decision,D00375
+2169,2026-10-13 21:40,T. Okafor,booked,D00375
+2170,2026-10-14 10:52,mailbox,received,D00378
+2171,2026-10-14 10:52,mailbox,superseded,IR-0343
+2172,2026-10-14 10:52,system,extracted,D00378
+2173,2026-10-14 10:52,system,validated,D00378
+2174,2026-10-14 10:52,system,booked,D00378
+2175,2026-10-14 11:30,mailbox,received,IR-0348
+2176,2026-10-14 11:30,system,extracted,IR-0348
+2177,2026-10-14 11:30,system,validated,IR-0348
+2178,2026-10-14 12:12,mailbox,received,IR-0349
+2179,2026-10-14 12:12,system,extracted,IR-0349
+2180,2026-10-14 12:12,system,validated,IR-0349
+2181,2026-10-14 12:12,system,booked,IR-0349
+2182,2026-10-14 12:54,mailbox,received,IR-0350
+2183,2026-10-14 12:54,system,extracted,IR-0350
+2184,2026-10-14 12:54,system,validated,IR-0350
+2185,2026-10-14 12:54,system,booked,IR-0350
+2186,2026-10-14 13:36,mailbox,received,IR-0351
+2187,2026-10-14 13:36,system,extracted,IR-0351
+2188,2026-10-14 13:36,system,validated,IR-0351
+2189,2026-10-14 14:21,A. Keller,corrected,IR-0348
+2190,2026-10-14 14:21,A. Keller,validated,IR-0348
+2191,2026-10-14 14:21,A. Keller,corrected,IR-0348
+2192,2026-10-14 14:21,A. Keller,validated,IR-0348
+2193,2026-10-14 14:21,A. Keller,corrected,IR-0348
+2194,2026-10-14 14:21,A. Keller,validated,IR-0348
+2195,2026-10-14 14:21,A. Keller,corrected,IR-0348
+2196,2026-10-14 14:21,A. Keller,validated,IR-0348
+2197,2026-10-14 14:21,A. Keller,exception_cleared,IR-0348
+2198,2026-10-14 14:21,A. Keller,validated,IR-0348
+2199,2026-10-14 14:21,A. Keller,booked,IR-0348
+2200,2026-10-15 03:19,A. Keller,manual_entry,IR-0351
+2201,2026-10-15 03:19,A. Keller,validated,IR-0351
+2202,2026-10-15 03:19,A. Keller,booked,IR-0351
+2203,2026-10-15 08:00,mailbox,received,IR-0352
+2204,2026-10-15 08:00,system,extracted,IR-0352
+2205,2026-10-15 08:00,system,validated,IR-0352
+2206,2026-10-15 08:42,mailbox,received,IR-0353
+2207,2026-10-15 08:42,system,extracted,IR-0353
+2208,2026-10-15 08:42,system,validated,IR-0353
+2209,2026-10-15 08:42,system,booked,IR-0353
+2210,2026-10-15 09:24,mailbox,received,IR-0354
+2211,2026-10-15 09:24,system,extracted,IR-0354
+2212,2026-10-15 09:24,system,validated,IR-0354
+2213,2026-10-15 13:55,A. Keller,corrected,IR-0354
+2214,2026-10-15 13:55,A. Keller,validated,IR-0354
+2215,2026-10-15 18:04,A. Keller,corrected,IR-0352
+2216,2026-10-15 18:04,A. Keller,validated,IR-0352
+2217,2026-10-16 03:49,S. Brandt,quality_decision,IR-0352
+2218,2026-10-16 03:49,S. Brandt,booked,IR-0352
+2219,2026-10-16 10:06,mailbox,received,IR-0355
+2220,2026-10-16 10:06,system,extracted,IR-0355
+2221,2026-10-16 10:06,system,validated,IR-0355
+2222,2026-10-16 10:06,system,booked,IR-0355
+2223,2026-10-16 10:48,mailbox,received,IR-0356
+2224,2026-10-16 10:48,system,extracted,IR-0356
+2225,2026-10-16 10:48,system,validated,IR-0356
+2226,2026-10-16 11:30,mailbox,received,IR-0357
+2227,2026-10-16 11:30,system,extracted,IR-0357
+2228,2026-10-16 11:30,system,validated,IR-0357
+2229,2026-10-16 11:30,system,booked,IR-0357
+2230,2026-10-16 12:12,mailbox,received,IR-0358
+2231,2026-10-16 12:12,system,extracted,IR-0358
+2232,2026-10-16 12:12,system,validated,IR-0358
+2233,2026-10-16 13:29,A. Keller,corrected,IR-0356
+2234,2026-10-16 13:29,A. Keller,validated,IR-0356
+2235,2026-10-16 13:29,A. Keller,corrected,IR-0356
+2236,2026-10-16 13:29,A. Keller,validated,IR-0356
+2237,2026-10-16 13:29,A. Keller,manual_entry,IR-0356
+2238,2026-10-16 13:29,A. Keller,validated,IR-0356
+2239,2026-10-16 13:29,A. Keller,booked,IR-0356
+2240,2026-10-16 14:27,A. Keller,corrected,IR-0358
+2241,2026-10-16 14:27,A. Keller,validated,IR-0358
+2242,2026-10-16 14:27,A. Keller,exception_cleared,IR-0358
+2243,2026-10-16 14:27,A. Keller,validated,IR-0358
+2244,2026-10-16 14:27,A. Keller,booked,IR-0358
+2245,2026-10-16 20:46,S. Brandt,quality_decision,IR-0354
+2246,2026-10-16 20:46,S. Brandt,booked,IR-0354
+2247,2026-10-17 08:00,mailbox,received,IR-0361
+2248,2026-10-17 08:00,system,extracted,IR-0361
+2249,2026-10-17 08:00,system,validated,IR-0361
+2250,2026-10-17 12:54,mailbox,received,IR-0359
+2251,2026-10-17 12:54,system,extracted,IR-0359
+2252,2026-10-17 12:54,system,validated,IR-0359
+2253,2026-10-17 12:54,system,booked,IR-0359
+2254,2026-10-17 13:36,mailbox,received,IR-0360
+2255,2026-10-17 13:36,system,extracted,IR-0360
+2256,2026-10-17 13:36,system,validated,IR-0360
+2257,2026-10-17 13:36,system,booked,IR-0360
+2258,2026-10-17 13:50,A. Keller,corrected,IR-0361
+2259,2026-10-17 13:50,A. Keller,validated,IR-0361
+2260,2026-10-17 13:50,A. Keller,booked,IR-0361
+2261,2026-10-18 08:42,mailbox,received,IR-0362
+2262,2026-10-18 08:42,system,extracted,IR-0362
+2263,2026-10-18 08:42,system,validated,IR-0362
+2264,2026-10-18 08:42,system,booked,IR-0362
+2265,2026-10-18 09:24,mailbox,received,IR-0363
+2266,2026-10-18 09:24,system,extracted,IR-0363
+2267,2026-10-18 09:24,system,validated,IR-0363
+2268,2026-10-18 09:24,system,booked,IR-0363
+2269,2026-10-18 10:06,mailbox,received,IR-0364
+2270,2026-10-18 10:06,system,extracted,IR-0364
+2271,2026-10-18 10:06,system,validated,IR-0364
+2272,2026-10-18 10:06,system,booked,IR-0364
+2273,2026-10-18 10:48,mailbox,received,IR-0365
+2274,2026-10-18 10:48,system,extracted,IR-0365
+2275,2026-10-18 10:48,system,validated,IR-0365
+2276,2026-10-18 10:48,system,booked,IR-0365
+2277,2026-10-19 11:30,mailbox,received,IR-0366
+2278,2026-10-19 11:30,system,extracted,IR-0366
+2279,2026-10-19 11:30,system,validated,IR-0366
+2280,2026-10-19 11:30,system,booked,IR-0366
+2281,2026-10-19 12:12,mailbox,received,IR-0367
+2282,2026-10-19 12:12,system,extracted,IR-0367
+2283,2026-10-19 12:12,system,validated,IR-0367
+2284,2026-10-19 12:12,system,booked,IR-0367
+2285,2026-10-19 12:54,mailbox,received,IR-0368
+2286,2026-10-19 12:54,system,extracted,IR-0368
+2287,2026-10-19 12:54,system,validated,IR-0368
+2288,2026-10-19 12:54,system,booked,IR-0368
+2289,2026-10-20 08:00,mailbox,received,IR-0370
+2290,2026-10-20 08:00,system,extracted,IR-0370
+2291,2026-10-20 08:00,system,validated,IR-0370
+2292,2026-10-20 08:42,mailbox,received,IR-0371
+2293,2026-10-20 08:42,system,extracted,IR-0371
+2294,2026-10-20 08:42,system,validated,IR-0371
+2295,2026-10-20 09:24,mailbox,received,IR-0372
+2296,2026-10-20 09:24,system,extracted,IR-0372
+2297,2026-10-20 09:24,system,validated,IR-0372
+2298,2026-10-20 13:36,mailbox,received,IR-0369
+2299,2026-10-20 13:36,system,extracted,IR-0369
+2300,2026-10-20 13:36,system,validated,IR-0369
+2301,2026-10-20 13:59,M. Yilmaz,corrected,IR-0371
+2302,2026-10-20 13:59,M. Yilmaz,validated,IR-0371
+2303,2026-10-20 13:59,M. Yilmaz,corrected,IR-0371
+2304,2026-10-20 13:59,M. Yilmaz,validated,IR-0371
+2305,2026-10-20 13:59,M. Yilmaz,corrected,IR-0371
+2306,2026-10-20 13:59,M. Yilmaz,validated,IR-0371
+2307,2026-10-20 13:59,M. Yilmaz,corrected,IR-0371
+2308,2026-10-20 13:59,M. Yilmaz,validated,IR-0371
+2309,2026-10-20 13:59,M. Yilmaz,exception_cleared,IR-0371
+2310,2026-10-20 13:59,M. Yilmaz,validated,IR-0371
+2311,2026-10-20 13:59,M. Yilmaz,booked,IR-0371
+2312,2026-10-20 17:41,M. Yilmaz,corrected,IR-0372
+2313,2026-10-20 17:41,M. Yilmaz,validated,IR-0372
+2314,2026-10-20 17:41,M. Yilmaz,corrected,IR-0372
+2315,2026-10-20 17:41,M. Yilmaz,validated,IR-0372
+2316,2026-10-20 17:41,M. Yilmaz,corrected,IR-0372
+2317,2026-10-20 17:41,M. Yilmaz,validated,IR-0372
+2318,2026-10-20 17:41,M. Yilmaz,corrected,IR-0372
+2319,2026-10-20 17:41,M. Yilmaz,validated,IR-0372
+2320,2026-10-20 17:41,M. Yilmaz,corrected,IR-0372
+2321,2026-10-20 17:41,M. Yilmaz,validated,IR-0372
+2322,2026-10-20 17:41,M. Yilmaz,booked,IR-0372
+2323,2026-10-21 03:32,T. Okafor,quality_decision,IR-0369
+2324,2026-10-21 03:32,T. Okafor,booked,IR-0369
+2325,2026-10-21 10:06,mailbox,received,IR-0373
+2326,2026-10-21 10:06,system,extracted,IR-0373
+2327,2026-10-21 10:06,system,validated,IR-0373
+2328,2026-10-21 10:06,system,booked,IR-0373
+2329,2026-10-21 10:48,mailbox,received,IR-0374
+2330,2026-10-21 10:48,system,extracted,IR-0374
+2331,2026-10-21 10:48,system,validated,IR-0374
+2332,2026-10-21 11:30,mailbox,received,IR-0375
+2333,2026-10-21 11:30,system,extracted,IR-0375
+2334,2026-10-21 11:30,system,validated,IR-0375
+2335,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2336,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2337,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2338,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2339,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2340,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2341,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2342,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2343,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2344,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2345,2026-10-21 16:14,M. Yilmaz,corrected,IR-0375
+2346,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2347,2026-10-21 16:14,M. Yilmaz,exception_cleared,IR-0375
+2348,2026-10-21 16:14,M. Yilmaz,validated,IR-0375
+2349,2026-10-21 16:14,M. Yilmaz,booked,IR-0375
+2350,2026-10-22 06:22,T. Okafor,quality_decision,IR-0374
+2351,2026-10-22 06:22,T. Okafor,booked,IR-0374
+2352,2026-10-22 08:00,mailbox,received,IR-0379
+2353,2026-10-22 08:00,system,extracted,IR-0379
+2354,2026-10-22 08:00,system,validated,IR-0379
+2355,2026-10-22 08:00,system,booked,IR-0379
+2356,2026-10-22 12:12,mailbox,received,IR-0376
+2357,2026-10-22 12:12,system,extracted,IR-0376
+2358,2026-10-22 12:12,system,validated,IR-0376
+2359,2026-10-22 12:54,mailbox,received,IR-0377
+2360,2026-10-22 12:54,system,extracted,IR-0377
+2361,2026-10-22 12:54,system,validated,IR-0377
+2362,2026-10-22 12:54,system,booked,IR-0377
+2363,2026-10-22 13:36,mailbox,received,IR-0378
+2364,2026-10-22 13:36,system,extracted,IR-0378
+2365,2026-10-22 13:36,system,validated,IR-0378
+2366,2026-10-22 17:07,A. Keller,corrected,IR-0378
+2367,2026-10-22 17:07,A. Keller,validated,IR-0378
+2368,2026-10-22 17:07,A. Keller,corrected,IR-0378
+2369,2026-10-22 17:07,A. Keller,validated,IR-0378
+2370,2026-10-22 17:07,A. Keller,corrected,IR-0378
+2371,2026-10-22 17:07,A. Keller,validated,IR-0378
+2372,2026-10-22 17:07,A. Keller,booked,IR-0378
+2373,2026-10-23 08:42,mailbox,received,IR-0380
+2374,2026-10-23 08:42,system,extracted,IR-0380
+2375,2026-10-23 08:42,system,validated,IR-0380
+2376,2026-10-23 09:24,mailbox,received,IR-0381
+2377,2026-10-23 09:24,system,extracted,IR-0381
+2378,2026-10-23 09:24,system,validated,IR-0381
+2379,2026-10-23 09:24,system,booked,IR-0381
+2380,2026-10-23 10:06,mailbox,received,IR-0382
+2381,2026-10-23 10:06,system,extracted,IR-0382
+2382,2026-10-23 10:06,system,validated,IR-0382
+2383,2026-10-23 10:06,system,booked,IR-0382
+2384,2026-10-23 15:57,T. Okafor,quality_decision,IR-0376
+2385,2026-10-23 15:57,T. Okafor,booked,IR-0376
+2386,2026-10-23 21:06,S. Brandt,quality_decision,IR-0380
+2387,2026-10-23 21:06,S. Brandt,booked,IR-0380
+2388,2026-10-24 10:48,mailbox,received,IR-0383
+2389,2026-10-24 10:48,system,extracted,IR-0383
+2390,2026-10-24 10:48,system,validated,IR-0383
+2391,2026-10-24 10:48,system,booked,IR-0383
+2392,2026-10-24 11:30,mailbox,received,IR-0384
+2393,2026-10-24 11:30,system,extracted,IR-0384
+2394,2026-10-24 11:30,system,validated,IR-0384
+2395,2026-10-24 12:12,mailbox,received,IR-0385
+2396,2026-10-24 12:12,system,extracted,IR-0385
+2397,2026-10-24 12:12,system,validated,IR-0385
+2398,2026-10-24 12:54,mailbox,received,IR-0386
+2399,2026-10-24 12:54,system,extracted,IR-0386
+2400,2026-10-24 12:54,system,validated,IR-0386
+2401,2026-10-24 14:37,A. Keller,corrected,IR-0384
+2402,2026-10-24 14:37,A. Keller,validated,IR-0384
+2403,2026-10-24 14:37,A. Keller,corrected,IR-0384
+2404,2026-10-24 14:37,A. Keller,validated,IR-0384
+2405,2026-10-24 14:37,A. Keller,booked,IR-0384
+2406,2026-10-25 08:00,mailbox,received,IR-0388
+2407,2026-10-25 08:00,system,extracted,IR-0388
+2408,2026-10-25 08:00,system,validated,IR-0388
+2409,2026-10-25 08:42,mailbox,received,IR-0389
+2410,2026-10-25 08:42,system,extracted,IR-0389
+2411,2026-10-25 08:42,system,validated,IR-0389
+2412,2026-10-25 13:36,mailbox,received,IR-0387
+2413,2026-10-25 13:36,system,extracted,IR-0387
+2414,2026-10-25 13:36,system,validated,IR-0387
+2415,2026-10-25 14:12,A. Keller,manual_entry,IR-0389
+2416,2026-10-25 14:12,A. Keller,validated,IR-0389
+2417,2026-10-25 14:12,A. Keller,booked,IR-0389
+2418,2026-10-25 14:37,mailbox,received,D00421
+2419,2026-10-25 14:37,mailbox,superseded,IR-0370
+2420,2026-10-25 14:37,system,extracted,D00421
+2421,2026-10-25 14:37,system,validated,D00421
+2422,2026-10-25 14:37,system,booked,D00421
+2423,2026-10-25 16:49,M. Yilmaz,corrected,IR-0387
+2424,2026-10-25 16:49,M. Yilmaz,validated,IR-0387
+2425,2026-10-25 16:49,M. Yilmaz,corrected,IR-0387
+2426,2026-10-25 16:49,M. Yilmaz,validated,IR-0387
+2427,2026-10-25 16:49,M. Yilmaz,exception_cleared,IR-0387
+2428,2026-10-25 16:49,M. Yilmaz,validated,IR-0387
+2429,2026-10-25 16:49,M. Yilmaz,booked,IR-0387
+2430,2026-10-26 09:24,mailbox,received,IR-0390
+2431,2026-10-26 09:24,system,extracted,IR-0390
+2432,2026-10-26 09:24,system,validated,IR-0390
+2433,2026-10-26 10:06,mailbox,received,IR-0391
+2434,2026-10-26 10:06,system,extracted,IR-0391
+2435,2026-10-26 10:06,system,validated,IR-0391
+2436,2026-10-26 10:48,mailbox,received,IR-0392
+2437,2026-10-26 10:48,system,extracted,IR-0392
+2438,2026-10-26 10:48,system,validated,IR-0392
+2439,2026-10-26 10:48,system,booked,IR-0392
+2440,2026-10-26 11:30,mailbox,received,IR-0393
+2441,2026-10-26 11:30,system,extracted,IR-0393
+2442,2026-10-26 11:30,system,validated,IR-0393
+2443,2026-10-26 11:30,system,booked,IR-0393
+2444,2026-10-26 17:18,mailbox,received,D00426
+2445,2026-10-26 17:18,mailbox,superseded,IR-0385
+2446,2026-10-26 17:18,system,extracted,D00426
+2447,2026-10-26 17:18,system,validated,D00426
+2448,2026-10-26 19:49,A. Keller,manual_entry,D00426
+2449,2026-10-26 19:49,A. Keller,validated,D00426
+2450,2026-10-26 19:49,A. Keller,booked,D00426
+2451,2026-10-27 12:12,mailbox,received,IR-0394
+2452,2026-10-27 12:12,system,extracted,IR-0394
+2453,2026-10-27 12:12,system,validated,IR-0394
+2454,2026-10-27 12:12,system,booked,IR-0394
+2455,2026-10-27 12:54,mailbox,received,IR-0395
+2456,2026-10-27 12:54,system,extracted,IR-0395
+2457,2026-10-27 12:54,system,validated,IR-0395
+2458,2026-10-27 12:54,system,booked,IR-0395
+2459,2026-10-27 13:36,mailbox,received,IR-0396
+2460,2026-10-27 13:36,system,extracted,IR-0396
+2461,2026-10-27 13:36,system,validated,IR-0396
+2462,2026-10-27 16:00,mailbox,received,D00430
+2463,2026-10-27 16:00,mailbox,superseded,IR-0386
+2464,2026-10-27 16:00,system,extracted,D00430
+2465,2026-10-27 16:00,system,validated,D00430
+2466,2026-10-27 21:52,A. Keller,exception_cleared,D00430
+2467,2026-10-27 21:52,A. Keller,validated,D00430
+2468,2026-10-27 21:52,A. Keller,booked,D00430
+2469,2026-10-28 08:00,mailbox,received,IR-0397
+2470,2026-10-28 08:00,system,extracted,IR-0397
+2471,2026-10-28 08:00,system,validated,IR-0397
+2472,2026-10-28 08:42,mailbox,received,IR-0398
+2473,2026-10-28 08:42,system,extracted,IR-0398
+2474,2026-10-28 08:42,system,validated,IR-0398
+2475,2026-10-28 08:42,system,booked,IR-0398
+2476,2026-10-28 09:24,mailbox,received,IR-0399
+2477,2026-10-28 09:24,system,extracted,IR-0399
+2478,2026-10-28 09:24,system,validated,IR-0399
+2479,2026-10-29 10:06,mailbox,received,IR-0400
+2480,2026-10-29 10:06,system,extracted,IR-0400
+2481,2026-10-29 10:06,system,validated,IR-0400
+2482,2026-10-29 10:06,system,booked,IR-0400
+2483,2026-10-30 15:37,mailbox,received,D00435
+2484,2026-10-30 15:37,mailbox,superseded,IR-0388
+2485,2026-10-30 15:37,system,extracted,D00435
+2486,2026-10-30 15:37,system,validated,D00435
+2487,2026-10-30 22:07,T. Okafor,quality_decision,D00435
+2488,2026-10-31 06:20,U. Richter,qm_approval,D00435
+2489,2026-10-31 06:20,U. Richter,booked,D00435

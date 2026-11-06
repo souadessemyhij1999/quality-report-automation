@@ -1,0 +1,300 @@
+{
+ "policy_version": "2.1",
+ "libraries": [
+  {
+   "title": "Inspection Reports Inbox",
+   "url": "InspectionInbox",
+   "note": "suppliers' reports arrive here (from the shared mailbox flow or the supplier portal)"
+  },
+  {
+   "title": "Quality Reports",
+   "url": "QualityReports",
+   "note": "weekly PDF reports"
+  }
+ ],
+ "lists": [
+  {
+   "title": "Inspection Documents",
+   "url": "Lists/InspectionDocuments",
+   "versioning": true,
+   "fields": [
+    {
+     "name": "DocId",
+     "display": "Document ID",
+     "type": "Text",
+     "required": true,
+     "indexed": true
+    },
+    {
+     "name": "Received",
+     "display": "Received",
+     "type": "DateTime",
+     "required": true
+    },
+    {
+     "name": "FileSha256",
+     "display": "File SHA-256",
+     "type": "Text",
+     "indexed": true
+    },
+    {
+     "name": "Status",
+     "display": "Status",
+     "type": "Choice",
+     "choices": [
+      "received",
+      "processed",
+      "booked",
+      "data_review",
+      "quality_decision",
+      "qm_approval",
+      "supplier_request",
+      "failed",
+      "dead_letter",
+      "superseded"
+     ],
+     "required": true,
+     "indexed": true
+    },
+    {
+     "name": "Attempts",
+     "display": "Processing attempts",
+     "type": "Number"
+    },
+    {
+     "name": "SupplierNo",
+     "display": "Supplier no.",
+     "type": "Text",
+     "indexed": true
+    },
+    {
+     "name": "SupplierName",
+     "display": "Supplier",
+     "type": "Text"
+    },
+    {
+     "name": "PartNo",
+     "display": "Part no.",
+     "type": "Text",
+     "indexed": true
+    },
+    {
+     "name": "PartName",
+     "display": "Part name",
+     "type": "Text"
+    },
+    {
+     "name": "ReportNo",
+     "display": "Supplier report no.",
+     "type": "Text",
+     "indexed": true
+    },
+    {
+     "name": "LotNo",
+     "display": "Lot no.",
+     "type": "Text"
+    },
+    {
+     "name": "LotSize",
+     "display": "Lot size",
+     "type": "Number"
+    },
+    {
+     "name": "SampleSize",
+     "display": "Sample size",
+     "type": "Number"
+    },
+    {
+     "name": "ReportDecision",
+     "display": "Decision on the report",
+     "type": "Choice",
+     "choices": [
+      "accept",
+      "reject",
+      "conditional"
+     ]
+    },
+    {
+     "name": "NokCount",
+     "display": "NOK characteristics",
+     "type": "Number"
+    },
+    {
+     "name": "PageConfidence",
+     "display": "OCR confidence",
+     "type": "Number"
+    },
+    {
+     "name": "OpenExceptions",
+     "display": "Open exceptions",
+     "type": "Note"
+    },
+    {
+     "name": "ExceptionCodes",
+     "display": "Exception codes",
+     "type": "MultiChoice",
+     "choices": [
+      "UNREADABLE",
+      "UNKNOWN_FORMAT",
+      "MISSING_FIELD",
+      "LOW_CONFIDENCE",
+      "UNPARSEABLE",
+      "UNKNOWN_SUPPLIER",
+      "SUPPLIER_MISMATCH",
+      "UNKNOWN_PART",
+      "PART_NOT_FROM_SUPPLIER",
+      "OUTDATED_REVISION",
+      "CHARACTERISTICS_MISSING",
+      "RESULT_CONTRADICTS_VALUES",
+      "SAMPLE_TOO_SMALL",
+      "DECISION_INCONSISTENT",
+      "NOK_LOT",
+      "DATE_IMPLAUSIBLE",
+      "DUPLICATE_REPORT"
+     ]
+    },
+    {
+     "name": "Summary",
+     "display": "Summary",
+     "type": "Note"
+    },
+    {
+     "name": "SummarySource",
+     "display": "Summary written by",
+     "type": "Choice",
+     "choices": [
+      "copilot",
+      "template"
+     ]
+    },
+    {
+     "name": "RecordJson",
+     "display": "Extracted record (JSON)",
+     "type": "Note"
+    },
+    {
+     "name": "ValidationJson",
+     "display": "Validation (JSON)",
+     "type": "Note"
+    },
+    {
+     "name": "Decision",
+     "display": "Lot decision",
+     "type": "Choice",
+     "choices": [
+      "accept",
+      "reject",
+      "conditional"
+     ]
+    },
+    {
+     "name": "DeviationNo",
+     "display": "Deviation no.",
+     "type": "Text"
+    },
+    {
+     "name": "DecidedBy",
+     "display": "Decided by",
+     "type": "User"
+    },
+    {
+     "name": "QmApprovedBy",
+     "display": "QM approval by",
+     "type": "User"
+    },
+    {
+     "name": "BookedAt",
+     "display": "Booked at",
+     "type": "DateTime"
+    }
+   ]
+  },
+  {
+   "title": "Inspection Audit Log",
+   "url": "Lists/InspectionAuditLog",
+   "versioning": true,
+   "fields": [
+    {
+     "name": "Seq",
+     "display": "Seq",
+     "type": "Number",
+     "required": true,
+     "indexed": true
+    },
+    {
+     "name": "At",
+     "display": "At",
+     "type": "DateTime",
+     "required": true
+    },
+    {
+     "name": "Actor",
+     "display": "Actor",
+     "type": "Text",
+     "required": true
+    },
+    {
+     "name": "Action",
+     "display": "Action",
+     "type": "Text",
+     "required": true
+    },
+    {
+     "name": "DocId",
+     "display": "Document ID",
+     "type": "Text",
+     "indexed": true
+    },
+    {
+     "name": "Payload",
+     "display": "Payload (JSON)",
+     "type": "Note"
+    },
+    {
+     "name": "PrevHash",
+     "display": "Previous hash",
+     "type": "Text"
+    },
+    {
+     "name": "Hash",
+     "display": "Hash",
+     "type": "Text"
+    }
+   ],
+   "permissions": "break inheritance: flow account Add Items only, everyone else Read"
+  },
+  {
+   "title": "Inspection Dead Letter",
+   "url": "Lists/InspectionDeadLetter",
+   "versioning": false,
+   "fields": [
+    {
+     "name": "DocId",
+     "display": "Document ID",
+     "type": "Text",
+     "required": true
+    },
+    {
+     "name": "FileLink",
+     "display": "File",
+     "type": "URL"
+    },
+    {
+     "name": "Error",
+     "display": "Error",
+     "type": "Note"
+    },
+    {
+     "name": "Attempts",
+     "display": "Attempts",
+     "type": "Number"
+    },
+    {
+     "name": "FlowRunUrl",
+     "display": "Flow run",
+     "type": "URL"
+    }
+   ]
+  }
+ ]
+}

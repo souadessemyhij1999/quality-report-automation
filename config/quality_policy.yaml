@@ -1,0 +1,110 @@
+# Quality policy for automated inspection-report processing. Owned by Quality Management; every change goes
+# through a pull request so there's a record of who changed a rule and why (the audit log records each use of it).
+version: "2.1"
+
+# ------------------------------------------------------------------------------------------------- extraction --
+# Labels the extractor looks for, per field, in English and German. Written from the three supplier layouts we
+# had at design time (A, B, C). Layout D is held out: it's the "new supplier sends a new format" test.
+labels:
+  report_no:        ["report no", "report number", "prüfbericht nr", "berichtsnr", "bericht nr"]
+  supplier_name:    ["supplier", "lieferant"]
+  supplier_no:      ["supplier no", "supplier number", "lieferantennr", "lieferanten nr"]
+  part_no:          ["part no", "part number", "sachnummer", "teilenummer", "material no"]
+  part_name:        ["part name", "description", "benennung"]
+  drawing_rev:      ["drawing rev", "drawing revision", "rev", "zeichnungsindex", "index"]
+  po_no:            ["po no", "purchase order", "order no", "bestellnr", "bestellnummer"]
+  lot_no:           ["lot no", "lot", "batch", "charge", "los nr"]
+  lot_size:         ["lot size", "quantity", "losgröße", "liefermenge"]
+  sample_size:      ["sample size", "sample", "stichprobe", "stichprobenumfang"]
+  inspection_date:  ["inspection date", "date", "prüfdatum", "datum"]
+  inspector:        ["inspector", "inspected by", "prüfer"]
+  decision:         ["decision", "lot decision", "entscheid", "entscheidung"]
+  deviation_no:     ["deviation no", "deviation", "sonderfreigabe nr", "abweichung nr"]
+  remarks:          ["remarks", "findings", "bemerkungen", "befund"]
+
+table_columns:      # header words -> column meaning
+  char_no:          ["no", "nr", "#", "pos"]
+  characteristic:   ["characteristic", "merkmal"]
+  nominal:          ["nominal", "nennmaß", "nennmass", "target"]
+  upper_tol:        ["upper tol", "ot", "+tol", "tol+"]       # OT = obere Toleranz
+  lower_tol:        ["lower tol", "ut", "lt", "-tol", "tol-"]  # UT = untere Toleranz
+  tolerance:        ["tolerance", "toleranz"]
+  measured_min:     ["min", "ist min"]
+  measured_max:     ["max", "ist max"]
+  measured:         ["measured", "istwert", "actual value"]
+  result:           ["result", "bewertung", "status"]
+
+decision_values:
+  accept:      ["accepted", "accept", "released", "freigabe", "freigegeben", "i.o."]
+  reject:      ["rejected", "reject", "blocked", "sperrung", "gesperrt", "n.i.o."]
+  conditional: ["conditional release", "conditional", "sonderfreigabe", "deviation approved"]
+result_values:
+  ok:  ["ok", "i.o.", "io", "pass", "passed"]
+  nok: ["nok", "n.i.o.", "nio", "fail", "failed"]
+
+# ------------------------------------------------------------------------------------------------- validation --
+validation:
+  required_fields: [report_no, supplier_no, part_no, po_no, lot_no, lot_size, sample_size, inspection_date, inspector, decision]
+  min_field_confidence: 80        # OCR confidence (0-100) below this -> a person checks the field
+  min_page_confidence: 88         # mean word confidence below this -> ask the supplier for a readable copy.
+                                  # Set on the first 100 reports (the pilot weeks): catches half the pages whose table
+                                  # came out unusable while flagging 1 good page; see README "Calibration"
+  max_inspection_age_days: 30     # report dated more than this before receipt -> question it
+  future_date_tolerance_days: 1
+  # ISO 2859-1, general inspection level II: lot size upper bound -> (code letter, sample size)
+  iso2859_level_II:
+    - [8, A, 2]
+    - [15, B, 3]
+    - [25, C, 5]
+    - [50, D, 8]
+    - [90, E, 13]
+    - [150, F, 20]
+    - [280, G, 32]
+    - [500, H, 50]
+    - [1200, J, 80]
+    - [3200, K, 125]
+    - [10000, L, 200]
+    - [35000, M, 315]
+    - [150000, N, 500]
+    - [500000, P, 800]
+    - [999999999, Q, 1250]
+
+# Exception codes. severity decides the queue: data (a data steward checks the extraction), quality (a quality
+# engineer decides about the lot), blocking (the document can't be processed, ask the supplier)
+exceptions:
+  UNREADABLE:            {severity: blocking, text: "Page could not be read reliably (low OCR confidence)"}
+  UNKNOWN_FORMAT:        {severity: data,     text: "Readable, but the layout isn't recognised: enter manually and add the supplier's labels"}
+  MISSING_FIELD:         {severity: data,     text: "Required field missing"}
+  LOW_CONFIDENCE:        {severity: data,     text: "Field read with low confidence"}
+  UNPARSEABLE:           {severity: data,     text: "Value can't be parsed (number, date)"}
+  UNKNOWN_SUPPLIER:      {severity: data,     text: "Supplier number not in the supplier master"}
+  SUPPLIER_MISMATCH:     {severity: data,     text: "Supplier name doesn't match the supplier number"}
+  UNKNOWN_PART:          {severity: data,     text: "Part number not in the part master"}
+  PART_NOT_FROM_SUPPLIER: {severity: data,    text: "Part isn't approved for this supplier"}
+  OUTDATED_REVISION:     {severity: quality,  text: "Drawing revision isn't the current one"}
+  CHARACTERISTICS_MISSING: {severity: data,   text: "Not all characteristics of the inspection plan are in the report"}
+  RESULT_CONTRADICTS_VALUES: {severity: quality, text: "Stated OK/NOK result contradicts the measured values"}
+  SAMPLE_TOO_SMALL:      {severity: quality,  text: "Sample smaller than ISO 2859-1 level II requires for the lot size"}
+  DECISION_INCONSISTENT: {severity: quality,  text: "Lot accepted although a characteristic is NOK (no deviation number)"}
+  NOK_LOT:               {severity: quality,  text: "Nonconforming lot: quality decision needed"}
+  DATE_IMPLAUSIBLE:      {severity: data,     text: "Inspection date in the future or too old"}
+  DUPLICATE_REPORT:      {severity: data,     text: "Report number already processed"}
+
+routing:
+  # first matching rule wins. Data comes before quality: a misread value can change the quality verdict, so the
+  # engineer only sees a lot once its data is confirmed
+  - {when: "blocking",        queue: supplier_request, step: "Ask the supplier for a readable report"}
+  - {when: "data",            queue: data_review,      step: "Data steward checks the extracted fields against the document"}
+  - {when: "quality",         queue: quality_decision, step: "Quality engineer decides; conditional release needs QM head"}
+  - {when: "none",            queue: auto_approved,    step: "Booked automatically"}
+
+approvals:
+  quality_decision: [quality_engineer]
+  conditional_release: [quality_engineer, qm_head]    # sequential, two different people
+  sla_hours: {data_review: 8, quality_decision: 24, supplier_request: 72}
+
+summary:
+  max_words: 90
+  # every number, part number, supplier number and characteristic name in a generated summary must be found in
+  # the extracted record, or the summary is withheld and the template summary is used instead
+  grounding: strict

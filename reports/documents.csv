@@ -1,0 +1,401 @@
+doc_id,received,layout,quality,status,errors,true_nok,codes,fields_ok,fields_n,canon_ok,rows_ok,rows_n,all_fields_ok,all_rows_ok,all_rows_booked_right,min_conf,page_conf,has_required,stated_accept,pilot,correct,clean
+IR-0001,2026-07-06,C,digital,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,5,5,True,True,True,100.0,100.0,False,True,True,True,False
+IR-0002,2026-07-06,B,scan_clean,quality_decision,[],True,['NOK_LOT'],14,14,14,5,5,True,True,True,89.0,91.4,True,False,True,True,False
+IR-0003,2026-07-06,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0004,2026-07-07,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,88.0,94.2,False,False,True,False,True
+IR-0005,2026-07-07,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,91.0,95.0,True,True,True,True,True
+IR-0006,2026-07-07,A,scan_degraded,data_review,[],False,['MISSING_FIELD'],12,14,13,5,5,False,True,True,82.0,90.7,False,True,True,False,True
+IR-0007,2026-07-08,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0008,2026-07-08,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,6,6,False,True,True,44.0,91.3,True,True,True,False,True
+IR-0009,2026-07-08,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,83.0,94.6,True,True,True,True,True
+IR-0010,2026-07-08,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,85.0,94.5,False,False,True,False,True
+IR-0011,2026-07-09,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0012,2026-07-09,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,True,False,True
+IR-0013,2026-07-09,C,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,90.0,94.4,True,True,True,True,True
+IR-0014,2026-07-10,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0015,2026-07-10,D,scan_bad,supplier_request,[],False,['UNREADABLE'],1,14,1,0,5,False,False,False,37.0,86.9,False,False,True,False,True
+IR-0016,2026-07-10,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,6,6,False,True,True,0.0,92.0,True,True,True,False,True
+IR-0017,2026-07-10,C,scan_degraded,booked,[],False,[],14,14,14,7,7,True,True,True,90.0,94.7,True,True,True,True,True
+IR-0018,2026-07-11,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0019,2026-07-11,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,89.0,95.0,True,True,True,True,True
+IR-0020,2026-07-11,A,scan_bad,supplier_request,[],False,['UNREADABLE'],11,14,11,0,5,False,False,False,72.0,86.9,False,True,True,False,True
+IR-0021,2026-07-12,B,digital,booked,['duplicate_report'],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,False
+IR-0022,2026-07-12,D,digital,data_review,['part_not_from_supplier'],False,['UNKNOWN_FORMAT'],2,14,2,0,6,False,False,False,100.0,100.0,False,False,True,False,False
+IR-0023,2026-07-12,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",10,14,11,5,5,False,True,True,53.0,92.5,False,True,True,False,True
+IR-0024,2026-07-12,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0025,2026-07-13,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],1,14,1,0,5,False,False,False,42.0,94.2,False,False,True,False,True
+IR-0026,2026-07-13,D,scan_degraded,data_review,['duplicate_report'],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,83.0,93.2,False,False,True,False,False
+IR-0027,2026-07-13,A,scan_bad,supplier_request,[],False,['UNREADABLE'],8,14,8,0,7,False,False,False,42.0,86.6,False,True,True,False,True
+IR-0028,2026-07-14,A,scan_bad,supplier_request,[],False,['UNREADABLE'],8,14,8,0,7,False,False,False,24.0,86.9,False,True,True,False,True
+IR-0029,2026-07-14,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,90.0,93.1,True,True,True,True,True
+IR-0030,2026-07-14,A,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,87.0,94.7,True,True,True,True,True
+IR-0031,2026-07-14,D,scan_bad,supplier_request,[],False,['UNREADABLE'],1,14,1,0,5,False,False,False,61.0,83.4,False,False,True,False,True
+IR-0032,2026-07-15,A,scan_degraded,booked,[],False,[],14,14,14,6,6,True,True,True,85.0,94.1,True,True,True,True,True
+IR-0033,2026-07-15,B,scan_bad,supplier_request,[],False,['UNREADABLE'],5,14,5,0,5,False,False,False,11.0,81.1,False,True,True,False,True
+IR-0034,2026-07-15,A,scan_clean,booked,[],False,[],13,14,14,7,7,True,True,True,86.0,94.7,True,True,True,True,True
+IR-0035,2026-07-16,A,scan_bad,data_review,[],False,"['CHARACTERISTICS_MISSING', 'LOW_CONFIDENCE', 'MISSING_FIELD']",9,14,10,0,6,False,False,False,0.0,88.5,False,True,True,False,True
+IR-0036,2026-07-16,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0037,2026-07-16,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",13,14,13,6,6,False,True,True,2.0,91.0,False,True,True,False,True
+IR-0038,2026-07-16,B,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0039,2026-07-17,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,4,5,False,False,False,16.0,90.2,True,True,True,False,True
+IR-0040,2026-07-17,A,scan_clean,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,5,5,True,True,True,81.0,94.8,True,True,True,True,False
+IR-0041,2026-07-17,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",11,14,11,6,7,False,False,False,73.0,90.1,False,True,True,False,True
+IR-0042,2026-07-18,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0043,2026-07-18,A,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,90.0,92.1,True,True,True,True,True
+IR-0044,2026-07-18,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0045,2026-07-18,A,digital,quality_decision,['sample_too_small'],False,['SAMPLE_TOO_SMALL'],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,False
+IR-0046,2026-07-19,B,digital,quality_decision,[],True,['NOK_LOT'],14,14,14,7,7,True,True,True,100.0,100.0,True,False,True,True,False
+IR-0047,2026-07-19,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],1,14,1,0,5,False,False,False,60.0,94.1,False,False,True,False,True
+IR-0048,2026-07-19,A,scan_bad,supplier_request,[],False,['UNREADABLE'],10,14,10,0,5,False,False,False,14.0,86.5,False,True,True,False,True
+IR-0049,2026-07-20,B,scan_clean,booked,[],False,[],14,14,14,3,5,True,False,True,85.0,92.6,True,True,True,True,True
+IR-0050,2026-07-20,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,90.0,94.5,True,True,True,True,True
+IR-0051,2026-07-20,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,89.0,94.5,False,False,True,False,True
+IR-0052,2026-07-20,D,scan_clean,data_review,['decision_inconsistent'],True,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,88.0,94.7,False,False,True,False,False
+IR-0053,2026-07-21,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0054,2026-07-21,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,True,False,True
+IR-0055,2026-07-21,A,scan_bad,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD', 'UNKNOWN_PART']",10,14,10,0,5,False,False,False,64.0,88.7,True,True,True,False,True
+IR-0056,2026-07-22,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,94.6,False,False,True,False,True
+IR-0057,2026-07-22,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,87.0,95.0,True,True,True,True,True
+IR-0058,2026-07-22,A,scan_bad,supplier_request,[],False,['UNREADABLE'],10,14,10,0,5,False,False,False,63.0,85.6,False,True,True,False,True
+IR-0059,2026-07-22,C,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,87.0,94.7,True,True,True,True,True
+IR-0060,2026-07-23,B,scan_degraded,data_review,[],True,"['LOW_CONFIDENCE', 'MISSING_FIELD', 'NOK_LOT', 'UNPARSEABLE']",12,14,12,4,5,False,False,False,73.0,90.9,False,False,True,False,False
+IR-0061,2026-07-23,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0062,2026-07-23,B,digital,quality_decision,[],True,['NOK_LOT'],14,14,14,7,7,True,True,True,100.0,100.0,True,False,True,True,False
+IR-0063,2026-07-24,A,scan_degraded,booked,[],False,[],14,14,14,6,6,True,True,True,91.0,95.1,True,True,True,True,True
+IR-0064,2026-07-24,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,83.0,94.8,True,True,True,True,True
+IR-0065,2026-07-24,B,scan_bad,supplier_request,[],False,['UNREADABLE'],10,14,10,1,5,False,False,False,50.0,85.8,False,True,True,False,True
+IR-0066,2026-07-24,D,scan_degraded,data_review,['sample_too_small'],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,92.0,90.9,False,False,True,False,False
+IR-0067,2026-07-25,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0068,2026-07-25,C,scan_degraded,booked,[],False,[],13,14,14,6,6,True,True,True,90.0,94.6,True,True,True,True,True
+IR-0069,2026-07-25,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0070,2026-07-26,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,65.0,94.4,True,True,True,False,True
+IR-0071,2026-07-26,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,86.0,94.6,False,False,True,False,True
+IR-0072,2026-07-26,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD', 'UNPARSEABLE']",12,14,12,5,6,False,False,False,20.0,89.6,False,True,True,False,True
+IR-0073,2026-07-26,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],1,14,1,0,5,False,False,False,49.0,92.0,False,False,True,False,True
+IR-0074,2026-07-27,D,digital,data_review,['missing_field'],False,['UNKNOWN_FORMAT'],3,14,3,0,5,False,False,False,100.0,100.0,False,False,True,False,False
+IR-0075,2026-07-27,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",13,14,13,5,5,False,True,True,79.0,91.2,False,True,True,False,True
+IR-0076,2026-07-27,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,True,False,True
+IR-0077,2026-07-28,A,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,85.0,92.7,True,True,True,True,True
+IR-0078,2026-07-28,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,True,False,True
+IR-0079,2026-07-28,B,scan_bad,supplier_request,['sample_too_small'],True,['UNREADABLE'],6,14,6,1,5,False,False,False,53.0,85.6,False,False,True,False,False
+IR-0080,2026-07-29,C,digital,quality_decision,['decision_inconsistent'],True,"['DECISION_INCONSISTENT', 'NOK_LOT']",14,14,14,5,5,True,True,True,100.0,100.0,True,False,True,True,False
+IR-0081,2026-07-29,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],14,14,14,5,5,True,True,True,71.0,94.0,True,True,True,True,True
+IR-0082,2026-07-29,B,scan_degraded,supplier_request,[],False,['UNREADABLE'],11,14,11,4,5,False,False,False,55.0,85.9,False,True,True,False,True
+IR-0083,2026-07-29,B,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0084,2026-07-30,A,scan_degraded,booked,[],False,[],14,14,14,7,7,True,True,True,91.0,93.7,True,True,True,True,True
+IR-0085,2026-07-30,B,scan_clean,booked,[],False,[],14,14,14,3,7,True,False,True,84.0,92.2,True,True,True,True,True
+IR-0086,2026-07-30,A,scan_degraded,data_review,[],False,"['MISSING_FIELD', 'UNPARSEABLE']",12,14,12,6,6,False,True,True,90.0,92.9,False,True,True,False,True
+IR-0087,2026-07-31,C,scan_degraded,booked,[],False,[],13,14,14,6,6,True,True,True,90.0,94.7,True,True,True,True,True
+IR-0088,2026-07-31,B,scan_bad,supplier_request,[],False,['UNREADABLE'],7,14,7,0,5,False,False,False,79.0,81.4,False,True,True,False,True
+IR-0089,2026-07-31,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0090,2026-07-31,D,scan_bad,supplier_request,[],False,['UNREADABLE'],2,14,2,0,7,False,False,False,87.0,81.5,False,False,True,False,True
+IR-0091,2026-08-01,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,86.0,95.0,True,True,True,True,True
+IR-0092,2026-08-01,A,scan_bad,supplier_request,[],False,['UNREADABLE'],8,14,8,0,5,False,False,False,36.0,84.6,False,True,True,False,True
+IR-0093,2026-08-01,A,scan_degraded,data_review,[],False,"['MISSING_FIELD', 'UNPARSEABLE']",10,14,11,7,7,False,True,True,86.0,93.9,False,True,True,False,True
+IR-0094,2026-08-02,A,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,4,5,True,False,False,89.0,94.5,True,True,True,False,True
+IR-0095,2026-08-02,B,digital,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,5,5,True,True,True,100.0,100.0,False,True,True,True,False
+IR-0096,2026-08-02,A,scan_degraded,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],13,14,13,5,5,False,True,True,89.0,93.4,True,True,True,False,False
+IR-0097,2026-08-02,B,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,90.0,92.1,True,True,True,True,True
+IR-0098,2026-08-03,A,scan_clean,data_review,[],False,['LOW_CONFIDENCE'],13,14,14,7,7,True,True,True,25.0,93.6,True,True,True,True,True
+IR-0099,2026-08-03,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],1,14,1,0,5,False,False,False,0.0,91.8,False,False,True,False,True
+IR-0100,2026-08-03,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,True,True,True
+IR-0101,2026-08-04,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,2,5,True,False,False,87.0,92.2,True,True,False,False,True
+IR-0102,2026-08-04,C,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,14,5,5,True,True,True,7.0,92.9,True,True,False,True,True
+IR-0103,2026-08-04,B,scan_clean,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],14,14,14,1,5,True,False,True,81.0,92.2,True,True,False,True,False
+IR-0104,2026-08-04,A,scan_degraded,data_review,['result_wrong'],True,"['DECISION_INCONSISTENT', 'LOW_CONFIDENCE', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",13,14,13,7,7,False,True,True,72.0,94.7,True,True,False,False,False
+IR-0105,2026-08-05,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,3,5,True,False,False,85.0,92.7,True,True,False,False,True
+IR-0106,2026-08-05,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,5,7,False,False,False,2.0,89.3,True,True,False,False,True
+IR-0107,2026-08-05,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0108,2026-08-06,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,91.0,94.7,False,False,False,False,True
+IR-0109,2026-08-06,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0110,2026-08-06,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0111,2026-08-06,C,scan_degraded,booked,[],False,[],13,14,14,6,6,True,True,True,90.0,94.7,True,True,False,True,True
+IR-0112,2026-08-07,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0113,2026-08-07,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,87.0,94.8,False,False,False,False,True
+IR-0114,2026-08-07,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,83.0,94.6,False,False,False,False,True
+IR-0115,2026-08-08,D,scan_degraded,data_review,['result_wrong'],True,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,92.0,93.5,False,False,False,False,False
+IR-0116,2026-08-08,C,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,89.0,94.6,True,True,False,True,True
+IR-0117,2026-08-08,A,scan_degraded,data_review,['missing_field'],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",14,14,14,6,6,True,True,True,72.0,94.4,False,True,False,True,False
+IR-0118,2026-08-08,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,14,5,5,True,True,True,65.0,94.5,True,True,False,True,True
+IR-0119,2026-08-09,B,scan_degraded,data_review,[],True,"['LOW_CONFIDENCE', 'NOK_LOT', 'UNPARSEABLE']",13,14,13,7,7,False,True,True,31.0,88.5,True,False,False,False,False
+IR-0120,2026-08-09,B,scan_degraded,data_review,[],False,"['MISSING_FIELD', 'UNPARSEABLE']",13,14,13,4,5,False,False,False,83.0,91.8,True,True,False,False,True
+IR-0121,2026-08-09,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,50.0,92.2,True,True,False,False,True
+IR-0122,2026-08-10,B,scan_bad,supplier_request,[],False,['UNREADABLE'],4,14,4,0,5,False,False,False,91.0,84.3,False,True,False,False,True
+IR-0123,2026-08-10,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0124,2026-08-10,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,87.0,94.9,True,True,False,True,True
+IR-0125,2026-08-10,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,83.0,94.9,True,True,False,True,True
+IR-0126,2026-08-11,A,scan_degraded,booked,[],False,[],13,14,13,5,5,False,True,True,89.0,90.6,True,True,False,False,True
+IR-0127,2026-08-11,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,94.7,False,False,False,False,True
+IR-0128,2026-08-11,C,scan_degraded,booked,[],False,[],13,14,14,6,6,True,True,True,91.0,94.3,True,True,False,True,True
+IR-0129,2026-08-12,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0130,2026-08-12,B,digital,quality_decision,[],True,['NOK_LOT'],14,14,14,5,5,True,True,True,100.0,100.0,True,False,False,True,False
+IR-0131,2026-08-12,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0132,2026-08-12,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.5,True,True,False,True,True
+IR-0133,2026-08-13,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,92.0,94.3,False,False,False,False,True
+IR-0134,2026-08-13,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,88.0,94.7,False,False,False,False,True
+IR-0135,2026-08-13,C,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0136,2026-08-14,B,scan_degraded,supplier_request,[],False,['UNREADABLE'],13,14,13,7,7,False,True,True,51.0,87.9,True,True,False,False,True
+IR-0137,2026-08-14,A,scan_degraded,data_review,['duplicate_report'],False,"['DUPLICATE_REPORT', 'LOW_CONFIDENCE', 'UNPARSEABLE']",12,14,13,5,5,False,True,True,44.0,94.1,True,True,False,False,False
+IR-0138,2026-08-14,A,scan_degraded,booked,[],False,[],12,14,12,5,5,False,True,True,91.0,94.7,True,True,False,False,True
+IR-0139,2026-08-14,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,66.0,92.2,True,True,False,False,True
+IR-0140,2026-08-15,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,88.0,95.0,True,True,False,True,True
+IR-0141,2026-08-15,D,scan_degraded,data_review,['sample_too_small'],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,85.0,92.8,False,False,False,False,False
+IR-0142,2026-08-15,B,scan_clean,data_review,[],True,"['LOW_CONFIDENCE', 'NOK_LOT', 'UNPARSEABLE']",13,14,13,5,7,False,False,False,38.0,91.5,True,False,False,False,False
+IR-0143,2026-08-16,C,digital,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,7,7,True,True,True,100.0,100.0,False,True,False,True,False
+IR-0144,2026-08-16,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0145,2026-08-16,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0146,2026-08-16,A,scan_clean,booked,[],False,[],14,14,14,7,7,True,True,True,88.0,94.9,True,True,False,True,True
+IR-0147,2026-08-17,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,81.0,94.9,True,True,False,True,True
+IR-0148,2026-08-17,B,scan_degraded,data_review,['result_wrong'],True,"['DECISION_INCONSISTENT', 'MISSING_FIELD', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",12,14,12,4,5,False,False,True,88.0,89.5,True,True,False,False,False
+IR-0149,2026-08-17,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,3,5,False,False,False,17.0,90.5,True,True,False,False,True
+IR-0150,2026-08-18,C,scan_degraded,data_review,[],True,"['LOW_CONFIDENCE', 'NOK_LOT']",14,14,14,5,5,True,True,True,78.0,94.7,True,False,False,True,False
+IR-0151,2026-08-18,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,94.6,False,False,False,False,True
+IR-0152,2026-08-18,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0153,2026-08-18,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,85.0,94.9,True,True,False,True,True
+IR-0154,2026-08-19,C,scan_degraded,quality_decision,['result_wrong'],True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",14,14,14,5,5,True,True,True,83.0,94.7,True,True,False,True,False
+IR-0155,2026-08-19,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0156,2026-08-19,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0157,2026-08-20,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],12,14,13,5,5,False,True,True,72.0,93.9,True,True,False,False,True
+IR-0158,2026-08-20,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0159,2026-08-20,A,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,88.0,94.7,True,True,False,True,True
+IR-0160,2026-08-21,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0161,2026-08-21,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0162,2026-08-21,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,91.4,False,False,False,False,True
+IR-0163,2026-08-21,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,89.0,95.0,True,True,False,True,True
+IR-0164,2026-08-22,B,scan_bad,supplier_request,[],False,['UNREADABLE'],4,14,4,0,5,False,False,False,89.0,84.8,False,True,False,False,True
+IR-0165,2026-08-22,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,91.0,94.6,False,False,False,False,True
+IR-0166,2026-08-22,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,89.0,94.9,True,True,False,True,True
+IR-0167,2026-08-23,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0168,2026-08-23,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,86.0,95.0,True,True,False,True,True
+IR-0169,2026-08-23,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0170,2026-08-23,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",12,14,12,5,5,False,True,True,0.0,89.9,False,True,False,False,True
+IR-0171,2026-08-24,C,scan_clean,booked,[],False,[],13,14,14,6,6,True,True,True,90.0,94.6,True,True,False,True,True
+IR-0172,2026-08-24,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],14,14,14,5,5,True,True,True,52.0,92.9,True,True,False,True,True
+IR-0173,2026-08-24,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0174,2026-08-25,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,43.0,91.7,True,True,False,False,True
+IR-0175,2026-08-25,D,scan_bad,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,89.9,False,False,False,False,True
+IR-0176,2026-08-25,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,89.0,95.0,True,True,False,True,True
+IR-0177,2026-08-25,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0178,2026-08-26,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0179,2026-08-26,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,86.0,95.0,True,True,False,True,True
+IR-0180,2026-08-26,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0181,2026-08-27,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,88.0,94.6,False,False,False,False,True
+IR-0182,2026-08-27,C,digital,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0183,2026-08-27,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0184,2026-08-27,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",11,14,12,5,5,False,True,True,73.0,93.3,True,True,False,False,True
+IR-0185,2026-08-28,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,1,5,True,False,False,85.0,92.5,True,True,False,False,True
+IR-0186,2026-08-28,C,digital,quality_decision,['sample_too_small'],False,['SAMPLE_TOO_SMALL'],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0187,2026-08-28,B,scan_degraded,booked,[],False,[],14,14,14,3,5,True,False,True,81.0,90.5,True,True,False,True,True
+IR-0188,2026-08-29,D,scan_bad,supplier_request,[],False,['UNREADABLE'],1,14,1,0,7,False,False,False,0.0,83.8,False,False,False,False,True
+IR-0189,2026-08-29,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0190,2026-08-29,A,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,3,5,True,False,False,85.0,92.9,True,True,False,False,True
+IR-0191,2026-08-29,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0192,2026-08-30,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0193,2026-08-30,D,scan_bad,data_review,['result_wrong'],True,['UNKNOWN_FORMAT'],1,14,1,0,5,False,False,False,0.0,88.3,False,False,False,False,False
+IR-0194,2026-08-30,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,91.0,90.7,False,False,False,False,True
+IR-0195,2026-08-31,C,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,14,5,5,True,True,True,4.0,93.4,True,True,False,True,True
+IR-0196,2026-08-31,C,scan_degraded,booked,[],False,[],14,14,14,7,7,True,True,True,90.0,94.2,True,True,False,True,True
+IR-0197,2026-08-31,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0198,2026-08-31,B,scan_clean,data_review,"['missing_field', 'duplicate_report']",False,"['DUPLICATE_REPORT', 'MISSING_FIELD', 'UNPARSEABLE']",14,14,14,3,5,True,False,False,88.0,92.7,False,True,False,False,False
+IR-0199,2026-09-01,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,4,5,False,False,False,31.0,91.2,True,True,False,False,True
+IR-0200,2026-09-01,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,82.0,94.8,True,True,False,True,True
+IR-0201,2026-09-01,B,scan_clean,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,1,5,False,False,False,22.0,91.8,True,True,False,False,True
+IR-0202,2026-09-02,A,scan_degraded,data_review,[],False,['MISSING_FIELD'],12,14,13,5,5,False,True,True,87.0,93.6,False,True,False,False,True
+IR-0203,2026-09-02,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,87.0,94.1,True,True,False,True,True
+IR-0204,2026-09-02,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,6,6,False,True,True,64.0,92.6,True,True,False,False,True
+IR-0205,2026-09-02,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,81.0,94.8,True,True,False,True,True
+IR-0206,2026-09-03,A,scan_clean,quality_decision,"['result_wrong', 'outdated_revision']",True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'OUTDATED_REVISION', 'RESULT_CONTRADICTS_VALUES']",14,14,14,5,5,True,True,True,90.0,94.9,True,True,False,True,False
+IR-0207,2026-09-03,A,scan_degraded,booked,[],False,[],13,14,14,7,7,True,True,True,90.0,94.2,True,True,False,True,True
+IR-0208,2026-09-03,B,scan_clean,data_review,['missing_field'],True,"['MISSING_FIELD', 'NOK_LOT', 'UNPARSEABLE']",14,14,14,3,7,True,False,False,81.0,92.0,False,False,False,False,False
+IR-0209,2026-09-04,B,scan_bad,supplier_request,[],True,['UNREADABLE'],3,14,3,0,5,False,False,False,73.0,82.6,False,False,False,False,False
+IR-0210,2026-09-04,C,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0211,2026-09-04,B,scan_bad,data_review,[],False,['UNPARSEABLE'],13,14,14,2,5,True,False,False,84.0,88.1,True,True,False,False,True
+IR-0212,2026-09-04,C,scan_clean,data_review,"['result_wrong', 'duplicate_report']",True,"['DECISION_INCONSISTENT', 'DUPLICATE_REPORT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",13,14,14,5,5,True,True,True,89.0,94.5,True,True,False,True,False
+IR-0213,2026-09-05,A,scan_degraded,data_review,['duplicate_report'],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",11,14,11,6,6,False,True,True,51.0,92.9,False,True,False,False,False
+IR-0214,2026-09-05,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0215,2026-09-05,C,scan_bad,data_review,[],False,"['CHARACTERISTICS_MISSING', 'LOW_CONFIDENCE']",13,14,13,0,5,False,False,False,63.0,88.3,True,True,False,False,True
+IR-0216,2026-09-06,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0217,2026-09-06,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0218,2026-09-06,A,scan_bad,supplier_request,[],False,['UNREADABLE'],7,14,7,0,5,False,False,False,0.0,85.5,False,True,False,False,True
+IR-0219,2026-09-06,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,33.0,90.9,True,True,False,False,True
+IR-0220,2026-09-07,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0221,2026-09-07,C,scan_bad,supplier_request,['part_not_from_supplier'],False,['UNREADABLE'],12,14,12,0,5,False,False,False,78.0,86.4,True,True,False,False,False
+IR-0222,2026-09-07,C,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,14,5,5,True,True,True,8.0,92.4,True,True,False,True,True
+IR-0223,2026-09-08,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",12,14,12,6,7,False,False,True,42.0,88.6,False,True,False,False,True
+IR-0224,2026-09-08,B,scan_degraded,data_review,['missing_field'],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",14,14,14,4,5,True,False,True,69.0,90.8,True,True,False,True,False
+IR-0225,2026-09-08,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,88.0,94.8,True,True,False,True,True
+IR-0226,2026-09-08,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0227,2026-09-09,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,90.0,94.9,True,True,False,True,True
+IR-0228,2026-09-09,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,89.0,94.0,True,True,False,True,True
+IR-0229,2026-09-09,B,scan_bad,supplier_request,[],False,['UNREADABLE'],7,14,7,2,5,False,False,False,57.0,83.8,False,True,False,False,True
+IR-0230,2026-09-10,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0231,2026-09-10,B,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,84.0,91.4,True,True,False,True,True
+IR-0232,2026-09-10,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0233,2026-09-10,A,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.9,True,True,False,True,True
+IR-0234,2026-09-11,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,91.0,93.7,False,False,False,False,True
+IR-0235,2026-09-11,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0236,2026-09-11,B,scan_degraded,quality_decision,['sample_too_small'],True,"['NOK_LOT', 'SAMPLE_TOO_SMALL']",14,14,14,7,7,True,True,True,90.0,92.2,True,False,False,True,False
+IR-0237,2026-09-12,D,scan_bad,supplier_request,[],False,['UNREADABLE'],2,14,2,0,5,False,False,False,84.0,87.7,False,False,False,False,True
+IR-0238,2026-09-12,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,89.0,94.1,False,False,False,False,True
+IR-0239,2026-09-12,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,80.0,94.8,True,True,False,True,True
+IR-0240,2026-09-13,B,scan_clean,quality_decision,[],True,['NOK_LOT'],14,14,14,3,5,True,False,True,90.0,92.9,True,False,False,True,False
+IR-0241,2026-09-13,B,scan_clean,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,2,7,False,False,True,37.0,91.8,True,True,False,False,True
+IR-0242,2026-09-13,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0243,2026-09-13,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,86.0,94.9,True,True,False,True,True
+IR-0244,2026-09-14,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0245,2026-09-14,A,scan_bad,data_review,[],False,"['CHARACTERISTICS_MISSING', 'LOW_CONFIDENCE', 'MISSING_FIELD', 'UNKNOWN_SUPPLIER']",8,14,8,0,5,False,False,False,30.0,90.9,False,True,False,False,True
+IR-0246,2026-09-14,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0247,2026-09-15,C,scan_clean,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,5,5,True,True,True,88.0,94.6,True,True,False,True,False
+IR-0248,2026-09-15,C,scan_degraded,quality_decision,['result_wrong'],True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",13,14,14,5,5,True,True,True,88.0,94.4,True,True,False,True,False
+IR-0249,2026-09-15,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,92.0,91.5,False,False,False,False,True
+IR-0250,2026-09-15,B,scan_bad,data_review,['missing_field'],False,['UNKNOWN_FORMAT'],7,14,7,0,5,False,False,False,89.0,88.1,False,True,False,False,False
+IR-0251,2026-09-16,A,scan_clean,booked,[],False,[],13,14,14,7,7,True,True,True,86.0,94.7,True,True,False,True,True
+IR-0252,2026-09-16,A,scan_degraded,booked,[],False,[],13,14,13,6,6,False,True,True,80.0,93.0,True,True,False,False,True
+IR-0253,2026-09-16,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,2,7,True,False,False,84.0,92.7,True,True,False,False,True
+IR-0254,2026-09-17,B,scan_clean,booked,[],False,[],14,14,14,3,6,True,False,True,90.0,92.7,True,True,False,True,True
+IR-0255,2026-09-17,B,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0256,2026-09-17,A,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.8,True,True,False,True,True
+IR-0257,2026-09-17,B,scan_clean,quality_decision,['decision_inconsistent'],True,"['DECISION_INCONSISTENT', 'NOK_LOT']",14,14,14,7,7,True,True,True,83.0,90.7,True,False,False,True,False
+IR-0258,2026-09-18,A,scan_bad,supplier_request,[],False,['UNREADABLE'],9,14,9,0,5,False,False,False,33.0,86.1,False,True,False,False,True
+IR-0259,2026-09-18,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,91.0,94.5,False,False,False,False,True
+IR-0260,2026-09-18,C,digital,data_review,"['outdated_revision', 'part_not_from_supplier']",False,"['OUTDATED_REVISION', 'PART_NOT_FROM_SUPPLIER']",14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0261,2026-09-19,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,4,5,False,False,False,0.0,92.7,True,True,False,False,True
+IR-0262,2026-09-19,B,scan_clean,data_review,['duplicate_report'],False,['UNPARSEABLE'],14,14,14,2,5,True,False,False,89.0,92.6,True,True,False,False,False
+IR-0263,2026-09-19,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0264,2026-09-19,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0265,2026-09-20,A,scan_clean,quality_decision,[],True,['NOK_LOT'],14,14,14,5,5,True,True,True,90.0,95.0,True,False,False,True,False
+IR-0266,2026-09-20,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0267,2026-09-20,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0268,2026-09-21,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0269,2026-09-21,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0270,2026-09-21,C,scan_degraded,booked,[],False,[],13,14,14,6,6,True,True,True,90.0,94.5,True,True,False,True,True
+IR-0271,2026-09-21,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,1,5,False,False,False,40.0,91.6,True,True,False,False,True
+IR-0272,2026-09-22,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,67.0,90.2,True,True,False,False,True
+IR-0273,2026-09-22,A,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0274,2026-09-22,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],12,14,13,5,5,False,True,True,29.0,92.6,True,True,False,False,True
+IR-0275,2026-09-23,A,scan_clean,quality_decision,['result_wrong'],True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",13,14,14,5,5,True,True,True,84.0,94.8,True,True,False,True,False
+IR-0276,2026-09-23,A,digital,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0277,2026-09-23,B,scan_bad,supplier_request,[],False,['UNREADABLE'],7,14,7,0,5,False,False,False,60.0,86.3,False,True,False,False,True
+IR-0278,2026-09-23,A,scan_clean,booked,[],False,[],13,14,14,7,7,True,True,True,87.0,94.8,True,True,False,True,True
+IR-0279,2026-09-24,B,scan_bad,supplier_request,[],True,['UNREADABLE'],6,14,6,0,5,False,False,False,68.0,84.2,False,False,False,False,False
+IR-0280,2026-09-24,A,scan_clean,quality_decision,['sample_too_small'],False,['SAMPLE_TOO_SMALL'],14,14,14,5,5,True,True,True,90.0,94.6,True,True,False,True,False
+IR-0281,2026-09-24,B,scan_clean,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,3,7,False,False,False,5.0,92.1,True,True,False,False,True
+IR-0282,2026-09-25,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,2,5,True,False,False,90.0,92.9,True,True,False,False,True
+IR-0283,2026-09-25,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,88.0,94.8,True,True,False,True,True
+IR-0284,2026-09-25,C,scan_clean,booked,[],False,[],13,14,14,6,6,True,True,True,88.0,94.5,True,True,False,True,True
+IR-0285,2026-09-25,A,scan_clean,data_review,['missing_field'],False,['MISSING_FIELD'],14,14,14,6,6,True,True,True,83.0,94.8,False,True,False,True,False
+IR-0286,2026-09-26,D,digital,data_review,['sample_too_small'],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,False
+IR-0287,2026-09-26,B,digital,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0288,2026-09-26,C,scan_degraded,booked,[],False,[],14,14,14,7,7,True,True,True,90.0,94.7,True,True,False,True,True
+IR-0289,2026-09-27,C,scan_degraded,booked,[],False,[],14,14,14,7,7,True,True,True,89.0,94.2,True,True,False,True,True
+IR-0290,2026-09-27,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,90.0,94.6,True,True,False,True,True
+IR-0291,2026-09-27,B,scan_bad,supplier_request,[],False,['UNREADABLE'],6,14,6,0,5,False,False,False,90.0,81.2,False,True,False,False,True
+IR-0292,2026-09-27,B,scan_clean,booked,[],False,[],14,14,14,3,5,True,False,True,90.0,92.4,True,True,False,True,True
+IR-0293,2026-09-28,A,scan_clean,booked,[],False,[],14,14,14,7,7,True,True,True,88.0,94.9,True,True,False,True,True
+IR-0294,2026-09-28,A,scan_degraded,data_review,"['duplicate_report', 'part_not_from_supplier']",False,"['DUPLICATE_REPORT', 'PART_NOT_FROM_SUPPLIER']",14,14,14,7,7,True,True,True,91.0,93.3,True,True,False,True,False
+IR-0295,2026-09-28,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0296,2026-09-29,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0297,2026-09-29,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,89.0,94.7,False,False,False,False,True
+IR-0298,2026-09-29,A,scan_clean,data_review,['duplicate_report'],False,['DUPLICATE_REPORT'],14,14,14,6,6,True,True,True,82.0,94.8,True,True,False,True,False
+IR-0299,2026-09-29,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0300,2026-09-30,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,82.0,94.4,True,True,False,True,True
+IR-0301,2026-09-30,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0302,2026-09-30,D,scan_clean,data_review,['missing_field'],False,['UNKNOWN_FORMAT'],3,14,3,0,7,False,False,False,90.0,94.6,False,False,False,False,False
+IR-0303,2026-10-01,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,90.0,92.7,False,False,False,False,True
+IR-0304,2026-10-01,B,scan_clean,data_review,[],True,"['NOK_LOT', 'UNPARSEABLE']",14,14,14,1,5,True,False,False,88.0,92.9,True,False,False,False,False
+IR-0305,2026-10-01,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,84.0,94.8,True,True,False,True,True
+IR-0306,2026-10-01,B,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,45.0,90.6,True,True,False,False,True
+IR-0307,2026-10-02,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,89.0,94.1,True,True,False,True,True
+IR-0308,2026-10-02,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,87.0,94.9,True,True,False,True,True
+IR-0309,2026-10-02,C,scan_clean,quality_decision,['decision_inconsistent'],True,"['DECISION_INCONSISTENT', 'NOK_LOT']",13,14,14,5,5,True,True,True,90.0,94.7,True,False,False,True,False
+IR-0310,2026-10-03,C,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,88.0,94.7,True,True,False,True,True
+IR-0311,2026-10-03,D,scan_bad,supplier_request,[],False,['UNREADABLE'],1,14,1,0,5,False,False,False,0.0,86.7,False,False,False,False,True
+IR-0312,2026-10-03,A,scan_degraded,booked,[],False,[],12,14,13,7,7,False,True,True,91.0,94.9,True,True,False,False,True
+IR-0313,2026-10-03,A,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,88.0,94.7,True,True,False,True,True
+IR-0314,2026-10-04,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0315,2026-10-04,C,scan_bad,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD', 'UNPARSEABLE']",11,14,12,0,5,False,False,False,37.0,88.8,True,True,False,False,True
+IR-0316,2026-10-04,B,scan_degraded,data_review,[],False,['MISSING_FIELD'],13,14,13,5,6,False,False,True,91.0,91.0,False,True,False,False,True
+IR-0317,2026-10-05,A,scan_clean,booked,[],False,[],13,14,14,7,7,True,True,True,86.0,94.2,True,True,False,True,True
+IR-0318,2026-10-05,B,scan_clean,data_review,['sample_too_small'],False,"['LOW_CONFIDENCE', 'SAMPLE_TOO_SMALL', 'UNPARSEABLE']",13,14,13,1,5,False,False,False,17.0,92.1,True,True,False,False,False
+IR-0319,2026-10-05,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,85.0,94.8,False,False,False,False,True
+IR-0320,2026-10-06,A,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,90.0,95.0,True,True,False,True,True
+IR-0321,2026-10-06,B,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",12,14,12,0,6,False,False,False,25.0,89.8,True,True,False,False,True
+IR-0322,2026-10-06,C,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'UNKNOWN_PART']",12,14,13,6,6,False,True,True,17.0,93.4,True,True,False,False,True
+IR-0323,2026-10-06,C,digital,quality_decision,"['result_wrong', 'outdated_revision']",True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'OUTDATED_REVISION', 'RESULT_CONTRADICTS_VALUES']",14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0324,2026-10-07,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.6,True,True,False,True,True
+IR-0325,2026-10-07,A,scan_degraded,quality_decision,['decision_inconsistent'],True,"['DECISION_INCONSISTENT', 'NOK_LOT']",14,14,14,5,5,True,True,True,91.0,95.0,True,False,False,True,False
+IR-0326,2026-10-07,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0327,2026-10-08,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0328,2026-10-08,B,scan_bad,supplier_request,[],False,['UNREADABLE'],8,14,8,0,5,False,False,False,24.0,86.6,False,True,False,False,True
+IR-0329,2026-10-08,A,scan_degraded,booked,[],False,[],14,14,14,6,6,True,True,True,86.0,92.8,True,True,False,True,True
+IR-0330,2026-10-08,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,48.0,92.2,True,True,False,False,True
+IR-0331,2026-10-09,A,digital,quality_decision,['decision_inconsistent'],True,"['DECISION_INCONSISTENT', 'NOK_LOT']",14,14,14,5,5,True,True,True,100.0,100.0,True,False,False,True,False
+IR-0332,2026-10-09,B,digital,quality_decision,[],True,['NOK_LOT'],14,14,14,5,5,True,True,True,100.0,100.0,True,False,False,True,False
+IR-0333,2026-10-09,A,digital,data_review,['part_not_from_supplier'],False,['PART_NOT_FROM_SUPPLIER'],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0334,2026-10-10,B,scan_bad,supplier_request,[],True,['UNREADABLE'],7,14,7,0,5,False,False,False,92.0,84.1,False,False,False,False,False
+IR-0335,2026-10-10,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0336,2026-10-10,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0337,2026-10-10,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0338,2026-10-11,C,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0339,2026-10-11,B,scan_clean,data_review,['sample_too_small'],False,"['SAMPLE_TOO_SMALL', 'UNPARSEABLE']",14,14,14,3,5,True,False,False,91.0,92.7,True,True,False,False,False
+IR-0340,2026-10-11,A,scan_bad,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD', 'UNKNOWN_PART']",8,14,9,0,5,False,False,False,39.0,88.3,False,True,False,False,True
+IR-0341,2026-10-12,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],1,14,1,0,7,False,False,False,0.0,92.5,False,False,False,False,True
+IR-0342,2026-10-12,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,83.0,94.9,True,True,False,True,True
+IR-0343,2026-10-12,B,scan_bad,supplier_request,[],False,['UNREADABLE'],4,14,4,1,5,False,False,False,90.0,86.6,False,True,False,False,True
+IR-0344,2026-10-12,D,scan_degraded,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,91.0,91.0,False,False,False,False,True
+IR-0345,2026-10-13,A,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,91.0,94.8,True,True,False,True,True
+IR-0346,2026-10-13,C,scan_degraded,booked,[],False,[],14,14,14,5,5,True,True,True,90.0,94.8,True,True,False,True,True
+IR-0347,2026-10-13,A,scan_degraded,data_review,[],False,"['MISSING_FIELD', 'UNPARSEABLE']",12,14,12,7,7,False,True,True,90.0,93.7,False,True,False,False,True
+IR-0348,2026-10-14,B,scan_clean,data_review,['duplicate_report'],False,"['DUPLICATE_REPORT', 'UNPARSEABLE']",14,14,14,1,5,True,False,False,83.0,92.2,True,True,False,False,False
+IR-0349,2026-10-14,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0350,2026-10-14,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,90.0,94.5,True,True,False,True,True
+IR-0351,2026-10-14,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,92.0,94.7,False,False,False,False,True
+IR-0352,2026-10-15,B,scan_degraded,data_review,['result_wrong'],True,"['DECISION_INCONSISTENT', 'LOW_CONFIDENCE', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",13,14,13,5,5,False,True,True,58.0,91.8,True,True,False,False,False
+IR-0353,2026-10-15,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0354,2026-10-15,B,scan_degraded,data_review,[],True,"['LOW_CONFIDENCE', 'NOK_LOT']",13,14,13,5,5,False,True,True,65.0,91.0,True,False,False,False,False
+IR-0355,2026-10-16,B,scan_clean,booked,[],False,[],14,14,14,2,6,True,False,True,84.0,92.5,True,True,False,True,True
+IR-0356,2026-10-16,B,scan_bad,data_review,[],False,"['MISSING_FIELD', 'UNKNOWN_PART', 'UNPARSEABLE']",6,14,7,0,6,False,False,False,90.0,88.4,False,True,False,False,True
+IR-0357,2026-10-16,A,scan_clean,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.8,True,True,False,True,True
+IR-0358,2026-10-16,A,scan_degraded,data_review,[],False,['LOW_CONFIDENCE'],13,14,13,5,5,False,True,True,74.0,93.6,True,True,False,False,True
+IR-0359,2026-10-17,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0360,2026-10-17,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0361,2026-10-17,B,scan_degraded,data_review,[],False,['UNPARSEABLE'],14,14,14,3,5,True,False,False,90.0,90.9,True,True,False,False,True
+IR-0362,2026-10-18,B,scan_clean,booked,[],False,[],14,14,14,3,7,True,False,True,83.0,92.0,True,True,False,True,True
+IR-0363,2026-10-18,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0364,2026-10-18,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,90.0,94.6,True,True,False,True,True
+IR-0365,2026-10-18,B,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0366,2026-10-19,A,digital,booked,[],False,[],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0367,2026-10-19,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,82.0,94.8,True,True,False,True,True
+IR-0368,2026-10-19,C,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0369,2026-10-20,A,digital,quality_decision,['result_wrong'],True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0370,2026-10-20,A,scan_bad,supplier_request,[],False,['UNREADABLE'],9,14,9,0,6,False,False,False,26.0,86.7,False,True,False,False,True
+IR-0371,2026-10-20,B,scan_clean,data_review,['duplicate_report'],False,"['DUPLICATE_REPORT', 'UNPARSEABLE']",14,14,14,1,5,True,False,False,87.0,92.5,True,True,False,False,False
+IR-0372,2026-10-20,B,scan_clean,data_review,[],False,"['LOW_CONFIDENCE', 'UNPARSEABLE']",13,14,13,1,5,False,False,False,54.0,92.0,True,True,False,False,True
+IR-0373,2026-10-21,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0374,2026-10-21,A,scan_clean,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],14,14,14,5,5,True,True,True,89.0,95.0,True,True,False,True,False
+IR-0375,2026-10-21,C,scan_bad,data_review,['duplicate_report'],False,"['DUPLICATE_REPORT', 'MISSING_FIELD', 'UNPARSEABLE']",13,14,13,0,5,False,False,False,90.0,89.9,True,True,False,False,False
+IR-0376,2026-10-22,B,scan_degraded,quality_decision,[],True,['NOK_LOT'],14,14,14,5,5,True,True,True,85.0,91.1,True,False,False,True,False
+IR-0377,2026-10-22,C,scan_degraded,booked,[],False,[],13,14,14,5,5,True,True,True,89.0,94.7,True,True,False,True,True
+IR-0378,2026-10-22,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,2,5,True,False,False,84.0,92.8,True,True,False,False,True
+IR-0379,2026-10-22,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0380,2026-10-23,B,scan_clean,quality_decision,[],True,['NOK_LOT'],14,14,14,5,7,True,False,True,82.0,91.7,True,False,False,True,False
+IR-0381,2026-10-23,C,digital,booked,[],False,[],14,14,14,7,7,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0382,2026-10-23,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,90.0,94.9,True,True,False,True,True
+IR-0383,2026-10-24,A,digital,booked,[],False,[],14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,True
+IR-0384,2026-10-24,B,scan_clean,data_review,[],False,['UNPARSEABLE'],14,14,14,3,5,True,False,False,83.0,92.7,True,True,False,False,True
+IR-0385,2026-10-24,D,scan_bad,supplier_request,[],False,['UNREADABLE'],1,14,1,0,5,False,False,False,0.0,86.0,False,False,False,False,True
+IR-0386,2026-10-24,B,scan_bad,supplier_request,['part_not_from_supplier'],False,['UNREADABLE'],5,14,5,0,5,False,False,False,87.0,87.1,False,True,False,False,False
+IR-0387,2026-10-25,A,scan_degraded,data_review,[],False,"['LOW_CONFIDENCE', 'MISSING_FIELD']",12,14,12,6,6,False,True,True,61.0,92.9,False,True,False,False,True
+IR-0388,2026-10-25,B,scan_bad,supplier_request,[],True,['UNREADABLE'],7,14,7,1,5,False,False,False,42.0,86.3,False,False,False,False,False
+IR-0389,2026-10-25,D,digital,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,7,False,False,False,100.0,100.0,False,False,False,False,True
+IR-0390,2026-10-26,B,digital,quality_decision,['result_wrong'],True,"['DECISION_INCONSISTENT', 'NOK_LOT', 'RESULT_CONTRADICTS_VALUES']",14,14,14,5,5,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0391,2026-10-26,D,scan_clean,data_review,[],False,['UNKNOWN_FORMAT'],2,14,2,0,5,False,False,False,88.0,94.8,False,False,False,False,True
+IR-0392,2026-10-26,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,81.0,94.9,True,True,False,True,True
+IR-0393,2026-10-26,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,81.0,94.9,True,True,False,True,True
+IR-0394,2026-10-27,B,scan_degraded,booked,[],False,[],13,14,13,5,5,False,True,True,87.0,91.3,True,True,False,False,True
+IR-0395,2026-10-27,A,scan_clean,booked,[],False,[],14,14,14,6,6,True,True,True,87.0,94.8,True,True,False,True,True
+IR-0396,2026-10-27,A,scan_degraded,data_review,['outdated_revision'],False,"['LOW_CONFIDENCE', 'OUTDATED_REVISION']",11,14,11,5,5,False,True,True,24.0,92.2,True,True,False,False,False
+IR-0397,2026-10-28,A,digital,quality_decision,['outdated_revision'],False,['OUTDATED_REVISION'],14,14,14,6,6,True,True,True,100.0,100.0,True,True,False,True,False
+IR-0398,2026-10-28,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,86.0,94.2,True,True,False,True,True
+IR-0399,2026-10-28,B,scan_degraded,data_review,['duplicate_report'],False,"['DUPLICATE_REPORT', 'LOW_CONFIDENCE']",14,14,14,7,7,True,True,True,33.0,91.2,True,True,False,True,False
+IR-0400,2026-10-29,A,scan_clean,booked,[],False,[],14,14,14,5,5,True,True,True,85.0,95.1,True,True,False,True,True

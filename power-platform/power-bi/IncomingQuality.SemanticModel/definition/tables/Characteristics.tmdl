@@ -1,0 +1,60 @@
+table Characteristics
+	lineageTag: aff1a1bf-dd88-57e6-9987-d4e9778539ac
+
+	column doc_id
+		dataType: string
+		lineageTag: 01396f6c-6eed-534b-93c5-ad4417b8d100
+		summarizeBy: none
+		sourceColumn: doc_id
+
+	column part_no
+		dataType: string
+		lineageTag: bee687c8-6057-54b6-950e-ecf2f1b26bc2
+		summarizeBy: none
+		sourceColumn: part_no
+
+	column supplier_name
+		dataType: string
+		lineageTag: 5426d0d0-5e5c-5359-85a8-c632415c6008
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+	column characteristic
+		dataType: string
+		lineageTag: 7975a0e6-c69f-56e1-86e8-704025c7b28d
+		summarizeBy: none
+		sourceColumn: characteristic
+
+	column critical
+		dataType: boolean
+		lineageTag: 092f27bd-4b44-522c-a0cd-bb46936cf761
+		summarizeBy: none
+		sourceColumn: critical
+
+	column nok
+		dataType: boolean
+		lineageTag: bffdbb06-787a-56a9-9f98-ddce6805a923
+		summarizeBy: none
+		sourceColumn: nok
+
+	measure 'Characteristics checked' = COUNTROWS ( Characteristics )
+		formatString: 0
+		lineageTag: f10899d2-3a6b-5e1a-8903-e92ac632cd3b
+
+	measure 'NOK characteristics' = CALCULATE ( [Characteristics checked], Characteristics[nok] = TRUE () )
+		formatString: 0
+		lineageTag: bf685872-4a9b-51dd-9304-2da1067ab7b0
+
+	measure 'NOK per 100 characteristics' = DIVIDE ( [NOK characteristics], [Characteristics checked] ) * 100
+		formatString: 0.0
+		lineageTag: 5b5d0d0e-0596-5f6c-86ca-7db9094fa87b
+
+	partition Characteristics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "characteristics.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"doc_id", type text}, {"part_no", type text}, {"supplier_name", type text}, {"characteristic", type text}, {"critical", type logical}, {"nok", type logical}}, "en-US")
+				in
+				    Typed
